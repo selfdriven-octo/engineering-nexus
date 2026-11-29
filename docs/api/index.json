@@ -1,0 +1,121 @@
+{
+  "name": "engineering.nexus",
+  "tagline": "A Nexus for Intelligent Engineering",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "description": "Read-only JSON index of open data sources for engineering. Static files; no key, no rate limit beyond GitHub Pages.",
+  "editions": [
+    {
+      "id": "international",
+      "name": "International",
+      "count": 99,
+      "page": "https://engineering.nexus/international/",
+      "sources": "https://engineering.nexus/api/international/sources.json",
+      "apis": "https://engineering.nexus/api/international/apis.json",
+      "subjects": "https://engineering.nexus/api/international/subjects.json",
+      "disciplines": [
+        {
+          "id": "materials",
+          "name": "Materials & chemistry",
+          "url": "https://engineering.nexus/api/international/disciplines/materials.json"
+        },
+        {
+          "id": "mechanical",
+          "name": "Mechanical & manufacturing",
+          "url": "https://engineering.nexus/api/international/disciplines/mechanical.json"
+        },
+        {
+          "id": "electrical",
+          "name": "Electrical & electronic",
+          "url": "https://engineering.nexus/api/international/disciplines/electrical.json"
+        },
+        {
+          "id": "civil",
+          "name": "Civil & structural",
+          "url": "https://engineering.nexus/api/international/disciplines/civil.json"
+        },
+        {
+          "id": "geo",
+          "name": "Geotechnical & earth",
+          "url": "https://engineering.nexus/api/international/disciplines/geo.json"
+        },
+        {
+          "id": "energy",
+          "name": "Energy & power",
+          "url": "https://engineering.nexus/api/international/disciplines/energy.json"
+        },
+        {
+          "id": "water",
+          "name": "Water & environment",
+          "url": "https://engineering.nexus/api/international/disciplines/water.json"
+        },
+        {
+          "id": "transport",
+          "name": "Transport & aerospace",
+          "url": "https://engineering.nexus/api/international/disciplines/transport.json"
+        },
+        {
+          "id": "cross",
+          "name": "Cross-discipline",
+          "url": "https://engineering.nexus/api/international/disciplines/cross.json"
+        }
+      ],
+      "domains": [
+        {
+          "id": "properties",
+          "name": "Materials & properties",
+          "url": "https://engineering.nexus/api/international/domains/properties.json"
+        },
+        {
+          "id": "parts",
+          "name": "Parts & designs",
+          "url": "https://engineering.nexus/api/international/domains/parts.json"
+        },
+        {
+          "id": "loads",
+          "name": "Sites & loads",
+          "url": "https://engineering.nexus/api/international/domains/loads.json"
+        },
+        {
+          "id": "tools",
+          "name": "Models & tools",
+          "url": "https://engineering.nexus/api/international/domains/tools.json"
+        },
+        {
+          "id": "assets",
+          "name": "Assets & networks",
+          "url": "https://engineering.nexus/api/international/domains/assets.json"
+        },
+        {
+          "id": "failures",
+          "name": "Failures & safety",
+          "url": "https://engineering.nexus/api/international/domains/failures.json"
+        }
+      ]
+    }
+  ],
+  "record_fields": {
+    "id": "stable slug",
+    "name": "source name",
+    "custodian": "publisher responsible for the source",
+    "jurisdiction": "international|europe|us|uk|australia|japan: where the custodian's remit lies",
+    "located_in": "always null in this edition; kept so records match government.nexus, housing.nexus and standards.nexus",
+    "domain": "one of the six domain ids",
+    "url": "publisher's own address",
+    "access": "API|Download|Repository|Search|Documents",
+    "standards": "interface standards or formats the source itself uses, e.g. REST, OPTIMADE, OGC API, Git",
+    "key_required": "true if a key, account or request form is needed, false if not, null where the publisher does not say",
+    "checked": "ISO date the address was last confirmed against the publisher, null if unconfirmed",
+    "description": "one or two sentence summary",
+    "discipline": "materials|mechanical|electrical|civil|geo|energy|water|transport|cross",
+    "subjects": "engineering subjects the source holds data on, e.g. seismic hazard, steel sections; drives subjects.json",
+    "updates": "how often the publisher updates it, in words",
+    "cadence": "monthly-or-faster|quarterly|twice-yearly|annual|irregular",
+    "covers": "what the source spans",
+    "formats": "file formats or interface",
+    "licence": "licence as the publisher states it, or a pointer to its terms",
+    "terms": "open|free|restricted: open licence or public domain; free of charge with rights reserved; view-only or paid",
+    "status": "null if current and usable, else stale|ended|not-open",
+    "note": "a caveat worth knowing, or null"
+  }
+}

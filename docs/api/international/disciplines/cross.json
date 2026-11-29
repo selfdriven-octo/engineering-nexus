@@ -1,0 +1,195 @@
+{
+  "name": "engineering.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "discipline": {
+    "id": "cross",
+    "name": "Cross-discipline",
+    "includes": "Sources that span several disciplines, such as open maps and workplace safety."
+  },
+  "count": 6,
+  "sources": [
+    {
+      "id": "eclass",
+      "name": "ECLASS",
+      "custodian": "ECLASS e.V.",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://eclass.eu/en/eclass-standard/licenses",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A classification and property dictionary for products and services, used to describe parts in catalogues and digital twins.",
+      "discipline": "cross",
+      "subjects": [
+        "product classification"
+      ],
+      "updates": "Yearly releases with update files",
+      "cadence": "annual",
+      "covers": "Products and services across industries",
+      "formats": "BASIC and ADVANCED exports",
+      "licence": "Paid licence priced by company size; included with membership",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": null
+    },
+    {
+      "id": "openstreetmap",
+      "name": "OpenStreetMap",
+      "custodian": "OpenStreetMap Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.openstreetmap.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "OSM API",
+        "PBF"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The open, volunteer-built map of the world, including power lines, substations, pipelines, roads, railways and buildings.",
+      "discipline": "cross",
+      "subjects": [
+        "power systems",
+        "transport networks",
+        "buildings"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "The world",
+      "formats": "OSM XML, PBF; minutely diffs",
+      "licence": "ODbL 1.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "overture-maps",
+      "name": "Overture Maps",
+      "custodian": "Overture Maps Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "GeoParquet"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Open map data in themes for buildings, transportation, places, addresses, divisions and base layers, merged from OpenStreetMap and other sources.",
+      "discipline": "cross",
+      "subjects": [
+        "buildings",
+        "transport networks"
+      ],
+      "updates": "Monthly releases",
+      "cadence": "monthly-or-faster",
+      "covers": "The world",
+      "formats": "GeoParquet on cloud storage",
+      "licence": "ODbL for most themes; CDLA Permissive 2.0 for places",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "hifld-open",
+      "name": "HIFLD Open",
+      "custodian": "US Department of Homeland Security",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://hifld-geoplatform.hub.arcgis.com/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "More than 500 national infrastructure layers from dozens of federal agencies, from power plants to bridges and hospitals. DHS removed public access on 26 August 2025.",
+      "discipline": "cross",
+      "subjects": [
+        "power systems",
+        "transport networks",
+        "dams"
+      ],
+      "updates": "None",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "Archived as CSV, KML and shapefile",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": "ended",
+      "note": "The Data Rescue Project archived the layers in DataLumos. A volunteer effort, HIFLD Next, aims to keep them up to date."
+    },
+    {
+      "id": "osha-investigations",
+      "name": "OSHA fatality and catastrophe investigation summaries",
+      "custodian": "Occupational Safety and Health Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.osha.gov/ords/imis/accidentsearch.html",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Summaries of inspections after fatalities, catastrophes and employer-reported injuries, searchable by keyword, date and industry, from 1984.",
+      "discipline": "cross",
+      "subjects": [
+        "accidents",
+        "workplace safety"
+      ],
+      "updates": "Continuous; the last year may be incomplete",
+      "cadence": "monthly-or-faster",
+      "covers": "US workplaces",
+      "formats": "Web search",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "hse-statistics",
+      "name": "HSE work-related injury and ill health statistics",
+      "custodian": "Health and Safety Executive",
+      "jurisdiction": "uk",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.hse.gov.uk/statistics/",
+      "access": [
+        "Download",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Work-related injuries, ill health, dangerous occurrences, enforcement and gas safety in Great Britain. The latest key figures are for 2025/26.",
+      "discipline": "cross",
+      "subjects": [
+        "workplace safety"
+      ],
+      "updates": "Yearly",
+      "cadence": "annual",
+      "covers": "Great Britain",
+      "formats": "Excel and ODS tables, reports",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    }
+  ]
+}

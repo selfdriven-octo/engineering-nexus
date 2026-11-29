@@ -1,0 +1,280 @@
+{
+  "name": "engineering.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "discipline": {
+    "id": "geo",
+    "name": "Geotechnical & earth",
+    "includes": "Seismic hazard, soils, terrain, boreholes and landslides."
+  },
+  "count": 9,
+  "sources": [
+    {
+      "id": "usgs-hazard-tool",
+      "name": "USGS Unified Hazard Tool and seismic design web services",
+      "custodian": "US Geological Survey",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://earthquake.usgs.gov/hazards/interactive/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Probabilistic seismic hazard from the US National Seismic Hazard Model, with the web services behind ASCE 7 seismic design values.",
+      "discipline": "geo",
+      "subjects": [
+        "seismic hazard"
+      ],
+      "updates": "With each National Seismic Hazard Model",
+      "cadence": "irregular",
+      "covers": "United States and territories",
+      "formats": "Web tool, JSON services, downloadable hazard grids",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "gem-global-hazard",
+      "name": "GEM Global Seismic Hazard Map",
+      "custodian": "Global Earthquake Model (GEM) Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.globalquakemodel.org/product/global-seismic-hazard-map",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The worldwide seismic hazard map assembled from regional models. Version 2026.1 replaced 2023.1.",
+      "discipline": "geo",
+      "subjects": [
+        "seismic hazard"
+      ],
+      "updates": "Every few years",
+      "cadence": "irregular",
+      "covers": "The world",
+      "formats": "Vector and raster maps, poster, online viewer",
+      "licence": "CC BY-NC-SA 4.0 for the map; CC BY-SA 4.0 for the poster",
+      "terms": "free",
+      "status": null,
+      "note": "Commercial use needs a separate licence. A fuller set of up to 42 layers is available on request."
+    },
+    {
+      "id": "ga-nsha",
+      "name": "National Seismic Hazard Assessment",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.ga.gov.au/about/projects/safety/nsha",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Australia's national seismic hazard model: hazard values and maps published through Geoscience Australia's data catalogue.",
+      "discipline": "geo",
+      "subjects": [
+        "seismic hazard"
+      ],
+      "updates": "Every few years",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "Maps, grids and reports",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The project page does not name the latest model; its data sits in the agency's catalogue."
+    },
+    {
+      "id": "efehr-eshm20",
+      "name": "European Seismic Hazard Model 2020 (ESHM20)",
+      "custodian": "EFEHR",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.efehr.org/earthquake-hazard/data-access/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Europe's updated earthquake hazard model, explored on the hazard.EFEHR platform and downloadable in full from a public GitLab repository.",
+      "discipline": "geo",
+      "subjects": [
+        "seismic hazard"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Europe and Türkiye",
+      "formats": "Hazard curves, maps and model files",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "soilgrids",
+      "name": "SoilGrids",
+      "custodian": "ISRIC World Soil Information",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://isric.org/explore/soilgrids",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "OGC WCS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Global maps of 14 soil properties, among them pH, organic carbon, bulk density, sand, silt and clay, at 250 m for six depth intervals.",
+      "discipline": "geo",
+      "subjects": [
+        "soils"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The world",
+      "formats": "GeoTIFF; map services",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The REST API was paused when checked, with no date to restore it."
+    },
+    {
+      "id": "opentopography",
+      "name": "OpenTopography",
+      "custodian": "San Diego Supercomputer Center (UC San Diego) and partners",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://opentopography.org/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "High-resolution lidar point clouds and elevation models, plus global DEMs such as Copernicus, with processing tools and a point elevation API.",
+      "discipline": "geo",
+      "subjects": [
+        "terrain"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "US-heavy lidar collection and global DEMs",
+      "formats": "LAZ, GeoTIFF",
+      "licence": "Set per dataset",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "copernicus-dem",
+      "name": "Copernicus DEM",
+      "custodian": "European Space Agency and European Commission",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "A global digital surface model at 30 m (GLO-30) and 90 m (GLO-90).",
+      "discipline": "geo",
+      "subjects": [
+        "terrain"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The world",
+      "formats": "GeoTIFF tiles",
+      "licence": "Free worldwide, with attribution when distributed or adapted",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "bgs-borehole-records",
+      "name": "BGS borehole records",
+      "custodian": "British Geological Survey",
+      "jurisdiction": "uk",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.bgs.ac.uk/information-hub/borehole-records/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "More than a million scanned records of onshore boreholes, shafts and wells, free to view online through GeoIndex.",
+      "discipline": "geo",
+      "subjects": [
+        "boreholes",
+        "soils"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Great Britain, onshore",
+      "formats": "Scanned logs through a map viewer",
+      "licence": "BGS terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nasa-landslides",
+      "name": "NASA landslide catalogues (GLC and COOLR)",
+      "custodian": "NASA Goddard Space Flight Center",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://gpm.nasa.gov/landslides/data.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Reported landslides worldwide in the Global Landslide Catalog and the Cooperative Open Online Landslide Repository, alongside the LHASA hazard model.",
+      "discipline": "geo",
+      "subjects": [
+        "landslides"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The world",
+      "formats": "File geodatabase, shapefile, CSV",
+      "licence": "No licence stated; cite the publications",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

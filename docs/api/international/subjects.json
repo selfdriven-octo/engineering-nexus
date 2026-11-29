@@ -1,0 +1,528 @@
+{
+  "name": "engineering.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "description": "Subjects named in the subjects field of one or more sources, with the ids of those sources.",
+  "count": 71,
+  "subjects": [
+    {
+      "subject": "CAD models",
+      "sources": [
+        "freecad-library",
+        "kicad-libraries",
+        "snapmagic",
+        "freecad"
+      ]
+    },
+    {
+      "subject": "accidents",
+      "sources": [
+        "csb-investigations",
+        "emars",
+        "phmsa-incidents",
+        "ntsb-carol",
+        "atsb-investigations",
+        "osha-investigations"
+      ]
+    },
+    {
+      "subject": "additive manufacturing",
+      "sources": [
+        "nist-ambench"
+      ]
+    },
+    {
+      "subject": "aerospace",
+      "sources": [
+        "nasa-llis"
+      ]
+    },
+    {
+      "subject": "airports",
+      "sources": [
+        "faa-nasr"
+      ]
+    },
+    {
+      "subject": "aviation",
+      "sources": [
+        "ntsb-carol",
+        "atsb-investigations",
+        "faa-sdrs"
+      ]
+    },
+    {
+      "subject": "batteries",
+      "sources": [
+        "cec-solar-equipment",
+        "nrel-sam",
+        "battery-archive"
+      ]
+    },
+    {
+      "subject": "benchmarks",
+      "sources": [
+        "nist-jarvis",
+        "nist-ambench",
+        "ercoftac-kbwiki"
+      ]
+    },
+    {
+      "subject": "boreholes",
+      "sources": [
+        "bgs-borehole-records"
+      ]
+    },
+    {
+      "subject": "bridges",
+      "sources": [
+        "fhwa-nbi",
+        "bts-ntad"
+      ]
+    },
+    {
+      "subject": "building energy",
+      "sources": [
+        "energyplus"
+      ]
+    },
+    {
+      "subject": "buildings",
+      "sources": [
+        "openstreetmap",
+        "overture-maps"
+      ]
+    },
+    {
+      "subject": "ceramics",
+      "sources": [
+        "matweb"
+      ]
+    },
+    {
+      "subject": "certification",
+      "sources": [
+        "ul-product-iq"
+      ]
+    },
+    {
+      "subject": "chemical safety",
+      "sources": [
+        "pubchem",
+        "echa-chem",
+        "csb-investigations",
+        "emars"
+      ]
+    },
+    {
+      "subject": "chemicals",
+      "sources": [
+        "pubchem",
+        "echa-chem"
+      ]
+    },
+    {
+      "subject": "circuits",
+      "sources": [
+        "kicad",
+        "ngspice"
+      ]
+    },
+    {
+      "subject": "combustion",
+      "sources": [
+        "cantera"
+      ]
+    },
+    {
+      "subject": "computed properties",
+      "sources": [
+        "materials-project",
+        "nist-jarvis",
+        "oqmd",
+        "aflow",
+        "nomad"
+      ]
+    },
+    {
+      "subject": "consumer products",
+      "sources": [
+        "cpsc-recalls",
+        "eu-safety-gate"
+      ]
+    },
+    {
+      "subject": "creep and fatigue",
+      "sources": [
+        "nims-matnavi"
+      ]
+    },
+    {
+      "subject": "crystal structures",
+      "sources": [
+        "materials-project",
+        "cod",
+        "ccdc-csd"
+      ]
+    },
+    {
+      "subject": "currents",
+      "sources": [
+        "copernicus-marine"
+      ]
+    },
+    {
+      "subject": "dams",
+      "sources": [
+        "usace-nid",
+        "global-dam-watch",
+        "hifld-open"
+      ]
+    },
+    {
+      "subject": "data centres",
+      "sources": [
+        "ocp-contributions"
+      ]
+    },
+    {
+      "subject": "defects",
+      "sources": [
+        "faa-sdrs"
+      ]
+    },
+    {
+      "subject": "design allowables",
+      "sources": [
+        "mmpds"
+      ]
+    },
+    {
+      "subject": "drainage",
+      "sources": [
+        "epa-swmm"
+      ]
+    },
+    {
+      "subject": "electronic components",
+      "sources": [
+        "kicad-libraries",
+        "nexar-octopart",
+        "snapmagic",
+        "ohwr"
+      ]
+    },
+    {
+      "subject": "experimental data",
+      "sources": [
+        "nomad",
+        "designsafe-data-depot",
+        "battery-archive"
+      ]
+    },
+    {
+      "subject": "finite elements",
+      "sources": [
+        "code-aster",
+        "freecad",
+        "opensees"
+      ]
+    },
+    {
+      "subject": "fire safety",
+      "sources": [
+        "cross-safety",
+        "nist-disaster-failure-studies"
+      ]
+    },
+    {
+      "subject": "flood",
+      "sources": [
+        "asce-hazard-tool",
+        "fema-flood-maps",
+        "usgs-water-data",
+        "epa-swmm",
+        "hec-ras"
+      ]
+    },
+    {
+      "subject": "fluid dynamics",
+      "sources": [
+        "openfoam",
+        "ercoftac-kbwiki"
+      ]
+    },
+    {
+      "subject": "ground motions",
+      "sources": [
+        "peer-ngawest2"
+      ]
+    },
+    {
+      "subject": "groundwater",
+      "sources": [
+        "usgs-water-data",
+        "modflow"
+      ]
+    },
+    {
+      "subject": "incidents",
+      "sources": [
+        "nrc-event-reports"
+      ]
+    },
+    {
+      "subject": "landslides",
+      "sources": [
+        "nasa-landslides"
+      ]
+    },
+    {
+      "subject": "lessons learned",
+      "sources": [
+        "nasa-llis"
+      ]
+    },
+    {
+      "subject": "metals",
+      "sources": [
+        "nims-matnavi",
+        "matweb",
+        "mmpds"
+      ]
+    },
+    {
+      "subject": "nuclear reactors",
+      "sources": [
+        "iaea-pris",
+        "nrc-event-reports"
+      ]
+    },
+    {
+      "subject": "phase stability",
+      "sources": [
+        "oqmd"
+      ]
+    },
+    {
+      "subject": "pipelines",
+      "sources": [
+        "phmsa-npms",
+        "phmsa-incidents"
+      ]
+    },
+    {
+      "subject": "polymers",
+      "sources": [
+        "nims-matnavi",
+        "matweb",
+        "campus-plastics"
+      ]
+    },
+    {
+      "subject": "power plants",
+      "sources": [
+        "wri-gppd",
+        "gem-power-tracker",
+        "eia-860"
+      ]
+    },
+    {
+      "subject": "power systems",
+      "sources": [
+        "pypsa",
+        "entsoe-transparency",
+        "aemo-nemweb",
+        "neso-data-portal",
+        "openstreetmap",
+        "hifld-open"
+      ]
+    },
+    {
+      "subject": "product classification",
+      "sources": [
+        "eclass"
+      ]
+    },
+    {
+      "subject": "rail",
+      "sources": [
+        "atsb-investigations"
+      ]
+    },
+    {
+      "subject": "rainfall",
+      "sources": [
+        "noaa-atlas14",
+        "bom-design-rainfall",
+        "era5"
+      ]
+    },
+    {
+      "subject": "recalls",
+      "sources": [
+        "cpsc-recalls",
+        "eu-safety-gate",
+        "nhtsa-data"
+      ]
+    },
+    {
+      "subject": "reference designs",
+      "sources": [
+        "ocp-contributions",
+        "ohwr",
+        "iea-15mw-rwt"
+      ]
+    },
+    {
+      "subject": "rivers",
+      "sources": [
+        "usgs-water-data",
+        "hec-ras"
+      ]
+    },
+    {
+      "subject": "seismic hazard",
+      "sources": [
+        "asce-hazard-tool",
+        "atc-hazards",
+        "peer-ngawest2",
+        "usgs-hazard-tool",
+        "gem-global-hazard",
+        "ga-nsha",
+        "efehr-eshm20",
+        "opensees",
+        "designsafe-data-depot"
+      ]
+    },
+    {
+      "subject": "snow and ice",
+      "sources": [
+        "asce-hazard-tool"
+      ]
+    },
+    {
+      "subject": "soils",
+      "sources": [
+        "soilgrids",
+        "bgs-borehole-records"
+      ]
+    },
+    {
+      "subject": "solar",
+      "sources": [
+        "pvgis",
+        "nsrdb",
+        "nrel-sam"
+      ]
+    },
+    {
+      "subject": "solar equipment",
+      "sources": [
+        "cec-solar-equipment"
+      ]
+    },
+    {
+      "subject": "steel sections",
+      "sources": [
+        "aisc-shapes",
+        "steel-blue-book"
+      ]
+    },
+    {
+      "subject": "structural safety",
+      "sources": [
+        "cross-safety",
+        "nist-disaster-failure-studies"
+      ]
+    },
+    {
+      "subject": "system simulation",
+      "sources": [
+        "openmodelica"
+      ]
+    },
+    {
+      "subject": "temperature",
+      "sources": [
+        "era5"
+      ]
+    },
+    {
+      "subject": "terrain",
+      "sources": [
+        "opentopography",
+        "copernicus-dem"
+      ]
+    },
+    {
+      "subject": "thermochemistry",
+      "sources": [
+        "nist-chemistry-webbook",
+        "cantera"
+      ]
+    },
+    {
+      "subject": "thermophysical properties",
+      "sources": [
+        "nist-chemistry-webbook"
+      ]
+    },
+    {
+      "subject": "transport networks",
+      "sources": [
+        "bts-ntad",
+        "faa-nasr",
+        "openstreetmap",
+        "overture-maps",
+        "hifld-open"
+      ]
+    },
+    {
+      "subject": "vehicles",
+      "sources": [
+        "nhtsa-data"
+      ]
+    },
+    {
+      "subject": "water networks",
+      "sources": [
+        "epanet"
+      ]
+    },
+    {
+      "subject": "waves",
+      "sources": [
+        "era5",
+        "copernicus-marine"
+      ]
+    },
+    {
+      "subject": "wind",
+      "sources": [
+        "asce-hazard-tool",
+        "atc-hazards",
+        "global-wind-atlas",
+        "era5",
+        "designsafe-data-depot",
+        "nrel-sam"
+      ]
+    },
+    {
+      "subject": "wind turbines",
+      "sources": [
+        "iea-15mw-rwt",
+        "openfast",
+        "uswtdb"
+      ]
+    },
+    {
+      "subject": "workplace safety",
+      "sources": [
+        "osha-investigations",
+        "hse-statistics"
+      ]
+    }
+  ]
+}

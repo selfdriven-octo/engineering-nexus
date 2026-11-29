@@ -1,0 +1,518 @@
+{
+  "name": "engineering.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "domain": {
+    "id": "failures",
+    "title": "Failures & safety",
+    "question": "What went wrong, and why"
+  },
+  "count": 17,
+  "sources": [
+    {
+      "id": "csb-investigations",
+      "name": "CSB investigations",
+      "custodian": "US Chemical Safety and Hazard Investigation Board",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.csb.gov/investigations/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Investigations of chemical incidents, with final reports, videos and safety recommendations: 1,061 recommendations issued, 129 open, when checked.",
+      "discipline": "materials",
+      "subjects": [
+        "accidents",
+        "chemical safety"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Chemical accidents in the US",
+      "formats": "Reports (PDF), web pages",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "emars",
+      "name": "eMARS major accident reporting system",
+      "custodian": "European Commission, Joint Research Centre",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://emars.jrc.ec.europa.eu/en/emars/content",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Reports of major industrial accidents and near misses from EU, EEA, OECD and UNECE countries, compulsory for qualifying accidents under the Seveso Directive.",
+      "discipline": "materials",
+      "subjects": [
+        "accidents",
+        "chemical safety"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Europe and other OECD and UNECE countries",
+      "formats": "Web search with downloadable results",
+      "licence": "JRC terms",
+      "terms": "free",
+      "status": null,
+      "note": "Public users can search and download, but site names and locations are withheld."
+    },
+    {
+      "id": "cpsc-recalls",
+      "name": "CPSC Recalls API",
+      "custodian": "US Consumer Product Safety Commission",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.cpsc.gov/Recalls/CPSC-Recalls-Application-Program-Interface-API-Information",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Consumer product recalls, the same records as on cpsc.gov, searchable by title, description or product name.",
+      "discipline": "mechanical",
+      "subjects": [
+        "recalls",
+        "consumer products"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Consumer products in the US",
+      "formats": "XML, JSON",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "eu-safety-gate",
+      "name": "Safety Gate",
+      "custodian": "European Commission",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The EU's rapid alert system for dangerous non-food products, with each alert's product, risk and measures taken.",
+      "discipline": "mechanical",
+      "subjects": [
+        "recalls",
+        "consumer products"
+      ],
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "covers": "EU and EEA markets",
+      "formats": "Web search and reports",
+      "licence": "European Commission reuse notice",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "ul-product-iq",
+      "name": "UL Product iQ",
+      "custodian": "UL Solutions",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://productiq.ulprospector.com/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "UL certification data: which products are certified to which standards, with guide information, verified from a free account.",
+      "discipline": "electrical",
+      "subjects": [
+        "certification"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "UL-certified products",
+      "formats": "Web search",
+      "licence": "UL Solutions terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "cross-safety",
+      "name": "CROSS safety reports",
+      "custodian": "CROSS (Collaborative Reporting for Safer Structures)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.cross-safety.org/uk",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Confidential reports of structural and fire safety concerns from professionals, published anonymously with expert comment, in the UK, Australasia and the US.",
+      "discipline": "civil",
+      "subjects": [
+        "structural safety",
+        "fire safety"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "UK, Australia and New Zealand, United States",
+      "formats": "Web reports and newsletters",
+      "licence": "CROSS terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nist-disaster-failure-studies",
+      "name": "NIST Disaster and Failure Studies",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.nist.gov/disaster-failure-studies",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Investigations of building and infrastructure failures from fire, earthquakes, wind and construction errors, among them Champlain Towers South and the World Trade Center, with a data archive.",
+      "discipline": "civil",
+      "subjects": [
+        "structural safety",
+        "fire safety"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "US disasters and failures",
+      "formats": "Reports and archived data",
+      "licence": "NIST terms; most US government works are public domain",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nasa-landslides",
+      "name": "NASA landslide catalogues (GLC and COOLR)",
+      "custodian": "NASA Goddard Space Flight Center",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://gpm.nasa.gov/landslides/data.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Reported landslides worldwide in the Global Landslide Catalog and the Cooperative Open Online Landslide Repository, alongside the LHASA hazard model.",
+      "discipline": "geo",
+      "subjects": [
+        "landslides"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The world",
+      "formats": "File geodatabase, shapefile, CSV",
+      "licence": "No licence stated; cite the publications",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "phmsa-incidents",
+      "name": "PHMSA pipeline incident data",
+      "custodian": "Pipeline and Hazardous Materials Safety Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.phmsa.dot.gov/data-and-statistics/pipeline/distribution-transmission-gathering-lng-and-liquid-accident-and-incident-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Every reported incident on US gas distribution, gas transmission and gathering, hazardous liquid and LNG systems, back to 1970 for gas.",
+      "discipline": "energy",
+      "subjects": [
+        "pipelines",
+        "accidents"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "US pipelines",
+      "formats": "Tab-delimited text in ZIP files, with field descriptions",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nrc-event-reports",
+      "name": "NRC event notification reports",
+      "custodian": "US Nuclear Regulatory Commission",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Events reported by nuclear licensees, published as daily reports with yearly archives from 1999 and a raw data file for the last month.",
+      "discipline": "energy",
+      "subjects": [
+        "nuclear reactors",
+        "incidents"
+      ],
+      "updates": "Every working day",
+      "cadence": "monthly-or-faster",
+      "covers": "US nuclear licensees",
+      "formats": "Web pages; text data file with a data dictionary",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ntsb-carol",
+      "name": "NTSB CAROL",
+      "custodian": "National Transportation Safety Board",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://my.ntsb.gov/basic",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Investigations and their data across aviation, highway, marine, rail, pipeline and hazardous materials, with reports, dockets and safety recommendations.",
+      "discipline": "transport",
+      "subjects": [
+        "accidents",
+        "aviation"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "US investigations",
+      "formats": "Web search with CSV and JSON exports",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": "Older data.ntsb.gov CAROL links now redirect here. The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "nhtsa-data",
+      "name": "NHTSA datasets and APIs",
+      "custodian": "National Highway Traffic Safety Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.nhtsa.gov/nhtsa-datasets-and-apis",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Vehicle recalls, owner complaints, defect investigations, safety ratings and manufacturer communications.",
+      "discipline": "transport",
+      "subjects": [
+        "recalls",
+        "vehicles"
+      ],
+      "updates": "Daily for recalls and complaints",
+      "cadence": "monthly-or-faster",
+      "covers": "Vehicles and equipment sold in the US",
+      "formats": "JSON APIs; CSV and ZIP downloads",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nasa-llis",
+      "name": "NASA Lessons Learned (LLIS)",
+      "custodian": "NASA",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://llis.nasa.gov/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Lessons from NASA programmes and projects: what went wrong or right in design, test and operations, and what to do next time.",
+      "discipline": "transport",
+      "subjects": [
+        "lessons learned",
+        "aerospace"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "NASA programmes",
+      "formats": "Web pages",
+      "licence": "NASA media terms",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "atsb-investigations",
+      "name": "ATSB investigations",
+      "custodian": "Australian Transport Safety Bureau",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.atsb.gov.au/investigations",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Investigations of aviation, marine and rail occurrences in Australia, with findings and safety actions.",
+      "discipline": "transport",
+      "subjects": [
+        "accidents",
+        "aviation",
+        "rail"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Web reports and PDF",
+      "licence": "ATSB copyright terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "faa-sdrs",
+      "name": "Service Difficulty Reporting System (SDRS)",
+      "custodian": "Federal Aviation Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://sdrs.faa.gov/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Malfunction, defect and service difficulty reports on aircraft parts and systems, searchable by anyone.",
+      "discipline": "transport",
+      "subjects": [
+        "defects",
+        "aviation"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "US-registered aircraft",
+      "formats": "Web search with exports",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "osha-investigations",
+      "name": "OSHA fatality and catastrophe investigation summaries",
+      "custodian": "Occupational Safety and Health Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.osha.gov/ords/imis/accidentsearch.html",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Summaries of inspections after fatalities, catastrophes and employer-reported injuries, searchable by keyword, date and industry, from 1984.",
+      "discipline": "cross",
+      "subjects": [
+        "accidents",
+        "workplace safety"
+      ],
+      "updates": "Continuous; the last year may be incomplete",
+      "cadence": "monthly-or-faster",
+      "covers": "US workplaces",
+      "formats": "Web search",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "hse-statistics",
+      "name": "HSE work-related injury and ill health statistics",
+      "custodian": "Health and Safety Executive",
+      "jurisdiction": "uk",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.hse.gov.uk/statistics/",
+      "access": [
+        "Download",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Work-related injuries, ill health, dangerous occurrences, enforcement and gas safety in Great Britain. The latest key figures are for 2025/26.",
+      "discipline": "cross",
+      "subjects": [
+        "workplace safety"
+      ],
+      "updates": "Yearly",
+      "cadence": "annual",
+      "covers": "Great Britain",
+      "formats": "Excel and ODS tables, reports",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    }
+  ]
+}

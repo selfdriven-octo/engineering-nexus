@@ -1,0 +1,257 @@
+{
+  "name": "engineering.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "discipline": {
+    "id": "electrical",
+    "name": "Electrical & electronic",
+    "includes": "Components, circuits, hardware designs and product certification."
+  },
+  "count": 8,
+  "sources": [
+    {
+      "id": "kicad-libraries",
+      "name": "KiCad libraries",
+      "custodian": "KiCad project",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.kicad.org/libraries/license/",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The official schematic symbols, PCB footprints and 3D models that ship with KiCad.",
+      "discipline": "electrical",
+      "subjects": [
+        "electronic components",
+        "CAD models"
+      ],
+      "updates": "With KiCad releases and continuously in Git",
+      "cadence": "monthly-or-faster",
+      "covers": "Tens of thousands of symbols and footprints",
+      "formats": "KiCad symbol and footprint files, STEP and VRML models",
+      "licence": "CC BY-SA 4.0 with an exception for designs",
+      "terms": "open",
+      "status": null,
+      "note": "Designs that use the parts need not carry the licence or an attribution. Redistributing the libraries as a collection must keep both."
+    },
+    {
+      "id": "nexar-octopart",
+      "name": "Nexar API (Octopart data)",
+      "custodian": "Altium (Nexar)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://nexar.com/api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "GraphQL"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Electronic component data from Octopart: parts, specifications, datasheets, distributor stock and prices, through a GraphQL API.",
+      "discipline": "electrical",
+      "subjects": [
+        "electronic components"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Electronic components from many manufacturers and distributors",
+      "formats": "GraphQL (JSON)",
+      "licence": "Nexar terms; paid plans",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "The free evaluation plan covers up to 100 matched parts. Beyond that the page offers only an enterprise plan."
+    },
+    {
+      "id": "snapmagic",
+      "name": "SnapMagic Search",
+      "custodian": "SnapMagic (formerly SnapEDA)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.snapeda.com/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Schematic symbols, PCB footprints and 3D models for 10 million parts from more than 2,500 manufacturers.",
+      "discipline": "electrical",
+      "subjects": [
+        "electronic components",
+        "CAD models"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "",
+      "formats": "Symbols and footprints for major PCB tools; STEP models",
+      "licence": "SnapMagic terms",
+      "terms": "free",
+      "status": null,
+      "note": "Downloads need an account. A pricing page lists paid features."
+    },
+    {
+      "id": "ocp-contributions",
+      "name": "OCP Contributions Database",
+      "custodian": "Open Compute Project Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.opencompute.org/contributions",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "946 specifications, design files and site assessments for data-centre hardware, from servers and racks to power and cooling.",
+      "discipline": "electrical",
+      "subjects": [
+        "reference designs",
+        "data centres"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Data-centre hardware designs",
+      "formats": "Specifications (PDF) and design files",
+      "licence": "Set per contribution under OCP's contribution agreements",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ohwr",
+      "name": "Open Hardware Repository",
+      "custodian": "CERN",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://ohwr.org/",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Open electronics and instrument designs from CERN and other research laboratories, with schematics, layouts and firmware.",
+      "discipline": "electrical",
+      "subjects": [
+        "reference designs",
+        "electronic components"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Research hardware projects",
+      "formats": "Design files in each project's repository",
+      "licence": "Set per project, mostly CERN Open Hardware Licence",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "kicad",
+      "name": "KiCad",
+      "custodian": "KiCad project",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.kicad.org/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Schematic capture and printed circuit board design, with a SPICE simulator. Version 10.0.8 came out on 30 October 2026.",
+      "discipline": "electrical",
+      "subjects": [
+        "circuits"
+      ],
+      "updates": "Several point releases a year",
+      "cadence": "quarterly",
+      "covers": "",
+      "formats": "Desktop application",
+      "licence": "GNU GPL v3 or later",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ngspice",
+      "name": "ngspice",
+      "custodian": "ngspice project",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://ngspice.sourceforge.io/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "SPICE"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The open circuit simulator descended from Berkeley SPICE, used inside KiCad and other tools for analogue and mixed-signal simulation.",
+      "discipline": "electrical",
+      "subjects": [
+        "circuits"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Source code and binaries",
+      "licence": "Modified BSD",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ul-product-iq",
+      "name": "UL Product iQ",
+      "custodian": "UL Solutions",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://productiq.ulprospector.com/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "UL certification data: which products are certified to which standards, with guide information, verified from a free account.",
+      "discipline": "electrical",
+      "subjects": [
+        "certification"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "UL-certified products",
+      "formats": "Web search",
+      "licence": "UL Solutions terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

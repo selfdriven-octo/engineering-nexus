@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "name": "engineering.nexus",
+  "description": "A Nexus for Intelligent Engineering. A read-only register of open data sources for engineering, starting with the International edition (99 sources across materials, parts, site loads, simulation tools, built assets and failures).",
+  "url": "https://engineering.nexus/",
+  "version": "1.0.0",
+  "provider": {
+    "name": "engineering.nexus",
+    "url": "https://engineering.nexus/",
+    "companion_of": "https://dsociety.io/"
+  },
+  "documentation_url": "https://engineering.nexus/agents/",
+  "identity": {
+    "type": "KERI",
+    "aid": "<being-autonomic-identifier>",
+    "note": "Placeholder until an autonomic identifier is provisioned for engineering.nexus."
+  },
+  "capabilities": {
+    "read_only": true,
+    "authentication": "none",
+    "streaming": false,
+    "formats": [
+      "application/json",
+      "text/plain"
+    ]
+  },
+  "interfaces": [
+    {
+      "id": "api-index",
+      "type": "http-json",
+      "method": "GET",
+      "url": "https://engineering.nexus/api/index.json",
+      "description": "Entry point listing editions and every endpoint."
+    },
+    {
+      "id": "llms-txt",
+      "type": "text",
+      "method": "GET",
+      "url": "https://engineering.nexus/llms.txt",
+      "description": "Plain-language guide for language models."
+    }
+  ],
+  "skills": [
+    {
+      "id": "list-sources",
+      "name": "List sources",
+      "description": "Every source in an edition.",
+      "endpoint": "https://engineering.nexus/api/international/sources.json",
+      "examples": [
+        "What open data exists for engineering design?"
+      ]
+    },
+    {
+      "id": "by-discipline",
+      "name": "Sources by discipline",
+      "description": "Sources for one discipline. cross covers sources that span several, such as open maps and workplace safety.",
+      "endpoint": "https://engineering.nexus/api/international/disciplines/{discipline}.json",
+      "parameters": {
+        "discipline": [
+          "materials",
+          "mechanical",
+          "electrical",
+          "civil",
+          "geo",
+          "energy",
+          "water",
+          "transport",
+          "cross"
+        ]
+      },
+      "examples": [
+        "What open data is there for wind and solar projects?"
+      ]
+    },
+    {
+      "id": "by-domain",
+      "name": "Sources by domain",
+      "description": "Sources for one of the six domains.",
+      "endpoint": "https://engineering.nexus/api/international/domains/{domain}.json",
+      "parameters": {
+        "domain": [
+          "properties",
+          "parts",
+          "loads",
+          "tools",
+          "assets",
+          "failures"
+        ]
+      },
+      "examples": [
+        "Where can I find accident and incident data?"
+      ]
+    },
+    {
+      "id": "by-subject",
+      "name": "Sources by subject",
+      "description": "An index from an engineering subject to the ids of the sources that hold data on it.",
+      "endpoint": "https://engineering.nexus/api/international/subjects.json",
+      "examples": [
+        "Which sources give seismic hazard for a site?"
+      ]
+    },
+    {
+      "id": "apis-only",
+      "name": "Machine APIs",
+      "description": "Only sources that expose an API, with interface standards and key requirements.",
+      "endpoint": "https://engineering.nexus/api/international/apis.json",
+      "examples": [
+        "Which engineering data can I query by API?"
+      ]
+    }
+  ],
+  "usage_policy": {
+    "cite": "Cite the custodian and link to the source url, not engineering.nexus, when presenting data.",
+    "freshness": "Each record carries a checked date and a status. Treat checked = null as unconfirmed, and status = stale or ended as a lapsed source.",
+    "licences": "Licences are set per source by each publisher. The licence field is a reading of the publisher's page; check the source before reuse. Only terms = open signals that reuse is allowed.",
+    "design_values": "Do not take design values, hazard levels or allowables from this register. Use the publisher's current release and the governing standard, checked by a qualified engineer.",
+    "scope": "engineering.nexus is independent and not affiliated with any publisher listed. It points to data; it holds none."
+  },
+  "updated": "2026-11-30"
+}

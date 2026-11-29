@@ -1,0 +1,609 @@
+{
+  "name": "engineering.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "discipline": {
+    "id": "energy",
+    "name": "Energy & power",
+    "includes": "Wind, solar, storage, power plants, grids, pipelines and nuclear."
+  },
+  "count": 20,
+  "sources": [
+    {
+      "id": "iea-15mw-rwt",
+      "name": "IEA 15 MW offshore reference wind turbine",
+      "custodian": "IEA Wind TCP (NREL, DTU and partners)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://github.com/IEAWindSystems/IEA-15-240-RWT",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Git",
+        "windIO"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A complete public design of a 15 MW offshore wind turbine, with OpenFAST and HAWC2 inputs, WISDEM optimisation files and CAD where available.",
+      "discipline": "energy",
+      "subjects": [
+        "wind turbines",
+        "reference designs"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Rotor, nacelle, tower and floating and fixed foundations",
+      "formats": "OpenFAST, HAWC2, YAML, CAD",
+      "licence": "Apache 2.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "cec-solar-equipment",
+      "name": "Solar Equipment Lists",
+      "custodian": "California Energy Commission",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.energy.ca.gov/programs-and-topics/programs/solar-equipment-lists",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "PV modules, inverters, meters and battery systems that meet recognised safety and performance criteria, with their rated performance.",
+      "discipline": "energy",
+      "subjects": [
+        "solar equipment",
+        "batteries"
+      ],
+      "updates": "Three times a month: the 1st, 11th and 21st",
+      "cadence": "monthly-or-faster",
+      "covers": "Equipment listed for California programmes",
+      "formats": "Excel, online application",
+      "licence": "State of California public records",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "global-wind-atlas",
+      "name": "Global Wind Atlas",
+      "custodian": "DTU Wind and the World Bank Group",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://globalwindatlas.info/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Mean wind speed and wind power density across the world at high resolution, for finding and screening wind sites.",
+      "discipline": "energy",
+      "subjects": [
+        "wind"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The world, land and near-shore",
+      "formats": "Map application with GIS downloads",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The site's licence page did not load for this register. Check its terms before reuse."
+    },
+    {
+      "id": "pvgis",
+      "name": "PVGIS",
+      "custodian": "European Commission, Joint Research Centre",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis_en",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Solar radiation and photovoltaic yield for any location. Version 5.3 is in production and PVGIS 6, with solar data to 2025, is in beta.",
+      "discipline": "energy",
+      "subjects": [
+        "solar"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Most of the world",
+      "formats": "Web tool; JSON and CSV from the API",
+      "licence": "JRC usage conditions",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nsrdb",
+      "name": "National Solar Radiation Database (NSRDB)",
+      "custodian": "National Renewable Energy Laboratory",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://nsrdb.nrel.gov/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Hourly and half-hourly global horizontal, direct normal and diffuse irradiance with weather, for the US and a growing set of other countries.",
+      "discipline": "energy",
+      "subjects": [
+        "solar"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "United States and a growing set of other countries",
+      "formats": "CSV, HDF5",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The API needs a free developer key."
+    },
+    {
+      "id": "pypsa",
+      "name": "PyPSA and PyPSA-Eur",
+      "custodian": "PyPSA developers",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://pypsa.org/",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A Python framework for optimising power systems with renewables, storage and sector coupling, and PyPSA-Eur, an open model of Europe's energy system.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Frequent releases",
+      "cadence": "monthly-or-faster",
+      "covers": "",
+      "formats": "Python packages; workflow with open input data",
+      "licence": "MIT",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nrel-sam",
+      "name": "System Advisor Model (SAM)",
+      "custodian": "National Renewable Energy Laboratory",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://sam.nrel.gov/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Performance and financial models for solar, wind, storage, geothermal and other renewable projects, with a software development kit.",
+      "discipline": "energy",
+      "subjects": [
+        "solar",
+        "wind",
+        "batteries"
+      ],
+      "updates": "About one release a year",
+      "cadence": "annual",
+      "covers": "",
+      "formats": "Desktop application, SDK, PySAM",
+      "licence": "BSD-3-Clause",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "openfast",
+      "name": "OpenFAST",
+      "custodian": "National Renewable Energy Laboratory",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://github.com/OpenFAST/openfast",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Coupled aerodynamic, hydrodynamic, control and structural simulation of wind turbines, with FAST.Farm for whole wind farms on land or offshore.",
+      "discipline": "energy",
+      "subjects": [
+        "wind turbines"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Source code and binaries",
+      "licence": "Apache 2.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "battery-archive",
+      "name": "Battery Archive",
+      "custodian": "Sandia National Laboratories",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.batteryarchive.org/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Cycling and abuse test data for battery cells from several institutions, in one format so that studies can be compared.",
+      "discipline": "energy",
+      "subjects": [
+        "batteries",
+        "experimental data"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "CSV; API for bulk downloads",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Supported by the US Department of Energy's Office of Electricity. Bulk downloads need API credentials requested by email."
+    },
+    {
+      "id": "wri-gppd",
+      "name": "Global Power Plant Database",
+      "custodian": "World Resources Institute",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://datasets.wri.org/datasets/global-power-plant-database",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Power plants worldwide with capacity, fuel, location, ownership and generation. Version 1.3.0 was updated on 6 October 2025.",
+      "discipline": "energy",
+      "subjects": [
+        "power plants"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The world",
+      "formats": "CSV",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "gem-power-tracker",
+      "name": "Global Integrated Power Tracker",
+      "custodian": "Global Energy Monitor",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://globalenergymonitor.org/projects/global-integrated-power-tracker/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "More than 180,000 power facilities in over 200 countries and areas, from coal and gas to solar, wind and hydro, with their owners. Latest release September 2026.",
+      "discipline": "energy",
+      "subjects": [
+        "power plants"
+      ],
+      "updates": "About twice a year",
+      "cadence": "twice-yearly",
+      "covers": "The world",
+      "formats": "Excel, map",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Downloads go through a request form."
+    },
+    {
+      "id": "eia-860",
+      "name": "EIA-860 Annual Electric Generator Report",
+      "custodian": "US Energy Information Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.eia.gov/electricity/data/eia860/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Every US generator of one megawatt or more, with plant, technology, capacity, status and owner. Final 2025 data came out on 10 September 2026.",
+      "discipline": "energy",
+      "subjects": [
+        "power plants"
+      ],
+      "updates": "Yearly, with a monthly preliminary inventory (EIA-860M)",
+      "cadence": "annual",
+      "covers": "United States",
+      "formats": "Excel in ZIP archives",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "entsoe-transparency",
+      "name": "ENTSO-E Transparency Platform",
+      "custodian": "ENTSO-E",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://transparency.entsoe.eu/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Load, generation, transmission, balancing and outage data for the European grid, as required by EU transparency rules.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "European transmission systems",
+      "formats": "XML API, CSV and Excel exports",
+      "licence": "ENTSO-E terms",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "aemo-nemweb",
+      "name": "NEMWeb",
+      "custodian": "Australian Energy Market Operator",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.nemweb.com.au/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "Market and dispatch data files for Australia's National Electricity Market, from five-minute prices to generator output, in the MMS Data Model.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Every five minutes for current reports",
+      "cadence": "monthly-or-faster",
+      "covers": "National Electricity Market",
+      "formats": "Zipped CSV",
+      "licence": "AEMO copyright permissions",
+      "terms": "free",
+      "status": null,
+      "note": "The site refused automated readers on the day."
+    },
+    {
+      "id": "neso-data-portal",
+      "name": "NESO Data Portal",
+      "custodian": "National Energy System Operator",
+      "jurisdiction": "uk",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.neso.energy/data-portal",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN API"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Open data from Great Britain's system operator on demand, generation, balancing costs and more, each dataset under the NESO Open Licence.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Great Britain",
+      "formats": "CSV, JSON",
+      "licence": "NESO Open Licence",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "uswtdb",
+      "name": "US Wind Turbine Database",
+      "custodian": "USGS, Lawrence Berkeley National Laboratory and the American Clean Power Association",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://energy.usgs.gov/uswtdb/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "74,695 land-based and offshore wind turbines in 45 states, Guam and Puerto Rico, with location and turbine details. Version 7.2, November 2024.",
+      "discipline": "energy",
+      "subjects": [
+        "wind turbines"
+      ],
+      "updates": "Several releases a year until 2024",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "CSV, shapefile, viewer",
+      "licence": "Public domain; acknowledgement requested",
+      "terms": "open",
+      "status": null,
+      "note": "The latest version listed when checked was dated 20 November 2024."
+    },
+    {
+      "id": "iaea-pris",
+      "name": "Power Reactor Information System (PRIS)",
+      "custodian": "International Atomic Energy Agency",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://pris.iaea.org/pris/home.aspx",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Nuclear power reactors worldwide, operating, under construction and shut down, with design, capacity and operating history.",
+      "discipline": "energy",
+      "subjects": [
+        "nuclear reactors"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "The world",
+      "formats": "Web statistics",
+      "licence": "IAEA terms",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "phmsa-npms",
+      "name": "National Pipeline Mapping System public viewer",
+      "custodian": "Pipeline and Hazardous Materials Safety Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.npms.phmsa.dot.gov/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A public map of hazardous liquid and gas transmission pipelines under PHMSA's jurisdiction, by county.",
+      "discipline": "energy",
+      "subjects": [
+        "pipelines"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "Map viewer",
+      "licence": "View only",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Fuller data, through PIMMA, is restricted to government officials and pipeline operators."
+    },
+    {
+      "id": "phmsa-incidents",
+      "name": "PHMSA pipeline incident data",
+      "custodian": "Pipeline and Hazardous Materials Safety Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.phmsa.dot.gov/data-and-statistics/pipeline/distribution-transmission-gathering-lng-and-liquid-accident-and-incident-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Every reported incident on US gas distribution, gas transmission and gathering, hazardous liquid and LNG systems, back to 1970 for gas.",
+      "discipline": "energy",
+      "subjects": [
+        "pipelines",
+        "accidents"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "US pipelines",
+      "formats": "Tab-delimited text in ZIP files, with field descriptions",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nrc-event-reports",
+      "name": "NRC event notification reports",
+      "custodian": "US Nuclear Regulatory Commission",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Events reported by nuclear licensees, published as daily reports with yearly archives from 1999 and a raw data file for the last month.",
+      "discipline": "energy",
+      "subjects": [
+        "nuclear reactors",
+        "incidents"
+      ],
+      "updates": "Every working day",
+      "cadence": "monthly-or-faster",
+      "covers": "US nuclear licensees",
+      "formats": "Web pages; text data file with a data dictionary",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    }
+  ]
+}

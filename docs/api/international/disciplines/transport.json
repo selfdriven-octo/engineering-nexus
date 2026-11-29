@@ -1,0 +1,256 @@
+{
+  "name": "engineering.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "discipline": {
+    "id": "transport",
+    "name": "Transport & aerospace",
+    "includes": "Aircraft, vehicles, rail, shipping and transport networks."
+  },
+  "count": 8,
+  "sources": [
+    {
+      "id": "mmpds",
+      "name": "MMPDS (Metallic Materials Properties Development and Standardization)",
+      "custodian": "Battelle Memorial Institute",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://www.mmpds.org/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Statistically based design allowables for metallic materials and fasteners used in aerospace. The current edition is MMPDS-2026.",
+      "discipline": "transport",
+      "subjects": [
+        "metals",
+        "design allowables"
+      ],
+      "updates": "New edition about every year",
+      "cadence": "annual",
+      "covers": "Aerospace metals and fasteners",
+      "formats": "Handbook (PDF), sold",
+      "licence": "Battelle copyright; purchase required",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "The successor to MIL-HDBK-5, written with government, industry and academic contributors."
+    },
+    {
+      "id": "bts-ntad",
+      "name": "National Transportation Atlas Database",
+      "custodian": "Bureau of Transportation Statistics",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.bts.gov/ntad",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "ArcGIS REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "About 90 national geospatial datasets of transport facilities, networks and terminals, each with FGDC metadata.",
+      "discipline": "transport",
+      "subjects": [
+        "transport networks",
+        "bridges"
+      ],
+      "updates": "Continuous since 2016",
+      "cadence": "monthly-or-faster",
+      "covers": "United States",
+      "formats": "GIS files and map services",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "faa-nasr",
+      "name": "NASR 28-day subscription",
+      "custodian": "Federal Aviation Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The FAA's aeronautical data on airports, runways, navigation aids, airways and airspace, issued every 28 days.",
+      "discipline": "transport",
+      "subjects": [
+        "airports",
+        "transport networks"
+      ],
+      "updates": "Every 28 days",
+      "cadence": "monthly-or-faster",
+      "covers": "US National Airspace System",
+      "formats": "Zip archives of data files",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ntsb-carol",
+      "name": "NTSB CAROL",
+      "custodian": "National Transportation Safety Board",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://my.ntsb.gov/basic",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Investigations and their data across aviation, highway, marine, rail, pipeline and hazardous materials, with reports, dockets and safety recommendations.",
+      "discipline": "transport",
+      "subjects": [
+        "accidents",
+        "aviation"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "US investigations",
+      "formats": "Web search with CSV and JSON exports",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": "Older data.ntsb.gov CAROL links now redirect here. The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "nhtsa-data",
+      "name": "NHTSA datasets and APIs",
+      "custodian": "National Highway Traffic Safety Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.nhtsa.gov/nhtsa-datasets-and-apis",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Vehicle recalls, owner complaints, defect investigations, safety ratings and manufacturer communications.",
+      "discipline": "transport",
+      "subjects": [
+        "recalls",
+        "vehicles"
+      ],
+      "updates": "Daily for recalls and complaints",
+      "cadence": "monthly-or-faster",
+      "covers": "Vehicles and equipment sold in the US",
+      "formats": "JSON APIs; CSV and ZIP downloads",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nasa-llis",
+      "name": "NASA Lessons Learned (LLIS)",
+      "custodian": "NASA",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://llis.nasa.gov/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Lessons from NASA programmes and projects: what went wrong or right in design, test and operations, and what to do next time.",
+      "discipline": "transport",
+      "subjects": [
+        "lessons learned",
+        "aerospace"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "NASA programmes",
+      "formats": "Web pages",
+      "licence": "NASA media terms",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "atsb-investigations",
+      "name": "ATSB investigations",
+      "custodian": "Australian Transport Safety Bureau",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.atsb.gov.au/investigations",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Investigations of aviation, marine and rail occurrences in Australia, with findings and safety actions.",
+      "discipline": "transport",
+      "subjects": [
+        "accidents",
+        "aviation",
+        "rail"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Web reports and PDF",
+      "licence": "ATSB copyright terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "faa-sdrs",
+      "name": "Service Difficulty Reporting System (SDRS)",
+      "custodian": "Federal Aviation Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://sdrs.faa.gov/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Malfunction, defect and service difficulty reports on aircraft parts and systems, searchable by anyone.",
+      "discipline": "transport",
+      "subjects": [
+        "defects",
+        "aviation"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "US-registered aircraft",
+      "formats": "Web search with exports",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    }
+  ]
+}

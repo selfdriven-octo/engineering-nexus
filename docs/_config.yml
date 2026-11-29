@@ -1,0 +1,16 @@
+title: "engineering.nexus"
+description: "A Nexus for Intelligent Engineering. A register of the open data that already exists for engineering: materials, parts, site loads, simulation tools, built assets and failures."
+baseurl: ""
+url: "https://engineering.nexus"
+defaults:
+  - scope:
+      path: "pages"
+      type: "pages"
+    values:
+      layout: default
+include:
+  - .well-known
+  - llms.txt
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag

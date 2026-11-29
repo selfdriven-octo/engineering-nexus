@@ -1,0 +1,374 @@
+{
+  "name": "engineering.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "discipline": {
+    "id": "civil",
+    "name": "Civil & structural",
+    "includes": "Steel, structures, bridges, dams, buildings and earthquake engineering."
+  },
+  "count": 12,
+  "sources": [
+    {
+      "id": "aisc-shapes",
+      "name": "AISC Shapes Database v16.0",
+      "custodian": "American Institute of Steel Construction",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.aisc.org/publications/steel-construction-manual-resources/16th-ed-steel-construction-manual/aisc-shapes-database-v16.0/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Dimensions and properties of the steel sections in the 16th edition Steel Construction Manual, in US customary and metric units.",
+      "discipline": "civil",
+      "subjects": [
+        "steel sections"
+      ],
+      "updates": "With each edition of the Manual",
+      "cadence": "irregular",
+      "covers": "US rolled and hollow steel sections",
+      "formats": "Excel",
+      "licence": "AISC copyright",
+      "terms": "free",
+      "status": null,
+      "note": "Follows the EDI naming convention for structural steel shapes."
+    },
+    {
+      "id": "steel-blue-book",
+      "name": "Interactive Blue Book",
+      "custodian": "SCI, BCSA and Steel for Life",
+      "jurisdiction": "uk",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.steelforlifebluebook.co.uk/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Dimensions, properties and resistances of UK open and hollow steel sections, to Eurocode 3 with the UK National Annex and to BS 5950.",
+      "discipline": "civil",
+      "subjects": [
+        "steel sections"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "UK beams, columns, piles, channels, angles, tees and hollow sections",
+      "formats": "Web tables",
+      "licence": "Publisher copyright",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "asce-hazard-tool",
+      "name": "ASCE Hazard Tool",
+      "custodian": "American Society of Civil Engineers",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://ascehazardtool.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Site design parameters for wind, seismic, snow, ice, rain, flood, tsunami and tornado loads under the ASCE 7 standard, from the 2010 edition on.",
+      "discipline": "civil",
+      "subjects": [
+        "wind",
+        "seismic hazard",
+        "snow and ice",
+        "flood"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "Web reports",
+      "licence": "ASCE terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page does not say which reports are free. ATC's free tool closed at the end of 2024 and points its users here."
+    },
+    {
+      "id": "atc-hazards",
+      "name": "ATC Hazards by Location",
+      "custodian": "Applied Technology Council",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://hazards.atcouncil.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Free design hazard lookups that served the profession for many years. The service closed on 31 December 2024.",
+      "discipline": "civil",
+      "subjects": [
+        "wind",
+        "seismic hazard"
+      ],
+      "updates": "None",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "None now",
+      "licence": "Not applicable",
+      "terms": "free",
+      "status": "ended",
+      "note": "The site now directs users to the ASCE Hazard Tool."
+    },
+    {
+      "id": "peer-ngawest2",
+      "name": "PEER NGA-West2 ground motion database",
+      "custodian": "Pacific Earthquake Engineering Research Center (UC Berkeley)",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://ngawest2.berkeley.edu/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Recorded ground motions from shallow crustal earthquakes in active regions worldwide, with metadata, used to select and scale records for design.",
+      "discipline": "civil",
+      "subjects": [
+        "seismic hazard",
+        "ground motions"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Worldwide shallow crustal earthquakes",
+      "formats": "Acceleration time series",
+      "licence": "Copyright the Regents of the University of California; acknowledge PEER",
+      "terms": "free",
+      "status": null,
+      "note": "Downloads are capped at about 200 records every two weeks. A university or company email is required, and from 2 July 2026 accounts move to a one-year membership."
+    },
+    {
+      "id": "opensees",
+      "name": "OpenSees",
+      "custodian": "Pacific Earthquake Engineering Research Center (UC Berkeley)",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://opensees.berkeley.edu/",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A software framework for simulating the earthquake response of structural and geotechnical systems. Version 3.8.0 came out in February 2026.",
+      "discipline": "civil",
+      "subjects": [
+        "finite elements",
+        "seismic hazard"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Source code, Tcl and Python interpreters",
+      "licence": "Open source under UC copyright terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "energyplus",
+      "name": "EnergyPlus",
+      "custodian": "US Department of Energy (NREL lead)",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://energyplus.net/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Whole-building energy simulation for heating, cooling, lighting, ventilation and water use, run by most building energy tools.",
+      "discipline": "civil",
+      "subjects": [
+        "building energy"
+      ],
+      "updates": "Two releases a year",
+      "cadence": "twice-yearly",
+      "covers": "",
+      "formats": "Command-line engine; IDF and epJSON inputs",
+      "licence": "BSD-3-Clause",
+      "terms": "open",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "designsafe-data-depot",
+      "name": "DesignSafe Data Depot",
+      "custodian": "NSF NHERI, Texas Advanced Computing Center",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.designsafe-ci.org/data/browser/public/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Published data from natural hazards engineering: shake table and wind tunnel tests, field reconnaissance, simulations and code.",
+      "discipline": "civil",
+      "subjects": [
+        "experimental data",
+        "seismic hazard",
+        "wind"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Natural hazards engineering research",
+      "formats": "Project datasets with DOIs",
+      "licence": "Set per published project",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fhwa-nbi",
+      "name": "National Bridge Inventory",
+      "custodian": "Federal Highway Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.fhwa.dot.gov/bridge/nbi.cfm",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "Inventory and inspection data for highway bridges on public roads in the US: location, design, condition ratings and traffic.",
+      "discipline": "civil",
+      "subjects": [
+        "bridges"
+      ],
+      "updates": "Yearly",
+      "cadence": "annual",
+      "covers": "Bridges on public roads in the United States",
+      "formats": "Delimited text files by state and year",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": "FHWA's pages returned server errors on the day. The LTBP InfoBridge portal also serves the data."
+    },
+    {
+      "id": "usace-nid",
+      "name": "National Inventory of Dams",
+      "custodian": "US Army Corps of Engineers",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://nid.sec.usace.army.mil/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Dams in the US with their owners, purpose, size, hazard potential and condition, together with an inventory of low-head dams.",
+      "discipline": "civil",
+      "subjects": [
+        "dams"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "Web application, CSV, GeoPackage, API",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "cross-safety",
+      "name": "CROSS safety reports",
+      "custodian": "CROSS (Collaborative Reporting for Safer Structures)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.cross-safety.org/uk",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Confidential reports of structural and fire safety concerns from professionals, published anonymously with expert comment, in the UK, Australasia and the US.",
+      "discipline": "civil",
+      "subjects": [
+        "structural safety",
+        "fire safety"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "UK, Australia and New Zealand, United States",
+      "formats": "Web reports and newsletters",
+      "licence": "CROSS terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nist-disaster-failure-studies",
+      "name": "NIST Disaster and Failure Studies",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.nist.gov/disaster-failure-studies",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Investigations of building and infrastructure failures from fire, earthquakes, wind and construction errors, among them Champlain Towers South and the World Trade Center, with a data archive.",
+      "discipline": "civil",
+      "subjects": [
+        "structural safety",
+        "fire safety"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "US disasters and failures",
+      "formats": "Reports and archived data",
+      "licence": "NIST terms; most US government works are public domain",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

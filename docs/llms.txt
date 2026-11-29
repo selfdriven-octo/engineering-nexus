@@ -1,0 +1,40 @@
+# engineering.nexus
+
+> A Nexus for Intelligent Engineering. An independent, read-only register of open data sources for engineering. First edition: International, 99 sources, compiled 2026-11-30.
+
+Use the JSON endpoints below rather than scraping the HTML. Cite each source's custodian and url. Only records with "terms": "open" allow reuse; "free" means free to use with rights reserved or under a non-commercial licence, and "restricted" means view-only or paid. Records with "checked": null are unconfirmed, and "status": "ended" marks a source its publisher has closed. Licences vary per source. Never take design values from this register: use the publisher's current release and the governing standard.
+
+## Machine interface
+
+- [API index](https://engineering.nexus/api/index.json): every edition and endpoint
+- [Agent card](https://engineering.nexus/.well-known/agent.json): capabilities, skills and usage policy
+- [All International sources](https://engineering.nexus/api/international/sources.json)
+- [International sources with an API](https://engineering.nexus/api/international/apis.json)
+- [Sources by subject](https://engineering.nexus/api/international/subjects.json): from a subject such as seismic hazard or steel sections to the sources that hold it
+
+## By discipline
+
+- [Materials & chemistry](https://engineering.nexus/api/international/disciplines/materials.json): Materials science, crystallography, polymers and chemical safety.
+- [Mechanical & manufacturing](https://engineering.nexus/api/international/disciplines/mechanical.json): Machines, fluids, CAD, additive manufacturing and consumer products.
+- [Electrical & electronic](https://engineering.nexus/api/international/disciplines/electrical.json): Components, circuits, hardware designs and product certification.
+- [Civil & structural](https://engineering.nexus/api/international/disciplines/civil.json): Steel, structures, bridges, dams, buildings and earthquake engineering.
+- [Geotechnical & earth](https://engineering.nexus/api/international/disciplines/geo.json): Seismic hazard, soils, terrain, boreholes and landslides.
+- [Energy & power](https://engineering.nexus/api/international/disciplines/energy.json): Wind, solar, storage, power plants, grids, pipelines and nuclear.
+- [Water & environment](https://engineering.nexus/api/international/disciplines/water.json): Rainfall, floods, rivers, groundwater, oceans and climate reanalysis.
+- [Transport & aerospace](https://engineering.nexus/api/international/disciplines/transport.json): Aircraft, vehicles, rail, shipping and transport networks.
+- [Cross-discipline](https://engineering.nexus/api/international/disciplines/cross.json): Sources that span several disciplines, such as open maps and workplace safety.
+
+## By domain
+
+- [Materials & properties](https://engineering.nexus/api/international/domains/properties.json): Computed materials data is the most open corner of engineering: the big databases publish under CC BY or into the public domain, with APIs over them. Measured design values are another matter. Aerospace allowables are sold, and the largest commercial property sites charge to export.
+- [Parts & designs](https://engineering.nexus/api/international/domains/parts.json): Steel section tables, electronic footprints, CAD parts and whole reference designs. Open libraries sit beside supplier catalogues that are free to use and closed to reuse, and the product classifications that tie them together are licensed for a fee.
+- [Sites & loads](https://engineering.nexus/api/international/domains/loads.json): Earthquake, wind, rain, flood, sun, soil and ground. National agencies publish most of it openly, and global models fill the gaps. Code-ready design values are the exception: they come through tools that change hands, close, or charge.
+- [Models & tools](https://engineering.nexus/api/international/domains/tools.json): Open solvers for flow, structures, circuits, buildings, grids and water, and the benchmark measurements used to check them. The codes are open. Shared validation data is scarcer, and the best-known benchmark collections sit with membership bodies.
+- [Assets & networks](https://engineering.nexus/api/international/domains/assets.json): Bridges, dams, power plants, grids, pipelines and transport networks. The US inventories its assets in detail, Europe and Australia publish grid operations, and open mapping projects cover the rest of the world. Some of it has gone: a national infrastructure portal closed in 2025.
+- [Failures & safety](https://engineering.nexus/api/international/domains/failures.json): Accident investigations, incident datasets, recalls and defect reports. Transport and pipelines are well recorded, mostly in the US. Structures and machinery rely on confidential reporting schemes and narrative reports more than on data.
+
+## For people
+
+- [Home: all editions](https://engineering.nexus/)
+- [International edition](https://engineering.nexus/international/)
+- [Agent interface guide](https://engineering.nexus/agents/)

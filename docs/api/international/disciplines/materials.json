@@ -1,0 +1,508 @@
+{
+  "name": "engineering.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "discipline": {
+    "id": "materials",
+    "name": "Materials & chemistry",
+    "includes": "Materials science, crystallography, polymers and chemical safety."
+  },
+  "count": 16,
+  "sources": [
+    {
+      "id": "materials-project",
+      "name": "Materials Project",
+      "custodian": "Lawrence Berkeley National Laboratory",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://docs.materialsproject.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "OPTIMADE"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Computed structures and properties for inorganic materials, from band gaps and elastic tensors to battery electrodes, built by density functional theory.",
+      "discipline": "materials",
+      "subjects": [
+        "crystal structures",
+        "computed properties"
+      ],
+      "updates": "New database versions several times a year; v2026.04.13 was the latest listed",
+      "cadence": "irregular",
+      "covers": "Inorganic crystalline materials, computed",
+      "formats": "JSON API with a Python client; bulk copy on AWS Open Data",
+      "licence": "CC BY 4.0; part of the data is released for non-commercial use only",
+      "terms": "open",
+      "status": null,
+      "note": "Every API call needs a free account's key. The API separates data released for commercial and non-commercial use."
+    },
+    {
+      "id": "nist-chemistry-webbook",
+      "name": "NIST Chemistry WebBook",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://webbook.nist.gov/chemistry/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Thermochemical, thermophysical and spectral data for over 40,000 compounds, published as NIST Standard Reference Database 69.",
+      "discipline": "materials",
+      "subjects": [
+        "thermochemistry",
+        "thermophysical properties"
+      ],
+      "updates": "Data last updated in 2025",
+      "cadence": "irregular",
+      "covers": "Over 40,000 compounds and their reactions",
+      "formats": "Web pages; spectra as downloadable files",
+      "licence": "NIST Standard Reference Data copyright, under the Standard Reference Data Act",
+      "terms": "free",
+      "status": null,
+      "note": "NIST says it reserves the right to charge for access to the database in future."
+    },
+    {
+      "id": "nist-jarvis",
+      "name": "JARVIS",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://jarvis.nist.gov/",
+      "access": [
+        "API",
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "OPTIMADE"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "DFT data for more than 80,000 materials and PBEsol data for more than 800,000, with force-field data, machine-learning models and a leaderboard of over 300 benchmarks.",
+      "discipline": "materials",
+      "subjects": [
+        "computed properties",
+        "benchmarks"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Bulk, 2D and interface materials, computed",
+      "formats": "OPTIMADE API, FigShare downloads, jarvis-tools Python package",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Registration for the web apps is free. Bulk data is published on FigShare."
+    },
+    {
+      "id": "oqmd",
+      "name": "Open Quantum Materials Database (OQMD)",
+      "custodian": "Northwestern University (Wolverton group)",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://oqmd.org/",
+      "access": [
+        "Download",
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "DFT-calculated thermodynamic and structural properties of compounds. The project recommends downloading the whole database for large-scale work.",
+      "discipline": "materials",
+      "subjects": [
+        "computed properties",
+        "phase stability"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Known and hypothetical inorganic compounds",
+      "formats": "Database dump, REST API, web search",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The download page turns away automated readers. The licence is taken from the project's published papers."
+    },
+    {
+      "id": "aflow",
+      "name": "AFLOW",
+      "custodian": "Duke University, Center for Extreme Materials",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://aflow.org/API/aflux/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Computed materials data searchable by ICSD number, AFLOW identifier or property range, through the AFLUX query language returning JSON.",
+      "discipline": "materials",
+      "subjects": [
+        "computed properties"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Inorganic compounds and alloys, computed",
+      "formats": "JSON (AFLUX), web search",
+      "licence": "Scientific, academic and non-commercial use only",
+      "terms": "free",
+      "status": null,
+      "note": "The data licence prohibits commercial use."
+    },
+    {
+      "id": "nomad",
+      "name": "NOMAD",
+      "custodian": "FAIRmat (NFDI) and Humboldt-Universität zu Berlin",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://nomad-lab.eu/nomad-lab/",
+      "access": [
+        "API",
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "OPTIMADE"
+      ],
+      "key_required": false,
+      "checked": null,
+      "description": "A repository for materials science data, from first-principles calculations to experiments, with uploads published under DOIs.",
+      "discipline": "materials",
+      "subjects": [
+        "computed properties",
+        "experimental data"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Uploaded materials science datasets",
+      "formats": "REST API, archives of raw and processed files",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The site sent automated readers round a redirect loop on the day. Details are from NOMAD's published dataset records."
+    },
+    {
+      "id": "cod",
+      "name": "Crystallography Open Database",
+      "custodian": "Crystallography Open Database",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://www.crystallography.net/cod/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "CIF"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "512,960 crystal structures of organic, inorganic and metal-organic compounds and minerals, excluding biopolymers.",
+      "discipline": "materials",
+      "subjects": [
+        "crystal structures"
+      ],
+      "updates": "Continuous deposits",
+      "cadence": "monthly-or-faster",
+      "covers": "Small-molecule and mineral crystal structures",
+      "formats": "CIF files; bulk copies by Subversion or rsync",
+      "licence": "Public domain, as placed by contributors",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ccdc-csd",
+      "name": "Cambridge Structural Database",
+      "custodian": "Cambridge Crystallographic Data Centre",
+      "jurisdiction": "uk",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://www.ccdc.cam.ac.uk/solutions/software/csd/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "More than 1.4 million validated organic and metal-organic crystal structures. Full use is by subscription; single structures can be viewed through Access Structures.",
+      "discipline": "materials",
+      "subjects": [
+        "crystal structures"
+      ],
+      "updates": "Several data updates a year",
+      "cadence": "irregular",
+      "covers": "Organic and metal-organic crystal structures",
+      "formats": "Desktop software and web search",
+      "licence": "Subscription",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": null
+    },
+    {
+      "id": "nims-matnavi",
+      "name": "MatNavi",
+      "custodian": "National Institute for Materials Science (NIMS)",
+      "jurisdiction": "japan",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://mits.nims.go.jp/en/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "NIMS databases for polymers (PoLyInfo), inorganic crystals and phase diagrams (AtomWork), metals, creep and fatigue data sheets, diffusion and thermophysical properties.",
+      "discipline": "materials",
+      "subjects": [
+        "polymers",
+        "metals",
+        "creep and fatigue"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Polymers, inorganic materials, metals and alloys",
+      "formats": "Web search",
+      "licence": "NIMS terms of use; mass downloading and scraping are prohibited",
+      "terms": "free",
+      "status": null,
+      "note": "Registration needs an email domain that NIMS has registered for your organisation. AtomWork-Adv, which adds downloads, is paid."
+    },
+    {
+      "id": "matweb",
+      "name": "MatWeb",
+      "custodian": "MatWeb",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://www.matweb.com/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "Data sheets for more than 185,000 metals, plastics, ceramics and composites, free to view on screen.",
+      "discipline": "materials",
+      "subjects": [
+        "metals",
+        "polymers",
+        "ceramics"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Supplier and generic material data sheets",
+      "formats": "Web pages; export for Premium members",
+      "licence": "MatWeb licence agreement",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Export to CSV and to FEA material formats is a Premium feature, listed at US$99.95 a year. The home page refused automated readers; details are from MatWeb's membership pages."
+    },
+    {
+      "id": "campus-plastics",
+      "name": "CAMPUS plastics database",
+      "custodian": "CAMPUS (participating resin producers)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://www.campusplastics.com/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Free data sheets for plastic resins from participating producers, measured to uniform standards so that grades can be compared.",
+      "discipline": "materials",
+      "subjects": [
+        "polymers"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Commercial plastic grades",
+      "formats": "Web data sheets in several languages",
+      "licence": "Publisher terms not stated on the page",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "pubchem",
+      "name": "PubChem",
+      "custodian": "NCBI, US National Library of Medicine",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/docs/programmatic-access",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST (PUG-REST)"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Chemical substances and compounds with structures, identifiers, properties, safety and toxicity data, linked to literature and patents.",
+      "discipline": "materials",
+      "subjects": [
+        "chemicals",
+        "chemical safety"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Over a hundred million compounds from hundreds of depositors",
+      "formats": "JSON, XML, CSV, SDF; bulk files by FTP",
+      "licence": "Mostly public domain; deposited records keep their depositors' terms",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "echa-chem",
+      "name": "ECHA CHEM",
+      "custodian": "European Chemicals Agency",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://chem.echa.europa.eu/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The public database of substances registered under REACH and notified under CLP, with identities, classifications and registration dossiers.",
+      "discipline": "materials",
+      "subjects": [
+        "chemicals",
+        "chemical safety"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Substances on the EU market",
+      "formats": "Web application with exports",
+      "licence": "ECHA legal notice",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "cantera",
+      "name": "Cantera",
+      "custodian": "Cantera developers",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://cantera.org/",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open suite for chemical kinetics, thermodynamics and transport, used to embed detailed chemistry in combustion and process models.",
+      "discipline": "materials",
+      "subjects": [
+        "thermochemistry",
+        "combustion"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Python, C++, MATLAB and Fortran interfaces; YAML mechanisms",
+      "licence": "BSD-3-Clause",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "csb-investigations",
+      "name": "CSB investigations",
+      "custodian": "US Chemical Safety and Hazard Investigation Board",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.csb.gov/investigations/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Investigations of chemical incidents, with final reports, videos and safety recommendations: 1,061 recommendations issued, 129 open, when checked.",
+      "discipline": "materials",
+      "subjects": [
+        "accidents",
+        "chemical safety"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Chemical accidents in the US",
+      "formats": "Reports (PDF), web pages",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "emars",
+      "name": "eMARS major accident reporting system",
+      "custodian": "European Commission, Joint Research Centre",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://emars.jrc.ec.europa.eu/en/emars/content",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Reports of major industrial accidents and near misses from EU, EEA, OECD and UNECE countries, compulsory for qualifying accidents under the Seveso Directive.",
+      "discipline": "materials",
+      "subjects": [
+        "accidents",
+        "chemical safety"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Europe and other OECD and UNECE countries",
+      "formats": "Web search with downloadable results",
+      "licence": "JRC terms",
+      "terms": "free",
+      "status": null,
+      "note": "Public users can search and download, but site names and locations are withheld."
+    }
+  ]
+}

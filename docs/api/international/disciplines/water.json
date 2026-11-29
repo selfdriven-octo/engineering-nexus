@@ -1,0 +1,348 @@
+{
+  "name": "engineering.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "discipline": {
+    "id": "water",
+    "name": "Water & environment",
+    "includes": "Rainfall, floods, rivers, groundwater, oceans and climate reanalysis."
+  },
+  "count": 11,
+  "sources": [
+    {
+      "id": "noaa-atlas14",
+      "name": "NOAA Atlas 14 Precipitation Frequency Data Server",
+      "custodian": "NOAA National Weather Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://hdsc.nws.noaa.gov/pfds/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Rainfall depth and intensity for a range of durations and return periods, with confidence intervals, for US states and territories.",
+      "discipline": "water",
+      "subjects": [
+        "rainfall"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "US states, Puerto Rico, US Virgin Islands and selected Pacific islands",
+      "formats": "Tables, graphs, ASCII grids, GIS grids, temporal distributions",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": "NOAA Atlas 15 is being developed to replace it."
+    },
+    {
+      "id": "bom-design-rainfall",
+      "name": "Design Rainfall Data System (2016 IFDs)",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.bom.gov.au/water/designRainfalls/revised-ifd/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Intensity-frequency-duration design rainfall for any point in Australia, including rare sub-daily events. It replaced the ARR87 and interim 2013 values.",
+      "discipline": "water",
+      "subjects": [
+        "rainfall"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "Tables and charts; CSV templates for many points",
+      "licence": "Bureau of Meteorology copyright and conditions of use",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "era5",
+      "name": "ERA5 hourly data on single levels",
+      "custodian": "ECMWF, Copernicus Climate Change Service",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CDS API"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Hourly reanalysis of the atmosphere, land surface and ocean waves from 1940 to the present, at 0.25 degrees.",
+      "discipline": "water",
+      "subjects": [
+        "wind",
+        "temperature",
+        "rainfall",
+        "waves"
+      ],
+      "updates": "Daily, about five days behind real time",
+      "cadence": "monthly-or-faster",
+      "covers": "The world, 1940 to now",
+      "formats": "GRIB, NetCDF",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fema-flood-maps",
+      "name": "FEMA Flood Map Service Center",
+      "custodian": "Federal Emergency Management Agency",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://msc.fema.gov/portal/home",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The official public source of US flood hazard information: flood insurance rate maps and the National Flood Hazard Layer.",
+      "discipline": "water",
+      "subjects": [
+        "flood"
+      ],
+      "updates": "Continuous as maps are revised",
+      "cadence": "monthly-or-faster",
+      "covers": "United States",
+      "formats": "PDF maps, GIS data, map services",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": "FEMA's National Flood Hazard Layer page refused automated readers. The details are from the Map Service Center."
+    },
+    {
+      "id": "copernicus-marine",
+      "name": "Copernicus Marine Service",
+      "custodian": "Mercator Ocean International",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://marine.copernicus.eu/",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Ocean physics, sea ice and biogeochemistry: hindcasts, nowcasts and forecasts for the world's oceans and European seas.",
+      "discipline": "water",
+      "subjects": [
+        "waves",
+        "currents"
+      ],
+      "updates": "Daily for forecasts",
+      "cadence": "monthly-or-faster",
+      "covers": "Global ocean and European seas",
+      "formats": "NetCDF, Zarr; Python toolbox",
+      "licence": "Copernicus Marine licence: free and open",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "usgs-water-data",
+      "name": "USGS Water Data APIs",
+      "custodian": "US Geological Survey",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://api.waterdata.usgs.gov/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OGC API"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Streamflow, daily values, monitoring locations, water quality, statistics and flood impacts for US waters, through OGC-compliant APIs.",
+      "discipline": "water",
+      "subjects": [
+        "rivers",
+        "groundwater",
+        "flood"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "United States",
+      "formats": "JSON, GeoJSON, CSV",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": "The site offers an API key signup; the page does not say when a key is required."
+    },
+    {
+      "id": "epanet",
+      "name": "EPANET",
+      "custodian": "US Environmental Protection Agency",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.epa.gov/water-research/epanet",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Models flow, pressure, tank levels and water quality in drinking water distribution networks. Version 2.2 is dated July 2020.",
+      "discipline": "water",
+      "subjects": [
+        "water networks"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Desktop application and toolkit library",
+      "licence": "Public domain",
+      "terms": "open",
+      "status": null,
+      "note": "Development continues as an open project on GitHub."
+    },
+    {
+      "id": "epa-swmm",
+      "name": "Storm Water Management Model (SWMM)",
+      "custodian": "US Environmental Protection Agency",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.epa.gov/water-research/storm-water-management-model-swmm",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Rainfall-runoff, drainage and sewer network simulation for urban catchments. Version 5.2.4 came out in August 2023.",
+      "discipline": "water",
+      "subjects": [
+        "drainage",
+        "flood"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Desktop application and engine",
+      "licence": "Public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "hec-ras",
+      "name": "HEC-RAS",
+      "custodian": "US Army Corps of Engineers, Hydrologic Engineering Center",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.hec.usace.army.mil/software/hec-ras/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "One- and two-dimensional river hydraulics, sediment transport and flood inundation modelling. A 2025 beta is listed.",
+      "discipline": "water",
+      "subjects": [
+        "rivers",
+        "flood"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Desktop application",
+      "licence": "Free to use; not open source",
+      "terms": "free",
+      "status": null,
+      "note": "The page does not set out terms; it points to a support policy."
+    },
+    {
+      "id": "modflow",
+      "name": "MODFLOW 6",
+      "custodian": "US Geological Survey",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.usgs.gov/mission-areas/water-resources/science/modflow-and-related-programs",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The USGS groundwater flow model, the standard code for aquifer simulation, with related transport programs.",
+      "discipline": "water",
+      "subjects": [
+        "groundwater"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Source code and binaries",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "global-dam-watch",
+      "name": "Global Dam Watch database",
+      "custodian": "Global Dam Watch",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.globaldamwatch.org/database",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "A consensus global database of 41,145 river barriers and 35,295 reservoir outlines, merged from earlier dam datasets.",
+      "discipline": "water",
+      "subjects": [
+        "dams"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The world",
+      "formats": "Shapefile, geodatabase",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Downloads go through a request form."
+    }
+  ]
+}

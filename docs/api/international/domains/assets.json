@@ -1,0 +1,517 @@
+{
+  "name": "engineering.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "domain": {
+    "id": "assets",
+    "title": "Assets & networks",
+    "question": "What has already been built"
+  },
+  "count": 17,
+  "sources": [
+    {
+      "id": "fhwa-nbi",
+      "name": "National Bridge Inventory",
+      "custodian": "Federal Highway Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.fhwa.dot.gov/bridge/nbi.cfm",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "Inventory and inspection data for highway bridges on public roads in the US: location, design, condition ratings and traffic.",
+      "discipline": "civil",
+      "subjects": [
+        "bridges"
+      ],
+      "updates": "Yearly",
+      "cadence": "annual",
+      "covers": "Bridges on public roads in the United States",
+      "formats": "Delimited text files by state and year",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": "FHWA's pages returned server errors on the day. The LTBP InfoBridge portal also serves the data."
+    },
+    {
+      "id": "usace-nid",
+      "name": "National Inventory of Dams",
+      "custodian": "US Army Corps of Engineers",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://nid.sec.usace.army.mil/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Dams in the US with their owners, purpose, size, hazard potential and condition, together with an inventory of low-head dams.",
+      "discipline": "civil",
+      "subjects": [
+        "dams"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "Web application, CSV, GeoPackage, API",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "wri-gppd",
+      "name": "Global Power Plant Database",
+      "custodian": "World Resources Institute",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://datasets.wri.org/datasets/global-power-plant-database",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Power plants worldwide with capacity, fuel, location, ownership and generation. Version 1.3.0 was updated on 6 October 2025.",
+      "discipline": "energy",
+      "subjects": [
+        "power plants"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The world",
+      "formats": "CSV",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "gem-power-tracker",
+      "name": "Global Integrated Power Tracker",
+      "custodian": "Global Energy Monitor",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://globalenergymonitor.org/projects/global-integrated-power-tracker/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "More than 180,000 power facilities in over 200 countries and areas, from coal and gas to solar, wind and hydro, with their owners. Latest release September 2026.",
+      "discipline": "energy",
+      "subjects": [
+        "power plants"
+      ],
+      "updates": "About twice a year",
+      "cadence": "twice-yearly",
+      "covers": "The world",
+      "formats": "Excel, map",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Downloads go through a request form."
+    },
+    {
+      "id": "eia-860",
+      "name": "EIA-860 Annual Electric Generator Report",
+      "custodian": "US Energy Information Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.eia.gov/electricity/data/eia860/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Every US generator of one megawatt or more, with plant, technology, capacity, status and owner. Final 2025 data came out on 10 September 2026.",
+      "discipline": "energy",
+      "subjects": [
+        "power plants"
+      ],
+      "updates": "Yearly, with a monthly preliminary inventory (EIA-860M)",
+      "cadence": "annual",
+      "covers": "United States",
+      "formats": "Excel in ZIP archives",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "entsoe-transparency",
+      "name": "ENTSO-E Transparency Platform",
+      "custodian": "ENTSO-E",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://transparency.entsoe.eu/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Load, generation, transmission, balancing and outage data for the European grid, as required by EU transparency rules.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "European transmission systems",
+      "formats": "XML API, CSV and Excel exports",
+      "licence": "ENTSO-E terms",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "aemo-nemweb",
+      "name": "NEMWeb",
+      "custodian": "Australian Energy Market Operator",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.nemweb.com.au/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "Market and dispatch data files for Australia's National Electricity Market, from five-minute prices to generator output, in the MMS Data Model.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Every five minutes for current reports",
+      "cadence": "monthly-or-faster",
+      "covers": "National Electricity Market",
+      "formats": "Zipped CSV",
+      "licence": "AEMO copyright permissions",
+      "terms": "free",
+      "status": null,
+      "note": "The site refused automated readers on the day."
+    },
+    {
+      "id": "neso-data-portal",
+      "name": "NESO Data Portal",
+      "custodian": "National Energy System Operator",
+      "jurisdiction": "uk",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.neso.energy/data-portal",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN API"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Open data from Great Britain's system operator on demand, generation, balancing costs and more, each dataset under the NESO Open Licence.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Great Britain",
+      "formats": "CSV, JSON",
+      "licence": "NESO Open Licence",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "uswtdb",
+      "name": "US Wind Turbine Database",
+      "custodian": "USGS, Lawrence Berkeley National Laboratory and the American Clean Power Association",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://energy.usgs.gov/uswtdb/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "74,695 land-based and offshore wind turbines in 45 states, Guam and Puerto Rico, with location and turbine details. Version 7.2, November 2024.",
+      "discipline": "energy",
+      "subjects": [
+        "wind turbines"
+      ],
+      "updates": "Several releases a year until 2024",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "CSV, shapefile, viewer",
+      "licence": "Public domain; acknowledgement requested",
+      "terms": "open",
+      "status": null,
+      "note": "The latest version listed when checked was dated 20 November 2024."
+    },
+    {
+      "id": "iaea-pris",
+      "name": "Power Reactor Information System (PRIS)",
+      "custodian": "International Atomic Energy Agency",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://pris.iaea.org/pris/home.aspx",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Nuclear power reactors worldwide, operating, under construction and shut down, with design, capacity and operating history.",
+      "discipline": "energy",
+      "subjects": [
+        "nuclear reactors"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "The world",
+      "formats": "Web statistics",
+      "licence": "IAEA terms",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "phmsa-npms",
+      "name": "National Pipeline Mapping System public viewer",
+      "custodian": "Pipeline and Hazardous Materials Safety Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.npms.phmsa.dot.gov/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A public map of hazardous liquid and gas transmission pipelines under PHMSA's jurisdiction, by county.",
+      "discipline": "energy",
+      "subjects": [
+        "pipelines"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "Map viewer",
+      "licence": "View only",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Fuller data, through PIMMA, is restricted to government officials and pipeline operators."
+    },
+    {
+      "id": "global-dam-watch",
+      "name": "Global Dam Watch database",
+      "custodian": "Global Dam Watch",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.globaldamwatch.org/database",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "A consensus global database of 41,145 river barriers and 35,295 reservoir outlines, merged from earlier dam datasets.",
+      "discipline": "water",
+      "subjects": [
+        "dams"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The world",
+      "formats": "Shapefile, geodatabase",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Downloads go through a request form."
+    },
+    {
+      "id": "bts-ntad",
+      "name": "National Transportation Atlas Database",
+      "custodian": "Bureau of Transportation Statistics",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.bts.gov/ntad",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "ArcGIS REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "About 90 national geospatial datasets of transport facilities, networks and terminals, each with FGDC metadata.",
+      "discipline": "transport",
+      "subjects": [
+        "transport networks",
+        "bridges"
+      ],
+      "updates": "Continuous since 2016",
+      "cadence": "monthly-or-faster",
+      "covers": "United States",
+      "formats": "GIS files and map services",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "faa-nasr",
+      "name": "NASR 28-day subscription",
+      "custodian": "Federal Aviation Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The FAA's aeronautical data on airports, runways, navigation aids, airways and airspace, issued every 28 days.",
+      "discipline": "transport",
+      "subjects": [
+        "airports",
+        "transport networks"
+      ],
+      "updates": "Every 28 days",
+      "cadence": "monthly-or-faster",
+      "covers": "US National Airspace System",
+      "formats": "Zip archives of data files",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "openstreetmap",
+      "name": "OpenStreetMap",
+      "custodian": "OpenStreetMap Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.openstreetmap.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "OSM API",
+        "PBF"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The open, volunteer-built map of the world, including power lines, substations, pipelines, roads, railways and buildings.",
+      "discipline": "cross",
+      "subjects": [
+        "power systems",
+        "transport networks",
+        "buildings"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "The world",
+      "formats": "OSM XML, PBF; minutely diffs",
+      "licence": "ODbL 1.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "overture-maps",
+      "name": "Overture Maps",
+      "custodian": "Overture Maps Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "GeoParquet"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Open map data in themes for buildings, transportation, places, addresses, divisions and base layers, merged from OpenStreetMap and other sources.",
+      "discipline": "cross",
+      "subjects": [
+        "buildings",
+        "transport networks"
+      ],
+      "updates": "Monthly releases",
+      "cadence": "monthly-or-faster",
+      "covers": "The world",
+      "formats": "GeoParquet on cloud storage",
+      "licence": "ODbL for most themes; CDLA Permissive 2.0 for places",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "hifld-open",
+      "name": "HIFLD Open",
+      "custodian": "US Department of Homeland Security",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://hifld-geoplatform.hub.arcgis.com/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "More than 500 national infrastructure layers from dozens of federal agencies, from power plants to bridges and hospitals. DHS removed public access on 26 August 2025.",
+      "discipline": "cross",
+      "subjects": [
+        "power systems",
+        "transport networks",
+        "dams"
+      ],
+      "updates": "None",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "Archived as CSV, KML and shapefile",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": "ended",
+      "note": "The Data Rescue Project archived the layers in DataLumos. A volunteer effort, HIFLD Next, aims to keep them up to date."
+    }
+  ]
+}

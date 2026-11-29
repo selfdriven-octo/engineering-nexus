@@ -1,0 +1,3067 @@
+{
+  "name": "engineering.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "home": "https://engineering.nexus/international/",
+  "agents": "https://engineering.nexus/agents/",
+  "domains": [
+    {
+      "id": "properties",
+      "title": "Materials & properties"
+    },
+    {
+      "id": "parts",
+      "title": "Parts & designs"
+    },
+    {
+      "id": "loads",
+      "title": "Sites & loads"
+    },
+    {
+      "id": "tools",
+      "title": "Models & tools"
+    },
+    {
+      "id": "assets",
+      "title": "Assets & networks"
+    },
+    {
+      "id": "failures",
+      "title": "Failures & safety"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "materials",
+      "name": "Materials & chemistry"
+    },
+    {
+      "id": "mechanical",
+      "name": "Mechanical & manufacturing"
+    },
+    {
+      "id": "electrical",
+      "name": "Electrical & electronic"
+    },
+    {
+      "id": "civil",
+      "name": "Civil & structural"
+    },
+    {
+      "id": "geo",
+      "name": "Geotechnical & earth"
+    },
+    {
+      "id": "energy",
+      "name": "Energy & power"
+    },
+    {
+      "id": "water",
+      "name": "Water & environment"
+    },
+    {
+      "id": "transport",
+      "name": "Transport & aerospace"
+    },
+    {
+      "id": "cross",
+      "name": "Cross-discipline"
+    }
+  ],
+  "count": 99,
+  "sources": [
+    {
+      "id": "materials-project",
+      "name": "Materials Project",
+      "custodian": "Lawrence Berkeley National Laboratory",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://docs.materialsproject.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "OPTIMADE"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Computed structures and properties for inorganic materials, from band gaps and elastic tensors to battery electrodes, built by density functional theory.",
+      "discipline": "materials",
+      "subjects": [
+        "crystal structures",
+        "computed properties"
+      ],
+      "updates": "New database versions several times a year; v2026.04.13 was the latest listed",
+      "cadence": "irregular",
+      "covers": "Inorganic crystalline materials, computed",
+      "formats": "JSON API with a Python client; bulk copy on AWS Open Data",
+      "licence": "CC BY 4.0; part of the data is released for non-commercial use only",
+      "terms": "open",
+      "status": null,
+      "note": "Every API call needs a free account's key. The API separates data released for commercial and non-commercial use."
+    },
+    {
+      "id": "nist-chemistry-webbook",
+      "name": "NIST Chemistry WebBook",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://webbook.nist.gov/chemistry/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Thermochemical, thermophysical and spectral data for over 40,000 compounds, published as NIST Standard Reference Database 69.",
+      "discipline": "materials",
+      "subjects": [
+        "thermochemistry",
+        "thermophysical properties"
+      ],
+      "updates": "Data last updated in 2025",
+      "cadence": "irregular",
+      "covers": "Over 40,000 compounds and their reactions",
+      "formats": "Web pages; spectra as downloadable files",
+      "licence": "NIST Standard Reference Data copyright, under the Standard Reference Data Act",
+      "terms": "free",
+      "status": null,
+      "note": "NIST says it reserves the right to charge for access to the database in future."
+    },
+    {
+      "id": "nist-jarvis",
+      "name": "JARVIS",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://jarvis.nist.gov/",
+      "access": [
+        "API",
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "OPTIMADE"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "DFT data for more than 80,000 materials and PBEsol data for more than 800,000, with force-field data, machine-learning models and a leaderboard of over 300 benchmarks.",
+      "discipline": "materials",
+      "subjects": [
+        "computed properties",
+        "benchmarks"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Bulk, 2D and interface materials, computed",
+      "formats": "OPTIMADE API, FigShare downloads, jarvis-tools Python package",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Registration for the web apps is free. Bulk data is published on FigShare."
+    },
+    {
+      "id": "oqmd",
+      "name": "Open Quantum Materials Database (OQMD)",
+      "custodian": "Northwestern University (Wolverton group)",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://oqmd.org/",
+      "access": [
+        "Download",
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "DFT-calculated thermodynamic and structural properties of compounds. The project recommends downloading the whole database for large-scale work.",
+      "discipline": "materials",
+      "subjects": [
+        "computed properties",
+        "phase stability"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Known and hypothetical inorganic compounds",
+      "formats": "Database dump, REST API, web search",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The download page turns away automated readers. The licence is taken from the project's published papers."
+    },
+    {
+      "id": "aflow",
+      "name": "AFLOW",
+      "custodian": "Duke University, Center for Extreme Materials",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://aflow.org/API/aflux/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Computed materials data searchable by ICSD number, AFLOW identifier or property range, through the AFLUX query language returning JSON.",
+      "discipline": "materials",
+      "subjects": [
+        "computed properties"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Inorganic compounds and alloys, computed",
+      "formats": "JSON (AFLUX), web search",
+      "licence": "Scientific, academic and non-commercial use only",
+      "terms": "free",
+      "status": null,
+      "note": "The data licence prohibits commercial use."
+    },
+    {
+      "id": "nomad",
+      "name": "NOMAD",
+      "custodian": "FAIRmat (NFDI) and Humboldt-Universität zu Berlin",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://nomad-lab.eu/nomad-lab/",
+      "access": [
+        "API",
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "OPTIMADE"
+      ],
+      "key_required": false,
+      "checked": null,
+      "description": "A repository for materials science data, from first-principles calculations to experiments, with uploads published under DOIs.",
+      "discipline": "materials",
+      "subjects": [
+        "computed properties",
+        "experimental data"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Uploaded materials science datasets",
+      "formats": "REST API, archives of raw and processed files",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The site sent automated readers round a redirect loop on the day. Details are from NOMAD's published dataset records."
+    },
+    {
+      "id": "cod",
+      "name": "Crystallography Open Database",
+      "custodian": "Crystallography Open Database",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://www.crystallography.net/cod/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "CIF"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "512,960 crystal structures of organic, inorganic and metal-organic compounds and minerals, excluding biopolymers.",
+      "discipline": "materials",
+      "subjects": [
+        "crystal structures"
+      ],
+      "updates": "Continuous deposits",
+      "cadence": "monthly-or-faster",
+      "covers": "Small-molecule and mineral crystal structures",
+      "formats": "CIF files; bulk copies by Subversion or rsync",
+      "licence": "Public domain, as placed by contributors",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ccdc-csd",
+      "name": "Cambridge Structural Database",
+      "custodian": "Cambridge Crystallographic Data Centre",
+      "jurisdiction": "uk",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://www.ccdc.cam.ac.uk/solutions/software/csd/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "More than 1.4 million validated organic and metal-organic crystal structures. Full use is by subscription; single structures can be viewed through Access Structures.",
+      "discipline": "materials",
+      "subjects": [
+        "crystal structures"
+      ],
+      "updates": "Several data updates a year",
+      "cadence": "irregular",
+      "covers": "Organic and metal-organic crystal structures",
+      "formats": "Desktop software and web search",
+      "licence": "Subscription",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": null
+    },
+    {
+      "id": "nims-matnavi",
+      "name": "MatNavi",
+      "custodian": "National Institute for Materials Science (NIMS)",
+      "jurisdiction": "japan",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://mits.nims.go.jp/en/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "NIMS databases for polymers (PoLyInfo), inorganic crystals and phase diagrams (AtomWork), metals, creep and fatigue data sheets, diffusion and thermophysical properties.",
+      "discipline": "materials",
+      "subjects": [
+        "polymers",
+        "metals",
+        "creep and fatigue"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Polymers, inorganic materials, metals and alloys",
+      "formats": "Web search",
+      "licence": "NIMS terms of use; mass downloading and scraping are prohibited",
+      "terms": "free",
+      "status": null,
+      "note": "Registration needs an email domain that NIMS has registered for your organisation. AtomWork-Adv, which adds downloads, is paid."
+    },
+    {
+      "id": "matweb",
+      "name": "MatWeb",
+      "custodian": "MatWeb",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://www.matweb.com/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "Data sheets for more than 185,000 metals, plastics, ceramics and composites, free to view on screen.",
+      "discipline": "materials",
+      "subjects": [
+        "metals",
+        "polymers",
+        "ceramics"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Supplier and generic material data sheets",
+      "formats": "Web pages; export for Premium members",
+      "licence": "MatWeb licence agreement",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Export to CSV and to FEA material formats is a Premium feature, listed at US$99.95 a year. The home page refused automated readers; details are from MatWeb's membership pages."
+    },
+    {
+      "id": "campus-plastics",
+      "name": "CAMPUS plastics database",
+      "custodian": "CAMPUS (participating resin producers)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://www.campusplastics.com/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Free data sheets for plastic resins from participating producers, measured to uniform standards so that grades can be compared.",
+      "discipline": "materials",
+      "subjects": [
+        "polymers"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Commercial plastic grades",
+      "formats": "Web data sheets in several languages",
+      "licence": "Publisher terms not stated on the page",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "pubchem",
+      "name": "PubChem",
+      "custodian": "NCBI, US National Library of Medicine",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/docs/programmatic-access",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST (PUG-REST)"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Chemical substances and compounds with structures, identifiers, properties, safety and toxicity data, linked to literature and patents.",
+      "discipline": "materials",
+      "subjects": [
+        "chemicals",
+        "chemical safety"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Over a hundred million compounds from hundreds of depositors",
+      "formats": "JSON, XML, CSV, SDF; bulk files by FTP",
+      "licence": "Mostly public domain; deposited records keep their depositors' terms",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "echa-chem",
+      "name": "ECHA CHEM",
+      "custodian": "European Chemicals Agency",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://chem.echa.europa.eu/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The public database of substances registered under REACH and notified under CLP, with identities, classifications and registration dossiers.",
+      "discipline": "materials",
+      "subjects": [
+        "chemicals",
+        "chemical safety"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Substances on the EU market",
+      "formats": "Web application with exports",
+      "licence": "ECHA legal notice",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "mmpds",
+      "name": "MMPDS (Metallic Materials Properties Development and Standardization)",
+      "custodian": "Battelle Memorial Institute",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://www.mmpds.org/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Statistically based design allowables for metallic materials and fasteners used in aerospace. The current edition is MMPDS-2026.",
+      "discipline": "transport",
+      "subjects": [
+        "metals",
+        "design allowables"
+      ],
+      "updates": "New edition about every year",
+      "cadence": "annual",
+      "covers": "Aerospace metals and fasteners",
+      "formats": "Handbook (PDF), sold",
+      "licence": "Battelle copyright; purchase required",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "The successor to MIL-HDBK-5, written with government, industry and academic contributors."
+    },
+    {
+      "id": "freecad-library",
+      "name": "FreeCAD parts library",
+      "custodian": "FreeCAD community",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://github.com/FreeCAD/FreeCAD-library",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A community collection of mechanical, electrical and architectural parts as FreeCAD and STEP files.",
+      "discipline": "mechanical",
+      "subjects": [
+        "CAD models"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Fasteners, profiles, electrical parts, architectural parts and symbols",
+      "formats": "FCStd, STEP",
+      "licence": "CC BY 3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Kept by the community, not the FreeCAD project. Each part is attributed to its author."
+    },
+    {
+      "id": "kicad-libraries",
+      "name": "KiCad libraries",
+      "custodian": "KiCad project",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.kicad.org/libraries/license/",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The official schematic symbols, PCB footprints and 3D models that ship with KiCad.",
+      "discipline": "electrical",
+      "subjects": [
+        "electronic components",
+        "CAD models"
+      ],
+      "updates": "With KiCad releases and continuously in Git",
+      "cadence": "monthly-or-faster",
+      "covers": "Tens of thousands of symbols and footprints",
+      "formats": "KiCad symbol and footprint files, STEP and VRML models",
+      "licence": "CC BY-SA 4.0 with an exception for designs",
+      "terms": "open",
+      "status": null,
+      "note": "Designs that use the parts need not carry the licence or an attribution. Redistributing the libraries as a collection must keep both."
+    },
+    {
+      "id": "nexar-octopart",
+      "name": "Nexar API (Octopart data)",
+      "custodian": "Altium (Nexar)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://nexar.com/api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "GraphQL"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Electronic component data from Octopart: parts, specifications, datasheets, distributor stock and prices, through a GraphQL API.",
+      "discipline": "electrical",
+      "subjects": [
+        "electronic components"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Electronic components from many manufacturers and distributors",
+      "formats": "GraphQL (JSON)",
+      "licence": "Nexar terms; paid plans",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "The free evaluation plan covers up to 100 matched parts. Beyond that the page offers only an enterprise plan."
+    },
+    {
+      "id": "snapmagic",
+      "name": "SnapMagic Search",
+      "custodian": "SnapMagic (formerly SnapEDA)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.snapeda.com/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Schematic symbols, PCB footprints and 3D models for 10 million parts from more than 2,500 manufacturers.",
+      "discipline": "electrical",
+      "subjects": [
+        "electronic components",
+        "CAD models"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "",
+      "formats": "Symbols and footprints for major PCB tools; STEP models",
+      "licence": "SnapMagic terms",
+      "terms": "free",
+      "status": null,
+      "note": "Downloads need an account. A pricing page lists paid features."
+    },
+    {
+      "id": "ocp-contributions",
+      "name": "OCP Contributions Database",
+      "custodian": "Open Compute Project Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.opencompute.org/contributions",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "946 specifications, design files and site assessments for data-centre hardware, from servers and racks to power and cooling.",
+      "discipline": "electrical",
+      "subjects": [
+        "reference designs",
+        "data centres"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Data-centre hardware designs",
+      "formats": "Specifications (PDF) and design files",
+      "licence": "Set per contribution under OCP's contribution agreements",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ohwr",
+      "name": "Open Hardware Repository",
+      "custodian": "CERN",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://ohwr.org/",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Open electronics and instrument designs from CERN and other research laboratories, with schematics, layouts and firmware.",
+      "discipline": "electrical",
+      "subjects": [
+        "reference designs",
+        "electronic components"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Research hardware projects",
+      "formats": "Design files in each project's repository",
+      "licence": "Set per project, mostly CERN Open Hardware Licence",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "aisc-shapes",
+      "name": "AISC Shapes Database v16.0",
+      "custodian": "American Institute of Steel Construction",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.aisc.org/publications/steel-construction-manual-resources/16th-ed-steel-construction-manual/aisc-shapes-database-v16.0/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Dimensions and properties of the steel sections in the 16th edition Steel Construction Manual, in US customary and metric units.",
+      "discipline": "civil",
+      "subjects": [
+        "steel sections"
+      ],
+      "updates": "With each edition of the Manual",
+      "cadence": "irregular",
+      "covers": "US rolled and hollow steel sections",
+      "formats": "Excel",
+      "licence": "AISC copyright",
+      "terms": "free",
+      "status": null,
+      "note": "Follows the EDI naming convention for structural steel shapes."
+    },
+    {
+      "id": "steel-blue-book",
+      "name": "Interactive Blue Book",
+      "custodian": "SCI, BCSA and Steel for Life",
+      "jurisdiction": "uk",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.steelforlifebluebook.co.uk/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Dimensions, properties and resistances of UK open and hollow steel sections, to Eurocode 3 with the UK National Annex and to BS 5950.",
+      "discipline": "civil",
+      "subjects": [
+        "steel sections"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "UK beams, columns, piles, channels, angles, tees and hollow sections",
+      "formats": "Web tables",
+      "licence": "Publisher copyright",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "iea-15mw-rwt",
+      "name": "IEA 15 MW offshore reference wind turbine",
+      "custodian": "IEA Wind TCP (NREL, DTU and partners)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://github.com/IEAWindSystems/IEA-15-240-RWT",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Git",
+        "windIO"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A complete public design of a 15 MW offshore wind turbine, with OpenFAST and HAWC2 inputs, WISDEM optimisation files and CAD where available.",
+      "discipline": "energy",
+      "subjects": [
+        "wind turbines",
+        "reference designs"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Rotor, nacelle, tower and floating and fixed foundations",
+      "formats": "OpenFAST, HAWC2, YAML, CAD",
+      "licence": "Apache 2.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "cec-solar-equipment",
+      "name": "Solar Equipment Lists",
+      "custodian": "California Energy Commission",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.energy.ca.gov/programs-and-topics/programs/solar-equipment-lists",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "PV modules, inverters, meters and battery systems that meet recognised safety and performance criteria, with their rated performance.",
+      "discipline": "energy",
+      "subjects": [
+        "solar equipment",
+        "batteries"
+      ],
+      "updates": "Three times a month: the 1st, 11th and 21st",
+      "cadence": "monthly-or-faster",
+      "covers": "Equipment listed for California programmes",
+      "formats": "Excel, online application",
+      "licence": "State of California public records",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "eclass",
+      "name": "ECLASS",
+      "custodian": "ECLASS e.V.",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://eclass.eu/en/eclass-standard/licenses",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A classification and property dictionary for products and services, used to describe parts in catalogues and digital twins.",
+      "discipline": "cross",
+      "subjects": [
+        "product classification"
+      ],
+      "updates": "Yearly releases with update files",
+      "cadence": "annual",
+      "covers": "Products and services across industries",
+      "formats": "BASIC and ADVANCED exports",
+      "licence": "Paid licence priced by company size; included with membership",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": null
+    },
+    {
+      "id": "asce-hazard-tool",
+      "name": "ASCE Hazard Tool",
+      "custodian": "American Society of Civil Engineers",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://ascehazardtool.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Site design parameters for wind, seismic, snow, ice, rain, flood, tsunami and tornado loads under the ASCE 7 standard, from the 2010 edition on.",
+      "discipline": "civil",
+      "subjects": [
+        "wind",
+        "seismic hazard",
+        "snow and ice",
+        "flood"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "Web reports",
+      "licence": "ASCE terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page does not say which reports are free. ATC's free tool closed at the end of 2024 and points its users here."
+    },
+    {
+      "id": "atc-hazards",
+      "name": "ATC Hazards by Location",
+      "custodian": "Applied Technology Council",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://hazards.atcouncil.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Free design hazard lookups that served the profession for many years. The service closed on 31 December 2024.",
+      "discipline": "civil",
+      "subjects": [
+        "wind",
+        "seismic hazard"
+      ],
+      "updates": "None",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "None now",
+      "licence": "Not applicable",
+      "terms": "free",
+      "status": "ended",
+      "note": "The site now directs users to the ASCE Hazard Tool."
+    },
+    {
+      "id": "peer-ngawest2",
+      "name": "PEER NGA-West2 ground motion database",
+      "custodian": "Pacific Earthquake Engineering Research Center (UC Berkeley)",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://ngawest2.berkeley.edu/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Recorded ground motions from shallow crustal earthquakes in active regions worldwide, with metadata, used to select and scale records for design.",
+      "discipline": "civil",
+      "subjects": [
+        "seismic hazard",
+        "ground motions"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Worldwide shallow crustal earthquakes",
+      "formats": "Acceleration time series",
+      "licence": "Copyright the Regents of the University of California; acknowledge PEER",
+      "terms": "free",
+      "status": null,
+      "note": "Downloads are capped at about 200 records every two weeks. A university or company email is required, and from 2 July 2026 accounts move to a one-year membership."
+    },
+    {
+      "id": "usgs-hazard-tool",
+      "name": "USGS Unified Hazard Tool and seismic design web services",
+      "custodian": "US Geological Survey",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://earthquake.usgs.gov/hazards/interactive/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Probabilistic seismic hazard from the US National Seismic Hazard Model, with the web services behind ASCE 7 seismic design values.",
+      "discipline": "geo",
+      "subjects": [
+        "seismic hazard"
+      ],
+      "updates": "With each National Seismic Hazard Model",
+      "cadence": "irregular",
+      "covers": "United States and territories",
+      "formats": "Web tool, JSON services, downloadable hazard grids",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "gem-global-hazard",
+      "name": "GEM Global Seismic Hazard Map",
+      "custodian": "Global Earthquake Model (GEM) Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.globalquakemodel.org/product/global-seismic-hazard-map",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The worldwide seismic hazard map assembled from regional models. Version 2026.1 replaced 2023.1.",
+      "discipline": "geo",
+      "subjects": [
+        "seismic hazard"
+      ],
+      "updates": "Every few years",
+      "cadence": "irregular",
+      "covers": "The world",
+      "formats": "Vector and raster maps, poster, online viewer",
+      "licence": "CC BY-NC-SA 4.0 for the map; CC BY-SA 4.0 for the poster",
+      "terms": "free",
+      "status": null,
+      "note": "Commercial use needs a separate licence. A fuller set of up to 42 layers is available on request."
+    },
+    {
+      "id": "ga-nsha",
+      "name": "National Seismic Hazard Assessment",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.ga.gov.au/about/projects/safety/nsha",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Australia's national seismic hazard model: hazard values and maps published through Geoscience Australia's data catalogue.",
+      "discipline": "geo",
+      "subjects": [
+        "seismic hazard"
+      ],
+      "updates": "Every few years",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "Maps, grids and reports",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The project page does not name the latest model; its data sits in the agency's catalogue."
+    },
+    {
+      "id": "efehr-eshm20",
+      "name": "European Seismic Hazard Model 2020 (ESHM20)",
+      "custodian": "EFEHR",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.efehr.org/earthquake-hazard/data-access/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Europe's updated earthquake hazard model, explored on the hazard.EFEHR platform and downloadable in full from a public GitLab repository.",
+      "discipline": "geo",
+      "subjects": [
+        "seismic hazard"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Europe and Türkiye",
+      "formats": "Hazard curves, maps and model files",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "soilgrids",
+      "name": "SoilGrids",
+      "custodian": "ISRIC World Soil Information",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://isric.org/explore/soilgrids",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "OGC WCS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Global maps of 14 soil properties, among them pH, organic carbon, bulk density, sand, silt and clay, at 250 m for six depth intervals.",
+      "discipline": "geo",
+      "subjects": [
+        "soils"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The world",
+      "formats": "GeoTIFF; map services",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The REST API was paused when checked, with no date to restore it."
+    },
+    {
+      "id": "opentopography",
+      "name": "OpenTopography",
+      "custodian": "San Diego Supercomputer Center (UC San Diego) and partners",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://opentopography.org/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "High-resolution lidar point clouds and elevation models, plus global DEMs such as Copernicus, with processing tools and a point elevation API.",
+      "discipline": "geo",
+      "subjects": [
+        "terrain"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "US-heavy lidar collection and global DEMs",
+      "formats": "LAZ, GeoTIFF",
+      "licence": "Set per dataset",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "copernicus-dem",
+      "name": "Copernicus DEM",
+      "custodian": "European Space Agency and European Commission",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "A global digital surface model at 30 m (GLO-30) and 90 m (GLO-90).",
+      "discipline": "geo",
+      "subjects": [
+        "terrain"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The world",
+      "formats": "GeoTIFF tiles",
+      "licence": "Free worldwide, with attribution when distributed or adapted",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "bgs-borehole-records",
+      "name": "BGS borehole records",
+      "custodian": "British Geological Survey",
+      "jurisdiction": "uk",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.bgs.ac.uk/information-hub/borehole-records/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "More than a million scanned records of onshore boreholes, shafts and wells, free to view online through GeoIndex.",
+      "discipline": "geo",
+      "subjects": [
+        "boreholes",
+        "soils"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Great Britain, onshore",
+      "formats": "Scanned logs through a map viewer",
+      "licence": "BGS terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "global-wind-atlas",
+      "name": "Global Wind Atlas",
+      "custodian": "DTU Wind and the World Bank Group",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://globalwindatlas.info/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Mean wind speed and wind power density across the world at high resolution, for finding and screening wind sites.",
+      "discipline": "energy",
+      "subjects": [
+        "wind"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The world, land and near-shore",
+      "formats": "Map application with GIS downloads",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The site's licence page did not load for this register. Check its terms before reuse."
+    },
+    {
+      "id": "pvgis",
+      "name": "PVGIS",
+      "custodian": "European Commission, Joint Research Centre",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis_en",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Solar radiation and photovoltaic yield for any location. Version 5.3 is in production and PVGIS 6, with solar data to 2025, is in beta.",
+      "discipline": "energy",
+      "subjects": [
+        "solar"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Most of the world",
+      "formats": "Web tool; JSON and CSV from the API",
+      "licence": "JRC usage conditions",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nsrdb",
+      "name": "National Solar Radiation Database (NSRDB)",
+      "custodian": "National Renewable Energy Laboratory",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://nsrdb.nrel.gov/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Hourly and half-hourly global horizontal, direct normal and diffuse irradiance with weather, for the US and a growing set of other countries.",
+      "discipline": "energy",
+      "subjects": [
+        "solar"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "United States and a growing set of other countries",
+      "formats": "CSV, HDF5",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The API needs a free developer key."
+    },
+    {
+      "id": "noaa-atlas14",
+      "name": "NOAA Atlas 14 Precipitation Frequency Data Server",
+      "custodian": "NOAA National Weather Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://hdsc.nws.noaa.gov/pfds/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Rainfall depth and intensity for a range of durations and return periods, with confidence intervals, for US states and territories.",
+      "discipline": "water",
+      "subjects": [
+        "rainfall"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "US states, Puerto Rico, US Virgin Islands and selected Pacific islands",
+      "formats": "Tables, graphs, ASCII grids, GIS grids, temporal distributions",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": "NOAA Atlas 15 is being developed to replace it."
+    },
+    {
+      "id": "bom-design-rainfall",
+      "name": "Design Rainfall Data System (2016 IFDs)",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.bom.gov.au/water/designRainfalls/revised-ifd/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Intensity-frequency-duration design rainfall for any point in Australia, including rare sub-daily events. It replaced the ARR87 and interim 2013 values.",
+      "discipline": "water",
+      "subjects": [
+        "rainfall"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "Tables and charts; CSV templates for many points",
+      "licence": "Bureau of Meteorology copyright and conditions of use",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "era5",
+      "name": "ERA5 hourly data on single levels",
+      "custodian": "ECMWF, Copernicus Climate Change Service",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CDS API"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Hourly reanalysis of the atmosphere, land surface and ocean waves from 1940 to the present, at 0.25 degrees.",
+      "discipline": "water",
+      "subjects": [
+        "wind",
+        "temperature",
+        "rainfall",
+        "waves"
+      ],
+      "updates": "Daily, about five days behind real time",
+      "cadence": "monthly-or-faster",
+      "covers": "The world, 1940 to now",
+      "formats": "GRIB, NetCDF",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fema-flood-maps",
+      "name": "FEMA Flood Map Service Center",
+      "custodian": "Federal Emergency Management Agency",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://msc.fema.gov/portal/home",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The official public source of US flood hazard information: flood insurance rate maps and the National Flood Hazard Layer.",
+      "discipline": "water",
+      "subjects": [
+        "flood"
+      ],
+      "updates": "Continuous as maps are revised",
+      "cadence": "monthly-or-faster",
+      "covers": "United States",
+      "formats": "PDF maps, GIS data, map services",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": "FEMA's National Flood Hazard Layer page refused automated readers. The details are from the Map Service Center."
+    },
+    {
+      "id": "copernicus-marine",
+      "name": "Copernicus Marine Service",
+      "custodian": "Mercator Ocean International",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://marine.copernicus.eu/",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Ocean physics, sea ice and biogeochemistry: hindcasts, nowcasts and forecasts for the world's oceans and European seas.",
+      "discipline": "water",
+      "subjects": [
+        "waves",
+        "currents"
+      ],
+      "updates": "Daily for forecasts",
+      "cadence": "monthly-or-faster",
+      "covers": "Global ocean and European seas",
+      "formats": "NetCDF, Zarr; Python toolbox",
+      "licence": "Copernicus Marine licence: free and open",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "usgs-water-data",
+      "name": "USGS Water Data APIs",
+      "custodian": "US Geological Survey",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://api.waterdata.usgs.gov/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OGC API"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Streamflow, daily values, monitoring locations, water quality, statistics and flood impacts for US waters, through OGC-compliant APIs.",
+      "discipline": "water",
+      "subjects": [
+        "rivers",
+        "groundwater",
+        "flood"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "United States",
+      "formats": "JSON, GeoJSON, CSV",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": "The site offers an API key signup; the page does not say when a key is required."
+    },
+    {
+      "id": "cantera",
+      "name": "Cantera",
+      "custodian": "Cantera developers",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://cantera.org/",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open suite for chemical kinetics, thermodynamics and transport, used to embed detailed chemistry in combustion and process models.",
+      "discipline": "materials",
+      "subjects": [
+        "thermochemistry",
+        "combustion"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Python, C++, MATLAB and Fortran interfaces; YAML mechanisms",
+      "licence": "BSD-3-Clause",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "openfoam",
+      "name": "OpenFOAM",
+      "custodian": "OpenFOAM Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://openfoam.org/",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open toolbox for computational fluid dynamics, from incompressible flow to heat transfer and combustion. Version 14 came out on 14 July 2026.",
+      "discipline": "mechanical",
+      "subjects": [
+        "fluid dynamics"
+      ],
+      "updates": "A major version about once a year, with patch releases",
+      "cadence": "annual",
+      "covers": "",
+      "formats": "Source code and Linux packages",
+      "licence": "GNU GPL v3",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "code-aster",
+      "name": "code_aster",
+      "custodian": "EDF",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://code-aster.org/",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A finite element solver for structural mechanics, thermal analysis and dynamics, developed by EDF's R&D department.",
+      "discipline": "mechanical",
+      "subjects": [
+        "finite elements"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Source code and packages",
+      "licence": "GNU GPL",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "freecad",
+      "name": "FreeCAD",
+      "custodian": "FreeCAD project",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.freecad.org/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git",
+        "STEP",
+        "IFC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Parametric 3D CAD with workbenches for finite element analysis, CAM and BIM. Version 1.1 is current.",
+      "discipline": "mechanical",
+      "subjects": [
+        "CAD models",
+        "finite elements"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Desktop application; FCStd, STEP, IFC",
+      "licence": "GNU LGPL 2.0 or later",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "openmodelica",
+      "name": "OpenModelica",
+      "custodian": "Open Source Modelica Consortium",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://openmodelica.org/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Modelica",
+        "FMI"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Modelling and simulation of multi-domain physical systems in the Modelica language. Version 1.27.1 is dated 8 September 2026.",
+      "discipline": "mechanical",
+      "subjects": [
+        "system simulation"
+      ],
+      "updates": "Several releases a year",
+      "cadence": "quarterly",
+      "covers": "",
+      "formats": "Desktop application, compiler, FMUs",
+      "licence": "OSMC Public License",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nist-ambench",
+      "name": "AM Bench",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.nist.gov/ambench",
+      "access": [
+        "Download",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Tightly controlled additive manufacturing benchmark measurements, run in 2018, 2022 and 2025 so that simulations can be tested against them. AM Bench 2028 is planned.",
+      "discipline": "mechanical",
+      "subjects": [
+        "additive manufacturing",
+        "benchmarks"
+      ],
+      "updates": "A benchmark set every three years",
+      "cadence": "irregular",
+      "covers": "Metal and polymer additive manufacturing",
+      "formats": "Measurement datasets and problem statements",
+      "licence": "NIST data, archived for public use",
+      "terms": "free",
+      "status": null,
+      "note": "The page does not name a licence."
+    },
+    {
+      "id": "ercoftac-kbwiki",
+      "name": "ERCOFTAC Knowledge Base Wiki",
+      "custodian": "ERCOFTAC",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://kbwiki.ercoftac.org/w/index.php/Main_Page",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "CFD application challenges and underlying flow test cases, with reference data and best-practice advice.",
+      "discipline": "mechanical",
+      "subjects": [
+        "fluid dynamics",
+        "benchmarks"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Wiki pages with data files",
+      "licence": "ERCOFTAC KB Licence",
+      "terms": "free",
+      "status": null,
+      "note": "Reuse is allowed with attribution. Rights to AI training and text and data mining are reserved."
+    },
+    {
+      "id": "kicad",
+      "name": "KiCad",
+      "custodian": "KiCad project",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.kicad.org/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Schematic capture and printed circuit board design, with a SPICE simulator. Version 10.0.8 came out on 30 October 2026.",
+      "discipline": "electrical",
+      "subjects": [
+        "circuits"
+      ],
+      "updates": "Several point releases a year",
+      "cadence": "quarterly",
+      "covers": "",
+      "formats": "Desktop application",
+      "licence": "GNU GPL v3 or later",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ngspice",
+      "name": "ngspice",
+      "custodian": "ngspice project",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://ngspice.sourceforge.io/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "SPICE"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The open circuit simulator descended from Berkeley SPICE, used inside KiCad and other tools for analogue and mixed-signal simulation.",
+      "discipline": "electrical",
+      "subjects": [
+        "circuits"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Source code and binaries",
+      "licence": "Modified BSD",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "opensees",
+      "name": "OpenSees",
+      "custodian": "Pacific Earthquake Engineering Research Center (UC Berkeley)",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://opensees.berkeley.edu/",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A software framework for simulating the earthquake response of structural and geotechnical systems. Version 3.8.0 came out in February 2026.",
+      "discipline": "civil",
+      "subjects": [
+        "finite elements",
+        "seismic hazard"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Source code, Tcl and Python interpreters",
+      "licence": "Open source under UC copyright terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "energyplus",
+      "name": "EnergyPlus",
+      "custodian": "US Department of Energy (NREL lead)",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://energyplus.net/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Whole-building energy simulation for heating, cooling, lighting, ventilation and water use, run by most building energy tools.",
+      "discipline": "civil",
+      "subjects": [
+        "building energy"
+      ],
+      "updates": "Two releases a year",
+      "cadence": "twice-yearly",
+      "covers": "",
+      "formats": "Command-line engine; IDF and epJSON inputs",
+      "licence": "BSD-3-Clause",
+      "terms": "open",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "designsafe-data-depot",
+      "name": "DesignSafe Data Depot",
+      "custodian": "NSF NHERI, Texas Advanced Computing Center",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.designsafe-ci.org/data/browser/public/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Published data from natural hazards engineering: shake table and wind tunnel tests, field reconnaissance, simulations and code.",
+      "discipline": "civil",
+      "subjects": [
+        "experimental data",
+        "seismic hazard",
+        "wind"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Natural hazards engineering research",
+      "formats": "Project datasets with DOIs",
+      "licence": "Set per published project",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "pypsa",
+      "name": "PyPSA and PyPSA-Eur",
+      "custodian": "PyPSA developers",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://pypsa.org/",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A Python framework for optimising power systems with renewables, storage and sector coupling, and PyPSA-Eur, an open model of Europe's energy system.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Frequent releases",
+      "cadence": "monthly-or-faster",
+      "covers": "",
+      "formats": "Python packages; workflow with open input data",
+      "licence": "MIT",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nrel-sam",
+      "name": "System Advisor Model (SAM)",
+      "custodian": "National Renewable Energy Laboratory",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://sam.nrel.gov/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Performance and financial models for solar, wind, storage, geothermal and other renewable projects, with a software development kit.",
+      "discipline": "energy",
+      "subjects": [
+        "solar",
+        "wind",
+        "batteries"
+      ],
+      "updates": "About one release a year",
+      "cadence": "annual",
+      "covers": "",
+      "formats": "Desktop application, SDK, PySAM",
+      "licence": "BSD-3-Clause",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "openfast",
+      "name": "OpenFAST",
+      "custodian": "National Renewable Energy Laboratory",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://github.com/OpenFAST/openfast",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Coupled aerodynamic, hydrodynamic, control and structural simulation of wind turbines, with FAST.Farm for whole wind farms on land or offshore.",
+      "discipline": "energy",
+      "subjects": [
+        "wind turbines"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Source code and binaries",
+      "licence": "Apache 2.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "battery-archive",
+      "name": "Battery Archive",
+      "custodian": "Sandia National Laboratories",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.batteryarchive.org/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Cycling and abuse test data for battery cells from several institutions, in one format so that studies can be compared.",
+      "discipline": "energy",
+      "subjects": [
+        "batteries",
+        "experimental data"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "CSV; API for bulk downloads",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Supported by the US Department of Energy's Office of Electricity. Bulk downloads need API credentials requested by email."
+    },
+    {
+      "id": "epanet",
+      "name": "EPANET",
+      "custodian": "US Environmental Protection Agency",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.epa.gov/water-research/epanet",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Models flow, pressure, tank levels and water quality in drinking water distribution networks. Version 2.2 is dated July 2020.",
+      "discipline": "water",
+      "subjects": [
+        "water networks"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Desktop application and toolkit library",
+      "licence": "Public domain",
+      "terms": "open",
+      "status": null,
+      "note": "Development continues as an open project on GitHub."
+    },
+    {
+      "id": "epa-swmm",
+      "name": "Storm Water Management Model (SWMM)",
+      "custodian": "US Environmental Protection Agency",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.epa.gov/water-research/storm-water-management-model-swmm",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Rainfall-runoff, drainage and sewer network simulation for urban catchments. Version 5.2.4 came out in August 2023.",
+      "discipline": "water",
+      "subjects": [
+        "drainage",
+        "flood"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Desktop application and engine",
+      "licence": "Public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "hec-ras",
+      "name": "HEC-RAS",
+      "custodian": "US Army Corps of Engineers, Hydrologic Engineering Center",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.hec.usace.army.mil/software/hec-ras/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "One- and two-dimensional river hydraulics, sediment transport and flood inundation modelling. A 2025 beta is listed.",
+      "discipline": "water",
+      "subjects": [
+        "rivers",
+        "flood"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Desktop application",
+      "licence": "Free to use; not open source",
+      "terms": "free",
+      "status": null,
+      "note": "The page does not set out terms; it points to a support policy."
+    },
+    {
+      "id": "modflow",
+      "name": "MODFLOW 6",
+      "custodian": "US Geological Survey",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.usgs.gov/mission-areas/water-resources/science/modflow-and-related-programs",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The USGS groundwater flow model, the standard code for aquifer simulation, with related transport programs.",
+      "discipline": "water",
+      "subjects": [
+        "groundwater"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Source code and binaries",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fhwa-nbi",
+      "name": "National Bridge Inventory",
+      "custodian": "Federal Highway Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.fhwa.dot.gov/bridge/nbi.cfm",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "Inventory and inspection data for highway bridges on public roads in the US: location, design, condition ratings and traffic.",
+      "discipline": "civil",
+      "subjects": [
+        "bridges"
+      ],
+      "updates": "Yearly",
+      "cadence": "annual",
+      "covers": "Bridges on public roads in the United States",
+      "formats": "Delimited text files by state and year",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": "FHWA's pages returned server errors on the day. The LTBP InfoBridge portal also serves the data."
+    },
+    {
+      "id": "usace-nid",
+      "name": "National Inventory of Dams",
+      "custodian": "US Army Corps of Engineers",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://nid.sec.usace.army.mil/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Dams in the US with their owners, purpose, size, hazard potential and condition, together with an inventory of low-head dams.",
+      "discipline": "civil",
+      "subjects": [
+        "dams"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "Web application, CSV, GeoPackage, API",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "wri-gppd",
+      "name": "Global Power Plant Database",
+      "custodian": "World Resources Institute",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://datasets.wri.org/datasets/global-power-plant-database",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Power plants worldwide with capacity, fuel, location, ownership and generation. Version 1.3.0 was updated on 6 October 2025.",
+      "discipline": "energy",
+      "subjects": [
+        "power plants"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The world",
+      "formats": "CSV",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "gem-power-tracker",
+      "name": "Global Integrated Power Tracker",
+      "custodian": "Global Energy Monitor",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://globalenergymonitor.org/projects/global-integrated-power-tracker/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "More than 180,000 power facilities in over 200 countries and areas, from coal and gas to solar, wind and hydro, with their owners. Latest release September 2026.",
+      "discipline": "energy",
+      "subjects": [
+        "power plants"
+      ],
+      "updates": "About twice a year",
+      "cadence": "twice-yearly",
+      "covers": "The world",
+      "formats": "Excel, map",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Downloads go through a request form."
+    },
+    {
+      "id": "eia-860",
+      "name": "EIA-860 Annual Electric Generator Report",
+      "custodian": "US Energy Information Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.eia.gov/electricity/data/eia860/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Every US generator of one megawatt or more, with plant, technology, capacity, status and owner. Final 2025 data came out on 10 September 2026.",
+      "discipline": "energy",
+      "subjects": [
+        "power plants"
+      ],
+      "updates": "Yearly, with a monthly preliminary inventory (EIA-860M)",
+      "cadence": "annual",
+      "covers": "United States",
+      "formats": "Excel in ZIP archives",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "entsoe-transparency",
+      "name": "ENTSO-E Transparency Platform",
+      "custodian": "ENTSO-E",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://transparency.entsoe.eu/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Load, generation, transmission, balancing and outage data for the European grid, as required by EU transparency rules.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "European transmission systems",
+      "formats": "XML API, CSV and Excel exports",
+      "licence": "ENTSO-E terms",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "aemo-nemweb",
+      "name": "NEMWeb",
+      "custodian": "Australian Energy Market Operator",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.nemweb.com.au/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "Market and dispatch data files for Australia's National Electricity Market, from five-minute prices to generator output, in the MMS Data Model.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Every five minutes for current reports",
+      "cadence": "monthly-or-faster",
+      "covers": "National Electricity Market",
+      "formats": "Zipped CSV",
+      "licence": "AEMO copyright permissions",
+      "terms": "free",
+      "status": null,
+      "note": "The site refused automated readers on the day."
+    },
+    {
+      "id": "neso-data-portal",
+      "name": "NESO Data Portal",
+      "custodian": "National Energy System Operator",
+      "jurisdiction": "uk",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.neso.energy/data-portal",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN API"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Open data from Great Britain's system operator on demand, generation, balancing costs and more, each dataset under the NESO Open Licence.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Great Britain",
+      "formats": "CSV, JSON",
+      "licence": "NESO Open Licence",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "uswtdb",
+      "name": "US Wind Turbine Database",
+      "custodian": "USGS, Lawrence Berkeley National Laboratory and the American Clean Power Association",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://energy.usgs.gov/uswtdb/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "74,695 land-based and offshore wind turbines in 45 states, Guam and Puerto Rico, with location and turbine details. Version 7.2, November 2024.",
+      "discipline": "energy",
+      "subjects": [
+        "wind turbines"
+      ],
+      "updates": "Several releases a year until 2024",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "CSV, shapefile, viewer",
+      "licence": "Public domain; acknowledgement requested",
+      "terms": "open",
+      "status": null,
+      "note": "The latest version listed when checked was dated 20 November 2024."
+    },
+    {
+      "id": "iaea-pris",
+      "name": "Power Reactor Information System (PRIS)",
+      "custodian": "International Atomic Energy Agency",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://pris.iaea.org/pris/home.aspx",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Nuclear power reactors worldwide, operating, under construction and shut down, with design, capacity and operating history.",
+      "discipline": "energy",
+      "subjects": [
+        "nuclear reactors"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "The world",
+      "formats": "Web statistics",
+      "licence": "IAEA terms",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "phmsa-npms",
+      "name": "National Pipeline Mapping System public viewer",
+      "custodian": "Pipeline and Hazardous Materials Safety Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.npms.phmsa.dot.gov/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A public map of hazardous liquid and gas transmission pipelines under PHMSA's jurisdiction, by county.",
+      "discipline": "energy",
+      "subjects": [
+        "pipelines"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "Map viewer",
+      "licence": "View only",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Fuller data, through PIMMA, is restricted to government officials and pipeline operators."
+    },
+    {
+      "id": "global-dam-watch",
+      "name": "Global Dam Watch database",
+      "custodian": "Global Dam Watch",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.globaldamwatch.org/database",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "A consensus global database of 41,145 river barriers and 35,295 reservoir outlines, merged from earlier dam datasets.",
+      "discipline": "water",
+      "subjects": [
+        "dams"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The world",
+      "formats": "Shapefile, geodatabase",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Downloads go through a request form."
+    },
+    {
+      "id": "bts-ntad",
+      "name": "National Transportation Atlas Database",
+      "custodian": "Bureau of Transportation Statistics",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.bts.gov/ntad",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "ArcGIS REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "About 90 national geospatial datasets of transport facilities, networks and terminals, each with FGDC metadata.",
+      "discipline": "transport",
+      "subjects": [
+        "transport networks",
+        "bridges"
+      ],
+      "updates": "Continuous since 2016",
+      "cadence": "monthly-or-faster",
+      "covers": "United States",
+      "formats": "GIS files and map services",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "faa-nasr",
+      "name": "NASR 28-day subscription",
+      "custodian": "Federal Aviation Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The FAA's aeronautical data on airports, runways, navigation aids, airways and airspace, issued every 28 days.",
+      "discipline": "transport",
+      "subjects": [
+        "airports",
+        "transport networks"
+      ],
+      "updates": "Every 28 days",
+      "cadence": "monthly-or-faster",
+      "covers": "US National Airspace System",
+      "formats": "Zip archives of data files",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "openstreetmap",
+      "name": "OpenStreetMap",
+      "custodian": "OpenStreetMap Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.openstreetmap.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "OSM API",
+        "PBF"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The open, volunteer-built map of the world, including power lines, substations, pipelines, roads, railways and buildings.",
+      "discipline": "cross",
+      "subjects": [
+        "power systems",
+        "transport networks",
+        "buildings"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "The world",
+      "formats": "OSM XML, PBF; minutely diffs",
+      "licence": "ODbL 1.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "overture-maps",
+      "name": "Overture Maps",
+      "custodian": "Overture Maps Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "GeoParquet"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Open map data in themes for buildings, transportation, places, addresses, divisions and base layers, merged from OpenStreetMap and other sources.",
+      "discipline": "cross",
+      "subjects": [
+        "buildings",
+        "transport networks"
+      ],
+      "updates": "Monthly releases",
+      "cadence": "monthly-or-faster",
+      "covers": "The world",
+      "formats": "GeoParquet on cloud storage",
+      "licence": "ODbL for most themes; CDLA Permissive 2.0 for places",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "hifld-open",
+      "name": "HIFLD Open",
+      "custodian": "US Department of Homeland Security",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://hifld-geoplatform.hub.arcgis.com/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "More than 500 national infrastructure layers from dozens of federal agencies, from power plants to bridges and hospitals. DHS removed public access on 26 August 2025.",
+      "discipline": "cross",
+      "subjects": [
+        "power systems",
+        "transport networks",
+        "dams"
+      ],
+      "updates": "None",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "Archived as CSV, KML and shapefile",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": "ended",
+      "note": "The Data Rescue Project archived the layers in DataLumos. A volunteer effort, HIFLD Next, aims to keep them up to date."
+    },
+    {
+      "id": "csb-investigations",
+      "name": "CSB investigations",
+      "custodian": "US Chemical Safety and Hazard Investigation Board",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.csb.gov/investigations/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Investigations of chemical incidents, with final reports, videos and safety recommendations: 1,061 recommendations issued, 129 open, when checked.",
+      "discipline": "materials",
+      "subjects": [
+        "accidents",
+        "chemical safety"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Chemical accidents in the US",
+      "formats": "Reports (PDF), web pages",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "emars",
+      "name": "eMARS major accident reporting system",
+      "custodian": "European Commission, Joint Research Centre",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://emars.jrc.ec.europa.eu/en/emars/content",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Reports of major industrial accidents and near misses from EU, EEA, OECD and UNECE countries, compulsory for qualifying accidents under the Seveso Directive.",
+      "discipline": "materials",
+      "subjects": [
+        "accidents",
+        "chemical safety"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Europe and other OECD and UNECE countries",
+      "formats": "Web search with downloadable results",
+      "licence": "JRC terms",
+      "terms": "free",
+      "status": null,
+      "note": "Public users can search and download, but site names and locations are withheld."
+    },
+    {
+      "id": "cpsc-recalls",
+      "name": "CPSC Recalls API",
+      "custodian": "US Consumer Product Safety Commission",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.cpsc.gov/Recalls/CPSC-Recalls-Application-Program-Interface-API-Information",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Consumer product recalls, the same records as on cpsc.gov, searchable by title, description or product name.",
+      "discipline": "mechanical",
+      "subjects": [
+        "recalls",
+        "consumer products"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Consumer products in the US",
+      "formats": "XML, JSON",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "eu-safety-gate",
+      "name": "Safety Gate",
+      "custodian": "European Commission",
+      "jurisdiction": "europe",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The EU's rapid alert system for dangerous non-food products, with each alert's product, risk and measures taken.",
+      "discipline": "mechanical",
+      "subjects": [
+        "recalls",
+        "consumer products"
+      ],
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "covers": "EU and EEA markets",
+      "formats": "Web search and reports",
+      "licence": "European Commission reuse notice",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "ul-product-iq",
+      "name": "UL Product iQ",
+      "custodian": "UL Solutions",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://productiq.ulprospector.com/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "UL certification data: which products are certified to which standards, with guide information, verified from a free account.",
+      "discipline": "electrical",
+      "subjects": [
+        "certification"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "UL-certified products",
+      "formats": "Web search",
+      "licence": "UL Solutions terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "cross-safety",
+      "name": "CROSS safety reports",
+      "custodian": "CROSS (Collaborative Reporting for Safer Structures)",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.cross-safety.org/uk",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Confidential reports of structural and fire safety concerns from professionals, published anonymously with expert comment, in the UK, Australasia and the US.",
+      "discipline": "civil",
+      "subjects": [
+        "structural safety",
+        "fire safety"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "UK, Australia and New Zealand, United States",
+      "formats": "Web reports and newsletters",
+      "licence": "CROSS terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nist-disaster-failure-studies",
+      "name": "NIST Disaster and Failure Studies",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.nist.gov/disaster-failure-studies",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Investigations of building and infrastructure failures from fire, earthquakes, wind and construction errors, among them Champlain Towers South and the World Trade Center, with a data archive.",
+      "discipline": "civil",
+      "subjects": [
+        "structural safety",
+        "fire safety"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "US disasters and failures",
+      "formats": "Reports and archived data",
+      "licence": "NIST terms; most US government works are public domain",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nasa-landslides",
+      "name": "NASA landslide catalogues (GLC and COOLR)",
+      "custodian": "NASA Goddard Space Flight Center",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://gpm.nasa.gov/landslides/data.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Reported landslides worldwide in the Global Landslide Catalog and the Cooperative Open Online Landslide Repository, alongside the LHASA hazard model.",
+      "discipline": "geo",
+      "subjects": [
+        "landslides"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The world",
+      "formats": "File geodatabase, shapefile, CSV",
+      "licence": "No licence stated; cite the publications",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "phmsa-incidents",
+      "name": "PHMSA pipeline incident data",
+      "custodian": "Pipeline and Hazardous Materials Safety Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.phmsa.dot.gov/data-and-statistics/pipeline/distribution-transmission-gathering-lng-and-liquid-accident-and-incident-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Every reported incident on US gas distribution, gas transmission and gathering, hazardous liquid and LNG systems, back to 1970 for gas.",
+      "discipline": "energy",
+      "subjects": [
+        "pipelines",
+        "accidents"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "US pipelines",
+      "formats": "Tab-delimited text in ZIP files, with field descriptions",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nrc-event-reports",
+      "name": "NRC event notification reports",
+      "custodian": "US Nuclear Regulatory Commission",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Events reported by nuclear licensees, published as daily reports with yearly archives from 1999 and a raw data file for the last month.",
+      "discipline": "energy",
+      "subjects": [
+        "nuclear reactors",
+        "incidents"
+      ],
+      "updates": "Every working day",
+      "cadence": "monthly-or-faster",
+      "covers": "US nuclear licensees",
+      "formats": "Web pages; text data file with a data dictionary",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ntsb-carol",
+      "name": "NTSB CAROL",
+      "custodian": "National Transportation Safety Board",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://my.ntsb.gov/basic",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Investigations and their data across aviation, highway, marine, rail, pipeline and hazardous materials, with reports, dockets and safety recommendations.",
+      "discipline": "transport",
+      "subjects": [
+        "accidents",
+        "aviation"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "US investigations",
+      "formats": "Web search with CSV and JSON exports",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": "Older data.ntsb.gov CAROL links now redirect here. The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "nhtsa-data",
+      "name": "NHTSA datasets and APIs",
+      "custodian": "National Highway Traffic Safety Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.nhtsa.gov/nhtsa-datasets-and-apis",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Vehicle recalls, owner complaints, defect investigations, safety ratings and manufacturer communications.",
+      "discipline": "transport",
+      "subjects": [
+        "recalls",
+        "vehicles"
+      ],
+      "updates": "Daily for recalls and complaints",
+      "cadence": "monthly-or-faster",
+      "covers": "Vehicles and equipment sold in the US",
+      "formats": "JSON APIs; CSV and ZIP downloads",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nasa-llis",
+      "name": "NASA Lessons Learned (LLIS)",
+      "custodian": "NASA",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://llis.nasa.gov/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Lessons from NASA programmes and projects: what went wrong or right in design, test and operations, and what to do next time.",
+      "discipline": "transport",
+      "subjects": [
+        "lessons learned",
+        "aerospace"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "NASA programmes",
+      "formats": "Web pages",
+      "licence": "NASA media terms",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "atsb-investigations",
+      "name": "ATSB investigations",
+      "custodian": "Australian Transport Safety Bureau",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.atsb.gov.au/investigations",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Investigations of aviation, marine and rail occurrences in Australia, with findings and safety actions.",
+      "discipline": "transport",
+      "subjects": [
+        "accidents",
+        "aviation",
+        "rail"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Web reports and PDF",
+      "licence": "ATSB copyright terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "faa-sdrs",
+      "name": "Service Difficulty Reporting System (SDRS)",
+      "custodian": "Federal Aviation Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://sdrs.faa.gov/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Malfunction, defect and service difficulty reports on aircraft parts and systems, searchable by anyone.",
+      "discipline": "transport",
+      "subjects": [
+        "defects",
+        "aviation"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "US-registered aircraft",
+      "formats": "Web search with exports",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "osha-investigations",
+      "name": "OSHA fatality and catastrophe investigation summaries",
+      "custodian": "Occupational Safety and Health Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.osha.gov/ords/imis/accidentsearch.html",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Summaries of inspections after fatalities, catastrophes and employer-reported injuries, searchable by keyword, date and industry, from 1984.",
+      "discipline": "cross",
+      "subjects": [
+        "accidents",
+        "workplace safety"
+      ],
+      "updates": "Continuous; the last year may be incomplete",
+      "cadence": "monthly-or-faster",
+      "covers": "US workplaces",
+      "formats": "Web search",
+      "licence": "Public domain (US government)",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "hse-statistics",
+      "name": "HSE work-related injury and ill health statistics",
+      "custodian": "Health and Safety Executive",
+      "jurisdiction": "uk",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.hse.gov.uk/statistics/",
+      "access": [
+        "Download",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Work-related injuries, ill health, dangerous occurrences, enforcement and gas safety in Great Britain. The latest key figures are for 2025/26.",
+      "discipline": "cross",
+      "subjects": [
+        "workplace safety"
+      ],
+      "updates": "Yearly",
+      "cadence": "annual",
+      "covers": "Great Britain",
+      "formats": "Excel and ODS tables, reports",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    }
+  ]
+}
