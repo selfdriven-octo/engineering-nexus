@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "name": "engineering.nexus",
-  "description": "A Nexus for Intelligent Engineering. A read-only register of open data sources for engineering, starting with the International edition (99 sources across materials, parts, site loads, simulation tools, built assets and failures).",
+  "description": "A Nexus for Intelligent Engineering. A read-only register of open data sources for engineering, in two editions: International (99 sources) and Australia (49 sources), across materials, parts, site loads, simulation tools, built assets and failures.",
   "url": "https://engineering.nexus/",
   "version": "1.0.0",
   "provider": {
@@ -45,7 +45,13 @@
       "id": "list-sources",
       "name": "List sources",
       "description": "Every source in an edition.",
-      "endpoint": "https://engineering.nexus/api/international/sources.json",
+      "endpoint": "https://engineering.nexus/api/{edition}/sources.json",
+      "parameters": {
+        "edition": [
+          "international",
+          "australia"
+        ]
+      },
       "examples": [
         "What open data exists for engineering design?"
       ]
@@ -54,8 +60,12 @@
       "id": "by-discipline",
       "name": "Sources by discipline",
       "description": "Sources for one discipline. cross covers sources that span several, such as open maps and workplace safety.",
-      "endpoint": "https://engineering.nexus/api/international/disciplines/{discipline}.json",
+      "endpoint": "https://engineering.nexus/api/{edition}/disciplines/{discipline}.json",
       "parameters": {
+        "edition": [
+          "international",
+          "australia"
+        ],
         "discipline": [
           "materials",
           "mechanical",
@@ -76,8 +86,12 @@
       "id": "by-domain",
       "name": "Sources by domain",
       "description": "Sources for one of the six domains.",
-      "endpoint": "https://engineering.nexus/api/international/domains/{domain}.json",
+      "endpoint": "https://engineering.nexus/api/{edition}/domains/{domain}.json",
       "parameters": {
+        "edition": [
+          "international",
+          "australia"
+        ],
         "domain": [
           "properties",
           "parts",
@@ -88,14 +102,20 @@
         ]
       },
       "examples": [
-        "Where can I find accident and incident data?"
+        "Where can I find accident and incident data in Australia?"
       ]
     },
     {
       "id": "by-subject",
       "name": "Sources by subject",
       "description": "An index from an engineering subject to the ids of the sources that hold data on it.",
-      "endpoint": "https://engineering.nexus/api/international/subjects.json",
+      "endpoint": "https://engineering.nexus/api/{edition}/subjects.json",
+      "parameters": {
+        "edition": [
+          "international",
+          "australia"
+        ]
+      },
       "examples": [
         "Which sources give seismic hazard for a site?"
       ]
@@ -104,7 +124,13 @@
       "id": "apis-only",
       "name": "Machine APIs",
       "description": "Only sources that expose an API, with interface standards and key requirements.",
-      "endpoint": "https://engineering.nexus/api/international/apis.json",
+      "endpoint": "https://engineering.nexus/api/{edition}/apis.json",
+      "parameters": {
+        "edition": [
+          "international",
+          "australia"
+        ]
+      },
       "examples": [
         "Which engineering data can I query by API?"
       ]
@@ -117,5 +143,5 @@
     "design_values": "Do not take design values, hazard levels or allowables from this register. Use the publisher's current release and the governing standard, checked by a qualified engineer.",
     "scope": "engineering.nexus is independent and not affiliated with any publisher listed. It points to data; it holds none."
   },
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }

@@ -1,0 +1,135 @@
+{
+  "name": "engineering.nexus",
+  "edition": "Australia",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
+  "discipline": {
+    "id": "transport",
+    "name": "Transport & aerospace",
+    "includes": "Aircraft, vehicles, rail, shipping and transport networks."
+  },
+  "count": 4,
+  "sources": [
+    {
+      "id": "tfnsw-open-data",
+      "name": "TfNSW Open Data Hub",
+      "custodian": "Transport for NSW",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://opendata.transport.nsw.gov.au/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "GTFS",
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Open transport data and APIs for NSW: timetables and real-time positions, traffic volumes, road and rail assets and more.",
+      "discipline": "transport",
+      "subjects": [
+        "transport networks"
+      ],
+      "updates": "Continuous; real time for many feeds",
+      "cadence": "monthly-or-faster",
+      "covers": "New South Wales",
+      "formats": "GTFS, JSON, CSV",
+      "licence": "Mostly CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "38.9 billion API hits and 19,074 registered applications when checked."
+    },
+    {
+      "id": "airservices-ais",
+      "name": "Aeronautical Information Service publications",
+      "custodian": "Airservices Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.airservicesaustralia.com/aip/aip.asp",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The AIP book, ERSA airport data, departure and approach procedures, supplements and charts for Australian airspace.",
+      "discipline": "transport",
+      "subjects": [
+        "airports",
+        "transport networks"
+      ],
+      "updates": "Each AIRAC cycle",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian airspace and aerodromes",
+      "formats": "PDF",
+      "licence": "Personal, non-commercial viewing only; no redistribution or caching",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": null
+    },
+    {
+      "id": "atsb-investigations",
+      "name": "ATSB investigations",
+      "custodian": "Australian Transport Safety Bureau",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.atsb.gov.au/investigations",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Investigations of aviation, marine and rail occurrences in Australia, with findings and safety actions.",
+      "discipline": "transport",
+      "subjects": [
+        "accidents",
+        "aviation",
+        "rail"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Web reports and PDF",
+      "licence": "ATSB copyright terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ardd",
+      "name": "Australian Road Deaths Database",
+      "custodian": "Bureau of Infrastructure and Transport Research Economics",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://data.gov.au/data/dataset/australian-road-deaths-database",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Every road crash death in Australia since 1989, with crash, vehicle and person details, compiled from state police reports.",
+      "discipline": "transport",
+      "subjects": [
+        "accidents",
+        "roads"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, from 1989",
+      "formats": "CSV, PDF",
+      "licence": "CC BY 3.0 Australia",
+      "terms": "open",
+      "status": null,
+      "note": null
+    }
+  ]
+}

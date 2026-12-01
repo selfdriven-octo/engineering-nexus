@@ -1,0 +1,176 @@
+{
+  "name": "engineering.nexus",
+  "edition": "Australia",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
+  "discipline": {
+    "id": "cross",
+    "name": "Cross-discipline",
+    "includes": "Sources that span several disciplines, such as open maps and workplace safety."
+  },
+  "count": 5,
+  "sources": [
+    {
+      "id": "csiro-dap",
+      "name": "CSIRO Data Access Portal",
+      "custodian": "CSIRO",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://data.csiro.au/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Research data published by CSIRO across engineering, energy, materials, water and climate, with DOIs.",
+      "discipline": "cross",
+      "subjects": [
+        "experimental data"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "CSIRO research data",
+      "formats": "Varies by collection",
+      "licence": "Set per collection, mostly CC BY 4.0",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "digital-atlas",
+      "name": "Digital Atlas of Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://digital.atlas.gov.au/",
+      "access": [
+        "Search",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "ArcGIS REST",
+        "OGC"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A national geospatial platform that brings together trusted government data, including infrastructure, energy, transport and hazard layers.",
+      "discipline": "cross",
+      "subjects": [
+        "power systems",
+        "transport networks",
+        "flood"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Map layers and feature services",
+      "licence": "Set per layer, mostly CC BY 4.0",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "vic-datashare",
+      "name": "DataShare",
+      "custodian": "Victorian Department of Energy, Environment and Climate Action",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://datashare.maps.vic.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Victorian government spatial data: Vicmap foundation layers, planning schemes, water, bushfire extents, climate and more.",
+      "discipline": "cross",
+      "subjects": [
+        "terrain",
+        "flood",
+        "transport networks"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Victoria",
+      "formats": "Shapefile, GeoPackage, map services",
+      "licence": "Mostly CC BY 4.0; see each dataset",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "openstreetmap",
+      "name": "OpenStreetMap",
+      "custodian": "OpenStreetMap Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.openstreetmap.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "OSM API",
+        "PBF"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The open, volunteer-built map of the world, including power lines, substations, pipelines, roads, railways and buildings.",
+      "discipline": "cross",
+      "subjects": [
+        "power systems",
+        "transport networks",
+        "buildings"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "The world",
+      "formats": "OSM XML, PBF; minutely diffs",
+      "licence": "ODbL 1.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "swa-data",
+      "name": "Safe Work Australia data website",
+      "custodian": "Safe Work Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://data.safeworkaustralia.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Work-related fatalities, serious claims and prosecutions, with interactive data: 222 work-related fatalities in 2025 and 147,200 serious claims in 2024-25 (preliminary).",
+      "discipline": "cross",
+      "subjects": [
+        "workplace safety",
+        "accidents"
+      ],
+      "updates": "Yearly, with monthly fatality updates",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Interactive data and downloadable tables",
+      "licence": "Safe Work Australia copyright, mostly CC BY 4.0",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

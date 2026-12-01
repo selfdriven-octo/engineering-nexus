@@ -1,0 +1,258 @@
+{
+  "name": "engineering.nexus",
+  "edition": "Australia",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
+  "domain": {
+    "id": "tools",
+    "title": "Models & tools",
+    "question": "How a design is tested before it is built"
+  },
+  "count": 8,
+  "sources": [
+    {
+      "id": "austroads-publications",
+      "name": "Austroads guides, specifications and test methods",
+      "custodian": "Austroads",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://austroads.gov.au/publications",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "The guides that road agencies across Australia and New Zealand design to, with technical specifications, test methods and research reports, including the Guide to Bridge Technology.",
+      "discipline": "civil",
+      "subjects": [
+        "roads",
+        "bridges",
+        "pavements"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Roads and bridges in Australia and New Zealand",
+      "formats": "PDF and web",
+      "licence": "Austroads copyright",
+      "terms": "free",
+      "status": null,
+      "note": "Free to download since 30 June 2018, with a free account."
+    },
+    {
+      "id": "ga-tcrm",
+      "name": "Tropical Cyclone Risk Model (TCRM)",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://github.com/GeoscienceAustralia/tcrm",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A stochastic tropical cyclone model for estimating wind hazard, the basis of Geoscience Australia's severe wind assessments.",
+      "discipline": "geo",
+      "subjects": [
+        "wind",
+        "tropical cyclones"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Python source",
+      "licence": "GNU GPL",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "aemo-isp",
+      "name": "Integrated System Plan",
+      "custodian": "Australian Energy Market Operator",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.aemo.com.au/energy-systems/major-publications/integrated-system-plan-isp",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "AEMO's 20-year roadmap for the National Electricity Market, with the inputs, assumptions and scenarios used to plan generation and transmission.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Every two years",
+      "cadence": "irregular",
+      "covers": "National Electricity Market",
+      "formats": "Reports, workbooks and model files",
+      "licence": "AEMO copyright permissions",
+      "terms": "free",
+      "status": null,
+      "note": "The page that opened shows little beyond a cookie notice; contents are from AEMO's other ISP pages."
+    },
+    {
+      "id": "nemosis",
+      "name": "NEMOSIS",
+      "custodian": "UNSW Collaboration on Energy and Environmental Markets",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://github.com/UNSW-CEEM/NEMOSIS",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A Python package for downloading and caching historical data that AEMO publishes for the National Electricity Market.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Python package",
+      "licence": "See the repository's licence",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "arena-knowledge-bank",
+      "name": "ARENA Knowledge Bank",
+      "custodian": "Australian Renewable Energy Agency",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://arena.gov.au/knowledge-bank/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Reports, studies, data and tools from ARENA-funded projects in solar, wind, hydrogen, storage and grid integration.",
+      "discipline": "energy",
+      "subjects": [
+        "solar",
+        "wind",
+        "hydrogen",
+        "batteries"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "ARENA-funded projects",
+      "formats": "PDF and web",
+      "licence": "ARENA copyright; most reports free to reuse with attribution",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "arr-guideline",
+      "name": "Australian Rainfall and Runoff",
+      "custodian": "Geoscience Australia (for the Commonwealth)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://arr.ga.gov.au/",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The national guideline, data and software suite for estimating design floods in Australia. ARR 2019 is the current edition.",
+      "discipline": "water",
+      "subjects": [
+        "flood",
+        "rainfall"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Design flood estimation in Australia",
+      "formats": "Web book, PDF, software",
+      "licence": "Commonwealth copyright",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "anuga",
+      "name": "ANUGA",
+      "custodian": "ANUGA community (Geoscience Australia and ANU)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://github.com/anuga-community/anuga_core",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Open software that solves the shallow water equations to model floods, dam breaks and tsunami inundation.",
+      "discipline": "water",
+      "subjects": [
+        "flood",
+        "tsunami"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Python package with C and Cython extensions",
+      "licence": "See the repository's LICENSE file",
+      "terms": "free",
+      "status": null,
+      "note": "The repository lists no tagged releases."
+    },
+    {
+      "id": "csiro-dap",
+      "name": "CSIRO Data Access Portal",
+      "custodian": "CSIRO",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://data.csiro.au/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Research data published by CSIRO across engineering, energy, materials, water and climate, with DOIs.",
+      "discipline": "cross",
+      "subjects": [
+        "experimental data"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "CSIRO research data",
+      "formats": "Varies by collection",
+      "licence": "Set per collection, mostly CC BY 4.0",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    }
+  ]
+}

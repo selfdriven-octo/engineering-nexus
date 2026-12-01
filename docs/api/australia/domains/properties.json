@@ -1,0 +1,161 @@
+{
+  "name": "engineering.nexus",
+  "edition": "Australia",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
+  "domain": {
+    "id": "properties",
+    "title": "Materials & properties",
+    "question": "What things are made of"
+  },
+  "count": 5,
+  "sources": [
+    {
+      "id": "aicis-inventory",
+      "name": "Australian Inventory of Industrial Chemicals",
+      "custodian": "Australian Industrial Chemicals Introduction Scheme (AICIS)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://www.industrialchemicals.gov.au/search-inventory",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "About 40,000 chemicals that can be manufactured in or imported into Australia for industrial use, searchable by CAS number or name.",
+      "discipline": "materials",
+      "subjects": [
+        "chemicals"
+      ],
+      "updates": "Continuous online; the download is a snapshot",
+      "cadence": "irregular",
+      "covers": "Industrial chemicals in Australia",
+      "formats": "Web search; spreadsheet download",
+      "licence": "Commonwealth copyright; AICIS terms",
+      "terms": "free",
+      "status": null,
+      "note": "The download is a September 2022 snapshot that may be incomplete. The online inventory is the current listing."
+    },
+    {
+      "id": "swa-hcis",
+      "name": "Hazardous Chemical Information System (HCIS)",
+      "custodian": "Safe Work Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://hcis.safeworkaustralia.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "GHS classifications and workplace exposure standards for chemicals, drawn from ECHA, AICIS and other sources.",
+      "discipline": "materials",
+      "subjects": [
+        "chemicals",
+        "chemical safety"
+      ],
+      "updates": "Last updated 6 March 2021",
+      "cadence": "irregular",
+      "covers": "Classified hazardous chemicals",
+      "formats": "Web search",
+      "licence": "Safe Work Australia terms",
+      "terms": "free",
+      "status": "stale",
+      "note": "Guidance only: manufacturers and importers must classify their own products."
+    },
+    {
+      "id": "auslci",
+      "name": "AusLCI",
+      "custodian": "AusLCI initiative",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://www.auslci.com.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A national life cycle inventory of Australian products, materials, energy and transport, used to work out embodied carbon and other impacts.",
+      "discipline": "materials",
+      "subjects": [
+        "life cycle",
+        "embodied carbon"
+      ],
+      "updates": "Continuous; last synced 13 October 2026",
+      "cadence": "irregular",
+      "covers": "2,364 datasets",
+      "formats": "LCA datasets for common LCA software",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page does not state a licence or the download formats."
+    },
+    {
+      "id": "epd-australasia",
+      "name": "EPD Australasia",
+      "custodian": "EPD Australasia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://epd-australasia.com/",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Verified environmental product declarations for building and other products in Australia and New Zealand, linked to the International EPD System.",
+      "discipline": "materials",
+      "subjects": [
+        "embodied carbon",
+        "life cycle"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Products from more than 200 member companies",
+      "formats": "EPDs as PDF",
+      "licence": "Each declaration's owner",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "woodsolutions",
+      "name": "WoodSolutions",
+      "custodian": "Forest and Wood Products Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://www.woodsolutions.com.au/",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Technical design guides, timber species data, fact sheets and EPDs for designing with wood in Australia.",
+      "discipline": "materials",
+      "subjects": [
+        "timber"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australian timber species and wood products",
+      "formats": "Web pages and PDF guides",
+      "licence": "FWPA copyright",
+      "terms": "free",
+      "status": null,
+      "note": "The site has registration, but the page does not say which guides need it."
+    }
+  ]
+}

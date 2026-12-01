@@ -1,0 +1,277 @@
+{
+  "name": "engineering.nexus",
+  "edition": "Australia",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
+  "discipline": {
+    "id": "energy",
+    "name": "Energy & power",
+    "includes": "Wind, solar, storage, power plants, grids, pipelines and nuclear."
+  },
+  "count": 9,
+  "sources": [
+    {
+      "id": "cec-approved-products",
+      "name": "Approved products lists",
+      "custodian": "Clean Energy Council",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.cleanenergycouncil.org.au/industry-programs/products-program",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "PV modules, inverters and batteries that meet Australian standards and can be installed under government incentive schemes.",
+      "discipline": "energy",
+      "subjects": [
+        "solar equipment",
+        "batteries"
+      ],
+      "updates": "Continuous; products can be listed or removed at any time",
+      "cadence": "monthly-or-faster",
+      "covers": "Equipment approved for Australian installations",
+      "formats": "Web lists",
+      "licence": "Clean Energy Council terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "aemo-isp",
+      "name": "Integrated System Plan",
+      "custodian": "Australian Energy Market Operator",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.aemo.com.au/energy-systems/major-publications/integrated-system-plan-isp",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "AEMO's 20-year roadmap for the National Electricity Market, with the inputs, assumptions and scenarios used to plan generation and transmission.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Every two years",
+      "cadence": "irregular",
+      "covers": "National Electricity Market",
+      "formats": "Reports, workbooks and model files",
+      "licence": "AEMO copyright permissions",
+      "terms": "free",
+      "status": null,
+      "note": "The page that opened shows little beyond a cookie notice; contents are from AEMO's other ISP pages."
+    },
+    {
+      "id": "nemosis",
+      "name": "NEMOSIS",
+      "custodian": "UNSW Collaboration on Energy and Environmental Markets",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://github.com/UNSW-CEEM/NEMOSIS",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A Python package for downloading and caching historical data that AEMO publishes for the National Electricity Market.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Python package",
+      "licence": "See the repository's licence",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "arena-knowledge-bank",
+      "name": "ARENA Knowledge Bank",
+      "custodian": "Australian Renewable Energy Agency",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://arena.gov.au/knowledge-bank/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Reports, studies, data and tools from ARENA-funded projects in solar, wind, hydrogen, storage and grid integration.",
+      "discipline": "energy",
+      "subjects": [
+        "solar",
+        "wind",
+        "hydrogen",
+        "batteries"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "ARENA-funded projects",
+      "formats": "PDF and web",
+      "licence": "ARENA copyright; most reports free to reuse with attribution",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "aemo-nemweb",
+      "name": "NEMWeb",
+      "custodian": "Australian Energy Market Operator",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.nemweb.com.au/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "Market and dispatch data files for Australia's National Electricity Market, from five-minute prices to generator output, in the MMS Data Model.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Every five minutes for current reports",
+      "cadence": "monthly-or-faster",
+      "covers": "National Electricity Market",
+      "formats": "Zipped CSV",
+      "licence": "AEMO copyright permissions",
+      "terms": "free",
+      "status": null,
+      "note": "The site refused automated readers on the day."
+    },
+    {
+      "id": "aemo-generation-information",
+      "name": "NEM Generation Information",
+      "custodian": "Australian Energy Market Operator",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/nem-forecasting-and-planning/forecasting-and-planning-data/generation-information",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Existing, withdrawn, committed and proposed generation and storage in the NEM by region, with expected closure years.",
+      "discipline": "energy",
+      "subjects": [
+        "power plants"
+      ],
+      "updates": "Every three months, or as needed",
+      "cadence": "quarterly",
+      "covers": "National Electricity Market",
+      "formats": "Excel",
+      "licence": "AEMO copyright permissions",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "open-electricity",
+      "name": "Open Electricity",
+      "custodian": "Open Electricity (formerly OpenNEM)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://explore.openelectricity.org.au/",
+      "access": [
+        "Search",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "An open platform for National Electricity Market data: generation by fuel, prices, emissions and facilities, republished from AEMO.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems",
+        "power plants"
+      ],
+      "updates": "Every five minutes",
+      "cadence": "monthly-or-faster",
+      "covers": "NEM and Western Australia's WEM",
+      "formats": "Web charts, CSV, JSON API",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page names no operator or licence. It grew out of the OpenNEM project."
+    },
+    {
+      "id": "cer-power-stations",
+      "name": "Large-scale renewable energy data",
+      "custodian": "Clean Energy Regulator",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://cer.gov.au/markets/reports-and-data/large-scale-renewable-energy-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Accredited, committed and probable renewable power stations, with capacity and certificates created. Current to 31 October 2026 when checked.",
+      "discipline": "energy",
+      "subjects": [
+        "power plants"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian renewable power stations",
+      "formats": "XLSX, CSV",
+      "licence": "CER copyright policy",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "apvi-solar-map",
+      "name": "APVI Solar Map",
+      "custodian": "Australian PV Institute",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://pv-map.apvi.org.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Live national PV output against demand, and installed rooftop PV capacity by postcode and local government area since 2007.",
+      "discipline": "energy",
+      "subjects": [
+        "solar"
+      ],
+      "updates": "Live",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian PV installations",
+      "formats": "Web maps and charts",
+      "licence": "Cite the APVI Solar Map",
+      "terms": "free",
+      "status": null,
+      "note": "The page offers no download and states no formal licence."
+    }
+  ]
+}

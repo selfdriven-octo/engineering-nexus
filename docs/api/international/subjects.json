@@ -1,7 +1,7 @@
 {
   "name": "engineering.nexus",
   "edition": "International",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "checked": "2026-11-30",
   "description": "Subjects named in the subjects field of one or more sources, with the ids of those sources.",
   "count": 71,

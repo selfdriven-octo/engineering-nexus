@@ -1,4 +1,4 @@
-/* engineering.nexus style 1.0.0, after dSociety, housing.nexus and standards.nexus. Tokens first; every colour below comes from them. */
+/* engineering.nexus style 1.1.0, after dSociety, housing.nexus and standards.nexus. Tokens first; every colour below comes from them. */
 :root{
   /* a home page of editions, then each edition: a honeycomb hero, six domain chapters of source cards, a coverage grid of disciplines and the gaps */
   --bg:#fffaf3;--surface:#ffffff;--line:#efe2d0;--line2:#dccdb8;

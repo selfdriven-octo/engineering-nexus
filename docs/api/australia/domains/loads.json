@@ -1,0 +1,401 @@
+{
+  "name": "engineering.nexus",
+  "edition": "Australia",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
+  "domain": {
+    "id": "loads",
+    "title": "Sites & loads",
+    "question": "What a design must withstand"
+  },
+  "count": 13,
+  "sources": [
+    {
+      "id": "standards-australia",
+      "name": "Australian Standards",
+      "custodian": "Standards Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.standards.org.au/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The Australian and joint Australian/New Zealand Standards, including the loading code AS/NZS 1170 and the steel, concrete and timber design codes.",
+      "discipline": "civil",
+      "subjects": [
+        "design codes",
+        "wind",
+        "seismic hazard"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "All Australian Standards",
+      "formats": "PDF through the Standards Store and distributors",
+      "licence": "Standards Australia copyright; sold or licensed",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "The Reader Room gives Australian residents three free 24-hour views a year, for personal use only. The 2026-27 Budget funded sponsored access to standards referenced in law."
+    },
+    {
+      "id": "ncc",
+      "name": "National Construction Code",
+      "custodian": "Australian Building Codes Board",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://ncc.abcb.gov.au/",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Australia's primary set of technical provisions for buildings and plumbing, read online, with handbooks and calculators.",
+      "discipline": "civil",
+      "subjects": [
+        "design codes",
+        "fire safety"
+      ],
+      "updates": "A new edition every three years",
+      "cadence": "irregular",
+      "covers": "Buildings and plumbing in Australia",
+      "formats": "Web and PDF",
+      "licence": "ABCB copyright; free to read",
+      "terms": "free",
+      "status": null,
+      "note": "The edition in force was not confirmed on the day. The code calls up Australian Standards, which are sold."
+    },
+    {
+      "id": "ga-nsha",
+      "name": "National Seismic Hazard Assessment",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.ga.gov.au/about/projects/safety/nsha",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Australia's national seismic hazard model: hazard values and maps published through Geoscience Australia's data catalogue.",
+      "discipline": "geo",
+      "subjects": [
+        "seismic hazard"
+      ],
+      "updates": "Every few years",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "Maps, grids and reports",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The project page does not name the latest model; its data sits in the agency's catalogue."
+    },
+    {
+      "id": "elvis",
+      "name": "Elvis: elevation and depth",
+      "custodian": "Intergovernmental Committee on Surveying and Mapping (ICSM)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://elevation.fsdf.org.au/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Finds and delivers Australian elevation and bathymetry data, including state and national lidar and digital elevation models, for an area you choose.",
+      "discipline": "geo",
+      "subjects": [
+        "terrain"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australia and its waters",
+      "formats": "Point clouds and elevation grids",
+      "licence": "Set per dataset, mostly CC BY 4.0",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ga-earthquakes",
+      "name": "Earthquakes@GA",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://earthquakes.ga.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Earthquakes in and around Australia, tracked and published by Geoscience Australia, with a searchable catalogue.",
+      "discipline": "geo",
+      "subjects": [
+        "seismic hazard"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia and the region",
+      "formats": "Web map and catalogue exports",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "soil-landscape-grid",
+      "name": "Soil and Landscape Grid of Australia",
+      "custodian": "CSIRO and TERN",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.clw.csiro.au/aclep/soilandlandscapegrid/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "National maps of soil and landscape attributes at about 90 m, each with an estimate of its reliability.",
+      "discipline": "geo",
+      "subjects": [
+        "soils"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "GeoTIFF; map services",
+      "licence": "CC BY",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "bom-design-rainfall",
+      "name": "Design Rainfall Data System (2016 IFDs)",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.bom.gov.au/water/designRainfalls/revised-ifd/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Intensity-frequency-duration design rainfall for any point in Australia, including rare sub-daily events. It replaced the ARR87 and interim 2013 values.",
+      "discipline": "water",
+      "subjects": [
+        "rainfall"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "Tables and charts; CSV templates for many points",
+      "licence": "Bureau of Meteorology copyright and conditions of use",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "arr-data-hub",
+      "name": "ARR Data Hub",
+      "custodian": "Australian Rainfall and Runoff (Geoscience Australia)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://data.arr-software.org/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Design flood inputs from Australian Rainfall and Runoff for a point or a catchment, chosen by coordinates or an uploaded shapefile, GeoJSON or KML.",
+      "discipline": "water",
+      "subjects": [
+        "rainfall",
+        "flood"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australia, with state-specific data for NSW, Victoria and Queensland",
+      "formats": "TXT, JSON and PDF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "bom-climate-data-online",
+      "name": "Climate Data Online",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.bom.gov.au/climate/data/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Historical daily and monthly rainfall, temperature and solar exposure for Bureau weather stations, as tables, graphs and data files.",
+      "discipline": "water",
+      "subjects": [
+        "rainfall",
+        "temperature",
+        "solar"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Bureau stations across Australia",
+      "formats": "Tables, graphs, CSV",
+      "licence": "CC BY 4.0 unless otherwise noted",
+      "terms": "open",
+      "status": null,
+      "note": "The Bureau charges for some data requests beyond the free site."
+    },
+    {
+      "id": "silo",
+      "name": "SILO climate data",
+      "custodian": "Queensland Government (Department of the Environment)",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.longpaddock.qld.gov.au/silo/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Daily climate data for all of Australia from 1889 to the present, with gaps infilled, as station points or national grids.",
+      "discipline": "water",
+      "subjects": [
+        "rainfall",
+        "temperature",
+        "solar"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, 1889 to now",
+      "formats": "Model-ready text, NetCDF grids",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "afrip",
+      "name": "Australian Flood Risk Information Portal",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://afrip.ga.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Flood studies and flood mapping from councils and states across Australia, now reached through the Digital Atlas of Australia.",
+      "discipline": "water",
+      "subjects": [
+        "flood"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Flood studies held by Australian governments",
+      "formats": "Map layers and study reports",
+      "licence": "Set per flood study",
+      "terms": "free",
+      "status": null,
+      "note": "The portal's address now redirects into the Digital Atlas of Australia."
+    },
+    {
+      "id": "aodn-portal",
+      "name": "AODN Portal",
+      "custodian": "Integrated Marine Observing System (IMOS)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://portal.aodn.org.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Open Australian marine and climate science data, including waves, currents, sea level and temperature from IMOS and partners.",
+      "discipline": "water",
+      "subjects": [
+        "waves",
+        "currents"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian oceans and coasts",
+      "formats": "NetCDF, CSV",
+      "licence": "Mostly CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "climate-change-in-australia",
+      "name": "Climate Change in Australia",
+      "custodian": "CSIRO, Bureau of Meteorology and the Australian Climate Service",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.climatechangeinaustralia.gov.au/en/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Climate projections for Australia, with the Climate Futures Tool, a map explorer and downloadable datasets for design under future climates.",
+      "discipline": "water",
+      "subjects": [
+        "temperature",
+        "rainfall",
+        "climate projections"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "NetCDF, CSV, map tools",
+      "licence": "CSIRO terms; data licences listed per dataset",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

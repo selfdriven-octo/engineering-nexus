@@ -1,0 +1,340 @@
+{
+  "name": "engineering.nexus",
+  "edition": "Australia",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
+  "description": "Subjects named in the subjects field of one or more sources, with the ids of those sources.",
+  "count": 48,
+  "subjects": [
+    {
+      "subject": "accidents",
+      "sources": [
+        "atsb-investigations",
+        "ardd",
+        "swa-data"
+      ]
+    },
+    {
+      "subject": "airports",
+      "sources": [
+        "airservices-ais"
+      ]
+    },
+    {
+      "subject": "aviation",
+      "sources": [
+        "atsb-investigations"
+      ]
+    },
+    {
+      "subject": "batteries",
+      "sources": [
+        "cec-approved-products",
+        "arena-knowledge-bank"
+      ]
+    },
+    {
+      "subject": "boreholes",
+      "sources": [
+        "nsw-minview"
+      ]
+    },
+    {
+      "subject": "bridges",
+      "sources": [
+        "austroads-publications"
+      ]
+    },
+    {
+      "subject": "buildings",
+      "sources": [
+        "openstreetmap"
+      ]
+    },
+    {
+      "subject": "certification",
+      "sources": [
+        "eess-database"
+      ]
+    },
+    {
+      "subject": "chemical safety",
+      "sources": [
+        "swa-hcis"
+      ]
+    },
+    {
+      "subject": "chemicals",
+      "sources": [
+        "aicis-inventory",
+        "swa-hcis"
+      ]
+    },
+    {
+      "subject": "climate projections",
+      "sources": [
+        "climate-change-in-australia"
+      ]
+    },
+    {
+      "subject": "consumer products",
+      "sources": [
+        "product-safety-recalls"
+      ]
+    },
+    {
+      "subject": "currents",
+      "sources": [
+        "aodn-portal"
+      ]
+    },
+    {
+      "subject": "dams",
+      "sources": [
+        "bom-water-storage"
+      ]
+    },
+    {
+      "subject": "design codes",
+      "sources": [
+        "standards-australia",
+        "ncc"
+      ]
+    },
+    {
+      "subject": "electrical equipment",
+      "sources": [
+        "eess-database",
+        "energy-rating"
+      ]
+    },
+    {
+      "subject": "embodied carbon",
+      "sources": [
+        "auslci",
+        "epd-australasia"
+      ]
+    },
+    {
+      "subject": "energy efficiency",
+      "sources": [
+        "energy-rating"
+      ]
+    },
+    {
+      "subject": "experimental data",
+      "sources": [
+        "csiro-dap"
+      ]
+    },
+    {
+      "subject": "fire safety",
+      "sources": [
+        "ncc",
+        "cross-aus"
+      ]
+    },
+    {
+      "subject": "flood",
+      "sources": [
+        "arr-data-hub",
+        "afrip",
+        "arr-guideline",
+        "anuga",
+        "digital-atlas",
+        "vic-datashare"
+      ]
+    },
+    {
+      "subject": "geology",
+      "sources": [
+        "nsw-minview"
+      ]
+    },
+    {
+      "subject": "hydrogen",
+      "sources": [
+        "arena-knowledge-bank"
+      ]
+    },
+    {
+      "subject": "incidents",
+      "sources": [
+        "aemo-incident-reports"
+      ]
+    },
+    {
+      "subject": "infrastructure projects",
+      "sources": [
+        "infrastructure-priority-list"
+      ]
+    },
+    {
+      "subject": "life cycle",
+      "sources": [
+        "auslci",
+        "epd-australasia"
+      ]
+    },
+    {
+      "subject": "pavements",
+      "sources": [
+        "austroads-publications"
+      ]
+    },
+    {
+      "subject": "power plants",
+      "sources": [
+        "aemo-generation-information",
+        "open-electricity",
+        "cer-power-stations"
+      ]
+    },
+    {
+      "subject": "power systems",
+      "sources": [
+        "aemo-isp",
+        "nemosis",
+        "aemo-nemweb",
+        "open-electricity",
+        "digital-atlas",
+        "openstreetmap",
+        "aemo-incident-reports"
+      ]
+    },
+    {
+      "subject": "rail",
+      "sources": [
+        "atsb-investigations"
+      ]
+    },
+    {
+      "subject": "rainfall",
+      "sources": [
+        "bom-design-rainfall",
+        "arr-data-hub",
+        "bom-climate-data-online",
+        "silo",
+        "climate-change-in-australia",
+        "arr-guideline"
+      ]
+    },
+    {
+      "subject": "recalls",
+      "sources": [
+        "product-safety-recalls"
+      ]
+    },
+    {
+      "subject": "rivers",
+      "sources": [
+        "bom-water-data-online"
+      ]
+    },
+    {
+      "subject": "roads",
+      "sources": [
+        "austroads-publications",
+        "ardd"
+      ]
+    },
+    {
+      "subject": "seismic hazard",
+      "sources": [
+        "standards-australia",
+        "ga-nsha",
+        "ga-earthquakes"
+      ]
+    },
+    {
+      "subject": "soils",
+      "sources": [
+        "soil-landscape-grid"
+      ]
+    },
+    {
+      "subject": "solar",
+      "sources": [
+        "bom-climate-data-online",
+        "silo",
+        "arena-knowledge-bank",
+        "apvi-solar-map"
+      ]
+    },
+    {
+      "subject": "solar equipment",
+      "sources": [
+        "cec-approved-products"
+      ]
+    },
+    {
+      "subject": "structural safety",
+      "sources": [
+        "cross-aus"
+      ]
+    },
+    {
+      "subject": "temperature",
+      "sources": [
+        "bom-climate-data-online",
+        "silo",
+        "climate-change-in-australia"
+      ]
+    },
+    {
+      "subject": "terrain",
+      "sources": [
+        "elvis",
+        "vic-datashare"
+      ]
+    },
+    {
+      "subject": "timber",
+      "sources": [
+        "woodsolutions"
+      ]
+    },
+    {
+      "subject": "transport networks",
+      "sources": [
+        "tfnsw-open-data",
+        "airservices-ais",
+        "digital-atlas",
+        "vic-datashare",
+        "openstreetmap"
+      ]
+    },
+    {
+      "subject": "tropical cyclones",
+      "sources": [
+        "ga-tcrm"
+      ]
+    },
+    {
+      "subject": "tsunami",
+      "sources": [
+        "anuga"
+      ]
+    },
+    {
+      "subject": "waves",
+      "sources": [
+        "aodn-portal"
+      ]
+    },
+    {
+      "subject": "wind",
+      "sources": [
+        "standards-australia",
+        "ga-tcrm",
+        "arena-knowledge-bank"
+      ]
+    },
+    {
+      "subject": "workplace safety",
+      "sources": [
+        "swa-data"
+      ]
+    }
+  ]
+}

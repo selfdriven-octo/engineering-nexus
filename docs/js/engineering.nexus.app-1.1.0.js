@@ -1,4 +1,4 @@
-/* engineering.nexus app 1.0.0, after housing.nexus and standards.nexus
+/* engineering.nexus app 1.1.0, after housing.nexus and standards.nexus
    Every page: nav background on scroll, honeycomb hover.
    Edition pages: nav progress, register filters, coverage grid selection, shareable discipline links, JSON export. */
 (function(){

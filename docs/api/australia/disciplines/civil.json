@@ -1,0 +1,163 @@
+{
+  "name": "engineering.nexus",
+  "edition": "Australia",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
+  "discipline": {
+    "id": "civil",
+    "name": "Civil & structural",
+    "includes": "Steel, structures, bridges, dams, buildings and earthquake engineering."
+  },
+  "count": 5,
+  "sources": [
+    {
+      "id": "standards-australia",
+      "name": "Australian Standards",
+      "custodian": "Standards Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.standards.org.au/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The Australian and joint Australian/New Zealand Standards, including the loading code AS/NZS 1170 and the steel, concrete and timber design codes.",
+      "discipline": "civil",
+      "subjects": [
+        "design codes",
+        "wind",
+        "seismic hazard"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "All Australian Standards",
+      "formats": "PDF through the Standards Store and distributors",
+      "licence": "Standards Australia copyright; sold or licensed",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "The Reader Room gives Australian residents three free 24-hour views a year, for personal use only. The 2026-27 Budget funded sponsored access to standards referenced in law."
+    },
+    {
+      "id": "ncc",
+      "name": "National Construction Code",
+      "custodian": "Australian Building Codes Board",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://ncc.abcb.gov.au/",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Australia's primary set of technical provisions for buildings and plumbing, read online, with handbooks and calculators.",
+      "discipline": "civil",
+      "subjects": [
+        "design codes",
+        "fire safety"
+      ],
+      "updates": "A new edition every three years",
+      "cadence": "irregular",
+      "covers": "Buildings and plumbing in Australia",
+      "formats": "Web and PDF",
+      "licence": "ABCB copyright; free to read",
+      "terms": "free",
+      "status": null,
+      "note": "The edition in force was not confirmed on the day. The code calls up Australian Standards, which are sold."
+    },
+    {
+      "id": "austroads-publications",
+      "name": "Austroads guides, specifications and test methods",
+      "custodian": "Austroads",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://austroads.gov.au/publications",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "The guides that road agencies across Australia and New Zealand design to, with technical specifications, test methods and research reports, including the Guide to Bridge Technology.",
+      "discipline": "civil",
+      "subjects": [
+        "roads",
+        "bridges",
+        "pavements"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Roads and bridges in Australia and New Zealand",
+      "formats": "PDF and web",
+      "licence": "Austroads copyright",
+      "terms": "free",
+      "status": null,
+      "note": "Free to download since 30 June 2018, with a free account."
+    },
+    {
+      "id": "infrastructure-priority-list",
+      "name": "Infrastructure Priority List",
+      "custodian": "Infrastructure Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.infrastructureaustralia.gov.au/infrastructure-priority-list",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Infrastructure Australia's independent list of the nationally significant projects and proposals to consider funding over the next decade. The 2026 edition is current.",
+      "discipline": "civil",
+      "subjects": [
+        "infrastructure projects"
+      ],
+      "updates": "Yearly",
+      "cadence": "annual",
+      "covers": "Nationally significant infrastructure",
+      "formats": "Web and PDF",
+      "licence": "Commonwealth copyright",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "cross-aus",
+      "name": "CROSS-AUS safety reports",
+      "custodian": "CROSS-AUS (with the Institution of Structural Engineers)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.cross-safety.org/aus",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Confidential reports of structural and fire safety concerns from professionals in Australia and New Zealand, published anonymously with expert comment.",
+      "discipline": "civil",
+      "subjects": [
+        "structural safety",
+        "fire safety"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Australia and New Zealand",
+      "formats": "Web reports and newsletters",
+      "licence": "CROSS terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

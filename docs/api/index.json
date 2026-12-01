@@ -1,14 +1,15 @@
 {
   "name": "engineering.nexus",
   "tagline": "A Nexus for Intelligent Engineering",
-  "version": "1.0.0",
-  "checked": "2026-11-30",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
   "description": "Read-only JSON index of open data sources for engineering. Static files; no key, no rate limit beyond GitHub Pages.",
   "editions": [
     {
       "id": "international",
       "name": "International",
       "count": 99,
+      "checked": "2026-11-30",
       "page": "https://engineering.nexus/international/",
       "sources": "https://engineering.nexus/api/international/sources.json",
       "apis": "https://engineering.nexus/api/international/apis.json",
@@ -92,13 +93,103 @@
           "url": "https://engineering.nexus/api/international/domains/failures.json"
         }
       ]
+    },
+    {
+      "id": "australia",
+      "name": "Australia",
+      "count": 49,
+      "checked": "2026-12-01",
+      "page": "https://engineering.nexus/australia/",
+      "sources": "https://engineering.nexus/api/australia/sources.json",
+      "apis": "https://engineering.nexus/api/australia/apis.json",
+      "subjects": "https://engineering.nexus/api/australia/subjects.json",
+      "disciplines": [
+        {
+          "id": "materials",
+          "name": "Materials & chemistry",
+          "url": "https://engineering.nexus/api/australia/disciplines/materials.json"
+        },
+        {
+          "id": "mechanical",
+          "name": "Mechanical & manufacturing",
+          "url": "https://engineering.nexus/api/australia/disciplines/mechanical.json"
+        },
+        {
+          "id": "electrical",
+          "name": "Electrical & electronic",
+          "url": "https://engineering.nexus/api/australia/disciplines/electrical.json"
+        },
+        {
+          "id": "civil",
+          "name": "Civil & structural",
+          "url": "https://engineering.nexus/api/australia/disciplines/civil.json"
+        },
+        {
+          "id": "geo",
+          "name": "Geotechnical & earth",
+          "url": "https://engineering.nexus/api/australia/disciplines/geo.json"
+        },
+        {
+          "id": "energy",
+          "name": "Energy & power",
+          "url": "https://engineering.nexus/api/australia/disciplines/energy.json"
+        },
+        {
+          "id": "water",
+          "name": "Water & environment",
+          "url": "https://engineering.nexus/api/australia/disciplines/water.json"
+        },
+        {
+          "id": "transport",
+          "name": "Transport & aerospace",
+          "url": "https://engineering.nexus/api/australia/disciplines/transport.json"
+        },
+        {
+          "id": "cross",
+          "name": "Cross-discipline",
+          "url": "https://engineering.nexus/api/australia/disciplines/cross.json"
+        }
+      ],
+      "domains": [
+        {
+          "id": "properties",
+          "name": "Materials & properties",
+          "url": "https://engineering.nexus/api/australia/domains/properties.json"
+        },
+        {
+          "id": "parts",
+          "name": "Parts & designs",
+          "url": "https://engineering.nexus/api/australia/domains/parts.json"
+        },
+        {
+          "id": "loads",
+          "name": "Sites & loads",
+          "url": "https://engineering.nexus/api/australia/domains/loads.json"
+        },
+        {
+          "id": "tools",
+          "name": "Models & tools",
+          "url": "https://engineering.nexus/api/australia/domains/tools.json"
+        },
+        {
+          "id": "assets",
+          "name": "Assets & networks",
+          "url": "https://engineering.nexus/api/australia/domains/assets.json"
+        },
+        {
+          "id": "failures",
+          "name": "Failures & safety",
+          "url": "https://engineering.nexus/api/australia/domains/failures.json"
+        }
+      ]
     }
   ],
+  "shared_sources": "Sources that are in more than one edition keep the same id and the same record.",
   "record_fields": {
     "id": "stable slug",
     "name": "source name",
     "custodian": "publisher responsible for the source",
-    "jurisdiction": "international|europe|us|uk|australia|japan: where the custodian's remit lies",
+    "jurisdiction": "international|europe|us|uk|japan|australia, or an Australian state (nsw|vic|qld): where the custodian's remit lies",
     "located_in": "always null in this edition; kept so records match government.nexus, housing.nexus and standards.nexus",
     "domain": "one of the six domain ids",
     "url": "publisher's own address",

@@ -1,0 +1,207 @@
+{
+  "name": "engineering.nexus",
+  "edition": "Australia",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
+  "description": "Sources that expose a machine API.",
+  "count": 6,
+  "sources": [
+    {
+      "id": "silo",
+      "name": "SILO climate data",
+      "custodian": "Queensland Government (Department of the Environment)",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.longpaddock.qld.gov.au/silo/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Daily climate data for all of Australia from 1889 to the present, with gaps infilled, as station points or national grids.",
+      "discipline": "water",
+      "subjects": [
+        "rainfall",
+        "temperature",
+        "solar"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, 1889 to now",
+      "formats": "Model-ready text, NetCDF grids",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "csiro-dap",
+      "name": "CSIRO Data Access Portal",
+      "custodian": "CSIRO",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://data.csiro.au/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Research data published by CSIRO across engineering, energy, materials, water and climate, with DOIs.",
+      "discipline": "cross",
+      "subjects": [
+        "experimental data"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "CSIRO research data",
+      "formats": "Varies by collection",
+      "licence": "Set per collection, mostly CC BY 4.0",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "open-electricity",
+      "name": "Open Electricity",
+      "custodian": "Open Electricity (formerly OpenNEM)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://explore.openelectricity.org.au/",
+      "access": [
+        "Search",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "An open platform for National Electricity Market data: generation by fuel, prices, emissions and facilities, republished from AEMO.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems",
+        "power plants"
+      ],
+      "updates": "Every five minutes",
+      "cadence": "monthly-or-faster",
+      "covers": "NEM and Western Australia's WEM",
+      "formats": "Web charts, CSV, JSON API",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page names no operator or licence. It grew out of the OpenNEM project."
+    },
+    {
+      "id": "tfnsw-open-data",
+      "name": "TfNSW Open Data Hub",
+      "custodian": "Transport for NSW",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://opendata.transport.nsw.gov.au/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "GTFS",
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Open transport data and APIs for NSW: timetables and real-time positions, traffic volumes, road and rail assets and more.",
+      "discipline": "transport",
+      "subjects": [
+        "transport networks"
+      ],
+      "updates": "Continuous; real time for many feeds",
+      "cadence": "monthly-or-faster",
+      "covers": "New South Wales",
+      "formats": "GTFS, JSON, CSV",
+      "licence": "Mostly CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "38.9 billion API hits and 19,074 registered applications when checked."
+    },
+    {
+      "id": "digital-atlas",
+      "name": "Digital Atlas of Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://digital.atlas.gov.au/",
+      "access": [
+        "Search",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "ArcGIS REST",
+        "OGC"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A national geospatial platform that brings together trusted government data, including infrastructure, energy, transport and hazard layers.",
+      "discipline": "cross",
+      "subjects": [
+        "power systems",
+        "transport networks",
+        "flood"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Map layers and feature services",
+      "licence": "Set per layer, mostly CC BY 4.0",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "openstreetmap",
+      "name": "OpenStreetMap",
+      "custodian": "OpenStreetMap Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.openstreetmap.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "OSM API",
+        "PBF"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The open, volunteer-built map of the world, including power lines, substations, pipelines, roads, railways and buildings.",
+      "discipline": "cross",
+      "subjects": [
+        "power systems",
+        "transport networks",
+        "buildings"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "The world",
+      "formats": "OSM XML, PBF; minutely diffs",
+      "licence": "ODbL 1.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    }
+  ]
+}

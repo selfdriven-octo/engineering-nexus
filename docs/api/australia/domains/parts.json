@@ -1,0 +1,102 @@
+{
+  "name": "engineering.nexus",
+  "edition": "Australia",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
+  "domain": {
+    "id": "parts",
+    "title": "Parts & designs",
+    "question": "What you can build with"
+  },
+  "count": 3,
+  "sources": [
+    {
+      "id": "eess-database",
+      "name": "EESS national database",
+      "custodian": "Electrical Regulatory Authorities Council (EESS)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.eess.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Registered electrical equipment, its certificates and the responsible suppliers under the Electrical Equipment Safety System, searchable by anyone.",
+      "discipline": "electrical",
+      "subjects": [
+        "electrical equipment",
+        "certification"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "In-scope electrical equipment sold in Australia",
+      "formats": "Web search",
+      "licence": "EESS user terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "energy-rating",
+      "name": "Energy Rating product registrations",
+      "custodian": "Department of Climate Change, Energy, the Environment and Water (GEMS Regulator)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.energyrating.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Appliances and equipment registered under the Greenhouse and Energy Minimum Standards, with their energy ratings, compared through the Energy Rating site and app.",
+      "discipline": "electrical",
+      "subjects": [
+        "electrical equipment",
+        "energy efficiency"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Products regulated under GEMS",
+      "formats": "Web comparison and app",
+      "licence": "Commonwealth copyright",
+      "terms": "free",
+      "status": null,
+      "note": "The registration database page could not be reached on the day; this is a reading of the Energy Rating home page."
+    },
+    {
+      "id": "cec-approved-products",
+      "name": "Approved products lists",
+      "custodian": "Clean Energy Council",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.cleanenergycouncil.org.au/industry-programs/products-program",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "PV modules, inverters and batteries that meet Australian standards and can be installed under government incentive schemes.",
+      "discipline": "energy",
+      "subjects": [
+        "solar equipment",
+        "batteries"
+      ],
+      "updates": "Continuous; products can be listed or removed at any time",
+      "cadence": "monthly-or-faster",
+      "covers": "Equipment approved for Australian installations",
+      "formats": "Web lists",
+      "licence": "Clean Energy Council terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

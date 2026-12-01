@@ -1,0 +1,1540 @@
+{
+  "name": "engineering.nexus",
+  "edition": "Australia",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
+  "home": "https://engineering.nexus/australia/",
+  "agents": "https://engineering.nexus/agents/",
+  "domains": [
+    {
+      "id": "properties",
+      "title": "Materials & properties"
+    },
+    {
+      "id": "parts",
+      "title": "Parts & designs"
+    },
+    {
+      "id": "loads",
+      "title": "Sites & loads"
+    },
+    {
+      "id": "tools",
+      "title": "Models & tools"
+    },
+    {
+      "id": "assets",
+      "title": "Assets & networks"
+    },
+    {
+      "id": "failures",
+      "title": "Failures & safety"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "materials",
+      "name": "Materials & chemistry"
+    },
+    {
+      "id": "mechanical",
+      "name": "Mechanical & manufacturing"
+    },
+    {
+      "id": "electrical",
+      "name": "Electrical & electronic"
+    },
+    {
+      "id": "civil",
+      "name": "Civil & structural"
+    },
+    {
+      "id": "geo",
+      "name": "Geotechnical & earth"
+    },
+    {
+      "id": "energy",
+      "name": "Energy & power"
+    },
+    {
+      "id": "water",
+      "name": "Water & environment"
+    },
+    {
+      "id": "transport",
+      "name": "Transport & aerospace"
+    },
+    {
+      "id": "cross",
+      "name": "Cross-discipline"
+    }
+  ],
+  "count": 49,
+  "sources": [
+    {
+      "id": "aicis-inventory",
+      "name": "Australian Inventory of Industrial Chemicals",
+      "custodian": "Australian Industrial Chemicals Introduction Scheme (AICIS)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://www.industrialchemicals.gov.au/search-inventory",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "About 40,000 chemicals that can be manufactured in or imported into Australia for industrial use, searchable by CAS number or name.",
+      "discipline": "materials",
+      "subjects": [
+        "chemicals"
+      ],
+      "updates": "Continuous online; the download is a snapshot",
+      "cadence": "irregular",
+      "covers": "Industrial chemicals in Australia",
+      "formats": "Web search; spreadsheet download",
+      "licence": "Commonwealth copyright; AICIS terms",
+      "terms": "free",
+      "status": null,
+      "note": "The download is a September 2022 snapshot that may be incomplete. The online inventory is the current listing."
+    },
+    {
+      "id": "swa-hcis",
+      "name": "Hazardous Chemical Information System (HCIS)",
+      "custodian": "Safe Work Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://hcis.safeworkaustralia.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "GHS classifications and workplace exposure standards for chemicals, drawn from ECHA, AICIS and other sources.",
+      "discipline": "materials",
+      "subjects": [
+        "chemicals",
+        "chemical safety"
+      ],
+      "updates": "Last updated 6 March 2021",
+      "cadence": "irregular",
+      "covers": "Classified hazardous chemicals",
+      "formats": "Web search",
+      "licence": "Safe Work Australia terms",
+      "terms": "free",
+      "status": "stale",
+      "note": "Guidance only: manufacturers and importers must classify their own products."
+    },
+    {
+      "id": "auslci",
+      "name": "AusLCI",
+      "custodian": "AusLCI initiative",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://www.auslci.com.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A national life cycle inventory of Australian products, materials, energy and transport, used to work out embodied carbon and other impacts.",
+      "discipline": "materials",
+      "subjects": [
+        "life cycle",
+        "embodied carbon"
+      ],
+      "updates": "Continuous; last synced 13 October 2026",
+      "cadence": "irregular",
+      "covers": "2,364 datasets",
+      "formats": "LCA datasets for common LCA software",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page does not state a licence or the download formats."
+    },
+    {
+      "id": "epd-australasia",
+      "name": "EPD Australasia",
+      "custodian": "EPD Australasia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://epd-australasia.com/",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Verified environmental product declarations for building and other products in Australia and New Zealand, linked to the International EPD System.",
+      "discipline": "materials",
+      "subjects": [
+        "embodied carbon",
+        "life cycle"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Products from more than 200 member companies",
+      "formats": "EPDs as PDF",
+      "licence": "Each declaration's owner",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "woodsolutions",
+      "name": "WoodSolutions",
+      "custodian": "Forest and Wood Products Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "properties",
+      "url": "https://www.woodsolutions.com.au/",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Technical design guides, timber species data, fact sheets and EPDs for designing with wood in Australia.",
+      "discipline": "materials",
+      "subjects": [
+        "timber"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australian timber species and wood products",
+      "formats": "Web pages and PDF guides",
+      "licence": "FWPA copyright",
+      "terms": "free",
+      "status": null,
+      "note": "The site has registration, but the page does not say which guides need it."
+    },
+    {
+      "id": "eess-database",
+      "name": "EESS national database",
+      "custodian": "Electrical Regulatory Authorities Council (EESS)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.eess.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Registered electrical equipment, its certificates and the responsible suppliers under the Electrical Equipment Safety System, searchable by anyone.",
+      "discipline": "electrical",
+      "subjects": [
+        "electrical equipment",
+        "certification"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "In-scope electrical equipment sold in Australia",
+      "formats": "Web search",
+      "licence": "EESS user terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "energy-rating",
+      "name": "Energy Rating product registrations",
+      "custodian": "Department of Climate Change, Energy, the Environment and Water (GEMS Regulator)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.energyrating.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Appliances and equipment registered under the Greenhouse and Energy Minimum Standards, with their energy ratings, compared through the Energy Rating site and app.",
+      "discipline": "electrical",
+      "subjects": [
+        "electrical equipment",
+        "energy efficiency"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Products regulated under GEMS",
+      "formats": "Web comparison and app",
+      "licence": "Commonwealth copyright",
+      "terms": "free",
+      "status": null,
+      "note": "The registration database page could not be reached on the day; this is a reading of the Energy Rating home page."
+    },
+    {
+      "id": "cec-approved-products",
+      "name": "Approved products lists",
+      "custodian": "Clean Energy Council",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.cleanenergycouncil.org.au/industry-programs/products-program",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "PV modules, inverters and batteries that meet Australian standards and can be installed under government incentive schemes.",
+      "discipline": "energy",
+      "subjects": [
+        "solar equipment",
+        "batteries"
+      ],
+      "updates": "Continuous; products can be listed or removed at any time",
+      "cadence": "monthly-or-faster",
+      "covers": "Equipment approved for Australian installations",
+      "formats": "Web lists",
+      "licence": "Clean Energy Council terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "standards-australia",
+      "name": "Australian Standards",
+      "custodian": "Standards Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.standards.org.au/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The Australian and joint Australian/New Zealand Standards, including the loading code AS/NZS 1170 and the steel, concrete and timber design codes.",
+      "discipline": "civil",
+      "subjects": [
+        "design codes",
+        "wind",
+        "seismic hazard"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "All Australian Standards",
+      "formats": "PDF through the Standards Store and distributors",
+      "licence": "Standards Australia copyright; sold or licensed",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "The Reader Room gives Australian residents three free 24-hour views a year, for personal use only. The 2026-27 Budget funded sponsored access to standards referenced in law."
+    },
+    {
+      "id": "ncc",
+      "name": "National Construction Code",
+      "custodian": "Australian Building Codes Board",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://ncc.abcb.gov.au/",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Australia's primary set of technical provisions for buildings and plumbing, read online, with handbooks and calculators.",
+      "discipline": "civil",
+      "subjects": [
+        "design codes",
+        "fire safety"
+      ],
+      "updates": "A new edition every three years",
+      "cadence": "irregular",
+      "covers": "Buildings and plumbing in Australia",
+      "formats": "Web and PDF",
+      "licence": "ABCB copyright; free to read",
+      "terms": "free",
+      "status": null,
+      "note": "The edition in force was not confirmed on the day. The code calls up Australian Standards, which are sold."
+    },
+    {
+      "id": "ga-nsha",
+      "name": "National Seismic Hazard Assessment",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.ga.gov.au/about/projects/safety/nsha",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Australia's national seismic hazard model: hazard values and maps published through Geoscience Australia's data catalogue.",
+      "discipline": "geo",
+      "subjects": [
+        "seismic hazard"
+      ],
+      "updates": "Every few years",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "Maps, grids and reports",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The project page does not name the latest model; its data sits in the agency's catalogue."
+    },
+    {
+      "id": "elvis",
+      "name": "Elvis: elevation and depth",
+      "custodian": "Intergovernmental Committee on Surveying and Mapping (ICSM)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://elevation.fsdf.org.au/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Finds and delivers Australian elevation and bathymetry data, including state and national lidar and digital elevation models, for an area you choose.",
+      "discipline": "geo",
+      "subjects": [
+        "terrain"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australia and its waters",
+      "formats": "Point clouds and elevation grids",
+      "licence": "Set per dataset, mostly CC BY 4.0",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ga-earthquakes",
+      "name": "Earthquakes@GA",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://earthquakes.ga.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Earthquakes in and around Australia, tracked and published by Geoscience Australia, with a searchable catalogue.",
+      "discipline": "geo",
+      "subjects": [
+        "seismic hazard"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia and the region",
+      "formats": "Web map and catalogue exports",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "soil-landscape-grid",
+      "name": "Soil and Landscape Grid of Australia",
+      "custodian": "CSIRO and TERN",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.clw.csiro.au/aclep/soilandlandscapegrid/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "National maps of soil and landscape attributes at about 90 m, each with an estimate of its reliability.",
+      "discipline": "geo",
+      "subjects": [
+        "soils"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "GeoTIFF; map services",
+      "licence": "CC BY",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "bom-design-rainfall",
+      "name": "Design Rainfall Data System (2016 IFDs)",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.bom.gov.au/water/designRainfalls/revised-ifd/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Intensity-frequency-duration design rainfall for any point in Australia, including rare sub-daily events. It replaced the ARR87 and interim 2013 values.",
+      "discipline": "water",
+      "subjects": [
+        "rainfall"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "Tables and charts; CSV templates for many points",
+      "licence": "Bureau of Meteorology copyright and conditions of use",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "arr-data-hub",
+      "name": "ARR Data Hub",
+      "custodian": "Australian Rainfall and Runoff (Geoscience Australia)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://data.arr-software.org/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Design flood inputs from Australian Rainfall and Runoff for a point or a catchment, chosen by coordinates or an uploaded shapefile, GeoJSON or KML.",
+      "discipline": "water",
+      "subjects": [
+        "rainfall",
+        "flood"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australia, with state-specific data for NSW, Victoria and Queensland",
+      "formats": "TXT, JSON and PDF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "bom-climate-data-online",
+      "name": "Climate Data Online",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.bom.gov.au/climate/data/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Historical daily and monthly rainfall, temperature and solar exposure for Bureau weather stations, as tables, graphs and data files.",
+      "discipline": "water",
+      "subjects": [
+        "rainfall",
+        "temperature",
+        "solar"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Bureau stations across Australia",
+      "formats": "Tables, graphs, CSV",
+      "licence": "CC BY 4.0 unless otherwise noted",
+      "terms": "open",
+      "status": null,
+      "note": "The Bureau charges for some data requests beyond the free site."
+    },
+    {
+      "id": "silo",
+      "name": "SILO climate data",
+      "custodian": "Queensland Government (Department of the Environment)",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.longpaddock.qld.gov.au/silo/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Daily climate data for all of Australia from 1889 to the present, with gaps infilled, as station points or national grids.",
+      "discipline": "water",
+      "subjects": [
+        "rainfall",
+        "temperature",
+        "solar"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, 1889 to now",
+      "formats": "Model-ready text, NetCDF grids",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "afrip",
+      "name": "Australian Flood Risk Information Portal",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://afrip.ga.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Flood studies and flood mapping from councils and states across Australia, now reached through the Digital Atlas of Australia.",
+      "discipline": "water",
+      "subjects": [
+        "flood"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Flood studies held by Australian governments",
+      "formats": "Map layers and study reports",
+      "licence": "Set per flood study",
+      "terms": "free",
+      "status": null,
+      "note": "The portal's address now redirects into the Digital Atlas of Australia."
+    },
+    {
+      "id": "aodn-portal",
+      "name": "AODN Portal",
+      "custodian": "Integrated Marine Observing System (IMOS)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://portal.aodn.org.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Open Australian marine and climate science data, including waves, currents, sea level and temperature from IMOS and partners.",
+      "discipline": "water",
+      "subjects": [
+        "waves",
+        "currents"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian oceans and coasts",
+      "formats": "NetCDF, CSV",
+      "licence": "Mostly CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "climate-change-in-australia",
+      "name": "Climate Change in Australia",
+      "custodian": "CSIRO, Bureau of Meteorology and the Australian Climate Service",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.climatechangeinaustralia.gov.au/en/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Climate projections for Australia, with the Climate Futures Tool, a map explorer and downloadable datasets for design under future climates.",
+      "discipline": "water",
+      "subjects": [
+        "temperature",
+        "rainfall",
+        "climate projections"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "NetCDF, CSV, map tools",
+      "licence": "CSIRO terms; data licences listed per dataset",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "austroads-publications",
+      "name": "Austroads guides, specifications and test methods",
+      "custodian": "Austroads",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://austroads.gov.au/publications",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "The guides that road agencies across Australia and New Zealand design to, with technical specifications, test methods and research reports, including the Guide to Bridge Technology.",
+      "discipline": "civil",
+      "subjects": [
+        "roads",
+        "bridges",
+        "pavements"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Roads and bridges in Australia and New Zealand",
+      "formats": "PDF and web",
+      "licence": "Austroads copyright",
+      "terms": "free",
+      "status": null,
+      "note": "Free to download since 30 June 2018, with a free account."
+    },
+    {
+      "id": "ga-tcrm",
+      "name": "Tropical Cyclone Risk Model (TCRM)",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://github.com/GeoscienceAustralia/tcrm",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A stochastic tropical cyclone model for estimating wind hazard, the basis of Geoscience Australia's severe wind assessments.",
+      "discipline": "geo",
+      "subjects": [
+        "wind",
+        "tropical cyclones"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Python source",
+      "licence": "GNU GPL",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "aemo-isp",
+      "name": "Integrated System Plan",
+      "custodian": "Australian Energy Market Operator",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://www.aemo.com.au/energy-systems/major-publications/integrated-system-plan-isp",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "AEMO's 20-year roadmap for the National Electricity Market, with the inputs, assumptions and scenarios used to plan generation and transmission.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Every two years",
+      "cadence": "irregular",
+      "covers": "National Electricity Market",
+      "formats": "Reports, workbooks and model files",
+      "licence": "AEMO copyright permissions",
+      "terms": "free",
+      "status": null,
+      "note": "The page that opened shows little beyond a cookie notice; contents are from AEMO's other ISP pages."
+    },
+    {
+      "id": "nemosis",
+      "name": "NEMOSIS",
+      "custodian": "UNSW Collaboration on Energy and Environmental Markets",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://github.com/UNSW-CEEM/NEMOSIS",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A Python package for downloading and caching historical data that AEMO publishes for the National Electricity Market.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Python package",
+      "licence": "See the repository's licence",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "arena-knowledge-bank",
+      "name": "ARENA Knowledge Bank",
+      "custodian": "Australian Renewable Energy Agency",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://arena.gov.au/knowledge-bank/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Reports, studies, data and tools from ARENA-funded projects in solar, wind, hydrogen, storage and grid integration.",
+      "discipline": "energy",
+      "subjects": [
+        "solar",
+        "wind",
+        "hydrogen",
+        "batteries"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "ARENA-funded projects",
+      "formats": "PDF and web",
+      "licence": "ARENA copyright; most reports free to reuse with attribution",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "arr-guideline",
+      "name": "Australian Rainfall and Runoff",
+      "custodian": "Geoscience Australia (for the Commonwealth)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://arr.ga.gov.au/",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The national guideline, data and software suite for estimating design floods in Australia. ARR 2019 is the current edition.",
+      "discipline": "water",
+      "subjects": [
+        "flood",
+        "rainfall"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Design flood estimation in Australia",
+      "formats": "Web book, PDF, software",
+      "licence": "Commonwealth copyright",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "anuga",
+      "name": "ANUGA",
+      "custodian": "ANUGA community (Geoscience Australia and ANU)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://github.com/anuga-community/anuga_core",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Open software that solves the shallow water equations to model floods, dam breaks and tsunami inundation.",
+      "discipline": "water",
+      "subjects": [
+        "flood",
+        "tsunami"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Python package with C and Cython extensions",
+      "licence": "See the repository's LICENSE file",
+      "terms": "free",
+      "status": null,
+      "note": "The repository lists no tagged releases."
+    },
+    {
+      "id": "csiro-dap",
+      "name": "CSIRO Data Access Portal",
+      "custodian": "CSIRO",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://data.csiro.au/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Research data published by CSIRO across engineering, energy, materials, water and climate, with DOIs.",
+      "discipline": "cross",
+      "subjects": [
+        "experimental data"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "CSIRO research data",
+      "formats": "Varies by collection",
+      "licence": "Set per collection, mostly CC BY 4.0",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "infrastructure-priority-list",
+      "name": "Infrastructure Priority List",
+      "custodian": "Infrastructure Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.infrastructureaustralia.gov.au/infrastructure-priority-list",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Infrastructure Australia's independent list of the nationally significant projects and proposals to consider funding over the next decade. The 2026 edition is current.",
+      "discipline": "civil",
+      "subjects": [
+        "infrastructure projects"
+      ],
+      "updates": "Yearly",
+      "cadence": "annual",
+      "covers": "Nationally significant infrastructure",
+      "formats": "Web and PDF",
+      "licence": "Commonwealth copyright",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nsw-minview",
+      "name": "MinView",
+      "custodian": "NSW Department of Primary Industries and Regional Development",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://minview.geoscience.nsw.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A free map for viewing, searching and downloading NSW geoscience data, with titles and cadastral reference layers.",
+      "discipline": "geo",
+      "subjects": [
+        "geology",
+        "boreholes"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "New South Wales",
+      "formats": "Map viewer with downloads",
+      "licence": "NSW government terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "aemo-nemweb",
+      "name": "NEMWeb",
+      "custodian": "Australian Energy Market Operator",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.nemweb.com.au/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "Market and dispatch data files for Australia's National Electricity Market, from five-minute prices to generator output, in the MMS Data Model.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Every five minutes for current reports",
+      "cadence": "monthly-or-faster",
+      "covers": "National Electricity Market",
+      "formats": "Zipped CSV",
+      "licence": "AEMO copyright permissions",
+      "terms": "free",
+      "status": null,
+      "note": "The site refused automated readers on the day."
+    },
+    {
+      "id": "aemo-generation-information",
+      "name": "NEM Generation Information",
+      "custodian": "Australian Energy Market Operator",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/nem-forecasting-and-planning/forecasting-and-planning-data/generation-information",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Existing, withdrawn, committed and proposed generation and storage in the NEM by region, with expected closure years.",
+      "discipline": "energy",
+      "subjects": [
+        "power plants"
+      ],
+      "updates": "Every three months, or as needed",
+      "cadence": "quarterly",
+      "covers": "National Electricity Market",
+      "formats": "Excel",
+      "licence": "AEMO copyright permissions",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "open-electricity",
+      "name": "Open Electricity",
+      "custodian": "Open Electricity (formerly OpenNEM)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://explore.openelectricity.org.au/",
+      "access": [
+        "Search",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "An open platform for National Electricity Market data: generation by fuel, prices, emissions and facilities, republished from AEMO.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems",
+        "power plants"
+      ],
+      "updates": "Every five minutes",
+      "cadence": "monthly-or-faster",
+      "covers": "NEM and Western Australia's WEM",
+      "formats": "Web charts, CSV, JSON API",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page names no operator or licence. It grew out of the OpenNEM project."
+    },
+    {
+      "id": "cer-power-stations",
+      "name": "Large-scale renewable energy data",
+      "custodian": "Clean Energy Regulator",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://cer.gov.au/markets/reports-and-data/large-scale-renewable-energy-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Accredited, committed and probable renewable power stations, with capacity and certificates created. Current to 31 October 2026 when checked.",
+      "discipline": "energy",
+      "subjects": [
+        "power plants"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian renewable power stations",
+      "formats": "XLSX, CSV",
+      "licence": "CER copyright policy",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "apvi-solar-map",
+      "name": "APVI Solar Map",
+      "custodian": "Australian PV Institute",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://pv-map.apvi.org.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Live national PV output against demand, and installed rooftop PV capacity by postcode and local government area since 2007.",
+      "discipline": "energy",
+      "subjects": [
+        "solar"
+      ],
+      "updates": "Live",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian PV installations",
+      "formats": "Web maps and charts",
+      "licence": "Cite the APVI Solar Map",
+      "terms": "free",
+      "status": null,
+      "note": "The page offers no download and states no formal licence."
+    },
+    {
+      "id": "bom-water-storage",
+      "name": "Water Storage dashboard",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.bom.gov.au/water/dashboards/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Levels and volumes of Australia's public water storages, from major dams to town supplies, with a full extract download.",
+      "discipline": "water",
+      "subjects": [
+        "dams"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Public water storages across Australia",
+      "formats": "Web dashboard, CSV extract",
+      "licence": "Bureau of Meteorology copyright",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "bom-water-data-online",
+      "name": "Water Data Online",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "http://www.bom.gov.au/waterdata/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Streamflow, water level and storage data collected by agencies across Australia under the Water Regulations.",
+      "discipline": "water",
+      "subjects": [
+        "rivers"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Monitoring sites across Australia",
+      "formats": "CSV and charts",
+      "licence": "CC BY (Creative Commons Attribution Australia)",
+      "terms": "open",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "tfnsw-open-data",
+      "name": "TfNSW Open Data Hub",
+      "custodian": "Transport for NSW",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://opendata.transport.nsw.gov.au/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "GTFS",
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Open transport data and APIs for NSW: timetables and real-time positions, traffic volumes, road and rail assets and more.",
+      "discipline": "transport",
+      "subjects": [
+        "transport networks"
+      ],
+      "updates": "Continuous; real time for many feeds",
+      "cadence": "monthly-or-faster",
+      "covers": "New South Wales",
+      "formats": "GTFS, JSON, CSV",
+      "licence": "Mostly CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "38.9 billion API hits and 19,074 registered applications when checked."
+    },
+    {
+      "id": "airservices-ais",
+      "name": "Aeronautical Information Service publications",
+      "custodian": "Airservices Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.airservicesaustralia.com/aip/aip.asp",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The AIP book, ERSA airport data, departure and approach procedures, supplements and charts for Australian airspace.",
+      "discipline": "transport",
+      "subjects": [
+        "airports",
+        "transport networks"
+      ],
+      "updates": "Each AIRAC cycle",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian airspace and aerodromes",
+      "formats": "PDF",
+      "licence": "Personal, non-commercial viewing only; no redistribution or caching",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": null
+    },
+    {
+      "id": "digital-atlas",
+      "name": "Digital Atlas of Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://digital.atlas.gov.au/",
+      "access": [
+        "Search",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "ArcGIS REST",
+        "OGC"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A national geospatial platform that brings together trusted government data, including infrastructure, energy, transport and hazard layers.",
+      "discipline": "cross",
+      "subjects": [
+        "power systems",
+        "transport networks",
+        "flood"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Map layers and feature services",
+      "licence": "Set per layer, mostly CC BY 4.0",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "vic-datashare",
+      "name": "DataShare",
+      "custodian": "Victorian Department of Energy, Environment and Climate Action",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://datashare.maps.vic.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Victorian government spatial data: Vicmap foundation layers, planning schemes, water, bushfire extents, climate and more.",
+      "discipline": "cross",
+      "subjects": [
+        "terrain",
+        "flood",
+        "transport networks"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Victoria",
+      "formats": "Shapefile, GeoPackage, map services",
+      "licence": "Mostly CC BY 4.0; see each dataset",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "openstreetmap",
+      "name": "OpenStreetMap",
+      "custodian": "OpenStreetMap Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.openstreetmap.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "OSM API",
+        "PBF"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The open, volunteer-built map of the world, including power lines, substations, pipelines, roads, railways and buildings.",
+      "discipline": "cross",
+      "subjects": [
+        "power systems",
+        "transport networks",
+        "buildings"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "The world",
+      "formats": "OSM XML, PBF; minutely diffs",
+      "licence": "ODbL 1.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "product-safety-recalls",
+      "name": "Product Safety Australia recalls",
+      "custodian": "Australian Competition and Consumer Commission",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.productsafety.gov.au/recalls",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Consumer product recalls in Australia, searchable by topic and date, with RSS and email alerts.",
+      "discipline": "mechanical",
+      "subjects": [
+        "recalls",
+        "consumer products"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Consumer products sold in Australia",
+      "formats": "Web search, RSS",
+      "licence": "ACCC copyright",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "aemo-incident-reports",
+      "name": "Power system operating incident reports",
+      "custodian": "Australian Energy Market Operator",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/nem-events-and-reports/power-system-operating-incident-reports",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A report on every reviewable operating incident in the NEM: what happened, whether plant and services responded adequately, and whether restoring security was handled well.",
+      "discipline": "electrical",
+      "subjects": [
+        "incidents",
+        "power systems"
+      ],
+      "updates": "After each incident",
+      "cadence": "irregular",
+      "covers": "National Electricity Market",
+      "formats": "PDF reports",
+      "licence": "AEMO copyright permissions",
+      "terms": "free",
+      "status": null,
+      "note": "Older reports are archived in AEMO's Support Hub."
+    },
+    {
+      "id": "cross-aus",
+      "name": "CROSS-AUS safety reports",
+      "custodian": "CROSS-AUS (with the Institution of Structural Engineers)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.cross-safety.org/aus",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Confidential reports of structural and fire safety concerns from professionals in Australia and New Zealand, published anonymously with expert comment.",
+      "discipline": "civil",
+      "subjects": [
+        "structural safety",
+        "fire safety"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Australia and New Zealand",
+      "formats": "Web reports and newsletters",
+      "licence": "CROSS terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "atsb-investigations",
+      "name": "ATSB investigations",
+      "custodian": "Australian Transport Safety Bureau",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.atsb.gov.au/investigations",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Investigations of aviation, marine and rail occurrences in Australia, with findings and safety actions.",
+      "discipline": "transport",
+      "subjects": [
+        "accidents",
+        "aviation",
+        "rail"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Web reports and PDF",
+      "licence": "ATSB copyright terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ardd",
+      "name": "Australian Road Deaths Database",
+      "custodian": "Bureau of Infrastructure and Transport Research Economics",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://data.gov.au/data/dataset/australian-road-deaths-database",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Every road crash death in Australia since 1989, with crash, vehicle and person details, compiled from state police reports.",
+      "discipline": "transport",
+      "subjects": [
+        "accidents",
+        "roads"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, from 1989",
+      "formats": "CSV, PDF",
+      "licence": "CC BY 3.0 Australia",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "swa-data",
+      "name": "Safe Work Australia data website",
+      "custodian": "Safe Work Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://data.safeworkaustralia.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Work-related fatalities, serious claims and prosecutions, with interactive data: 222 work-related fatalities in 2025 and 147,200 serious claims in 2024-25 (preliminary).",
+      "discipline": "cross",
+      "subjects": [
+        "workplace safety",
+        "accidents"
+      ],
+      "updates": "Yearly, with monthly fatality updates",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Interactive data and downloadable tables",
+      "licence": "Safe Work Australia copyright, mostly CC BY 4.0",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

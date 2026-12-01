@@ -1,0 +1,190 @@
+{
+  "name": "engineering.nexus",
+  "edition": "Australia",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
+  "discipline": {
+    "id": "geo",
+    "name": "Geotechnical & earth",
+    "includes": "Seismic hazard, soils, terrain, boreholes and landslides."
+  },
+  "count": 6,
+  "sources": [
+    {
+      "id": "ga-nsha",
+      "name": "National Seismic Hazard Assessment",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.ga.gov.au/about/projects/safety/nsha",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Australia's national seismic hazard model: hazard values and maps published through Geoscience Australia's data catalogue.",
+      "discipline": "geo",
+      "subjects": [
+        "seismic hazard"
+      ],
+      "updates": "Every few years",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "Maps, grids and reports",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The project page does not name the latest model; its data sits in the agency's catalogue."
+    },
+    {
+      "id": "elvis",
+      "name": "Elvis: elevation and depth",
+      "custodian": "Intergovernmental Committee on Surveying and Mapping (ICSM)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://elevation.fsdf.org.au/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Finds and delivers Australian elevation and bathymetry data, including state and national lidar and digital elevation models, for an area you choose.",
+      "discipline": "geo",
+      "subjects": [
+        "terrain"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australia and its waters",
+      "formats": "Point clouds and elevation grids",
+      "licence": "Set per dataset, mostly CC BY 4.0",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ga-earthquakes",
+      "name": "Earthquakes@GA",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://earthquakes.ga.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Earthquakes in and around Australia, tracked and published by Geoscience Australia, with a searchable catalogue.",
+      "discipline": "geo",
+      "subjects": [
+        "seismic hazard"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia and the region",
+      "formats": "Web map and catalogue exports",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "soil-landscape-grid",
+      "name": "Soil and Landscape Grid of Australia",
+      "custodian": "CSIRO and TERN",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.clw.csiro.au/aclep/soilandlandscapegrid/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "National maps of soil and landscape attributes at about 90 m, each with an estimate of its reliability.",
+      "discipline": "geo",
+      "subjects": [
+        "soils"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "GeoTIFF; map services",
+      "licence": "CC BY",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ga-tcrm",
+      "name": "Tropical Cyclone Risk Model (TCRM)",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://github.com/GeoscienceAustralia/tcrm",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A stochastic tropical cyclone model for estimating wind hazard, the basis of Geoscience Australia's severe wind assessments.",
+      "discipline": "geo",
+      "subjects": [
+        "wind",
+        "tropical cyclones"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Python source",
+      "licence": "GNU GPL",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nsw-minview",
+      "name": "MinView",
+      "custodian": "NSW Department of Primary Industries and Regional Development",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://minview.geoscience.nsw.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A free map for viewing, searching and downloading NSW geoscience data, with titles and cadastral reference layers.",
+      "discipline": "geo",
+      "subjects": [
+        "geology",
+        "boreholes"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "New South Wales",
+      "formats": "Map viewer with downloads",
+      "licence": "NSW government terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

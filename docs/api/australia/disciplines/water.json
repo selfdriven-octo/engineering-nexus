@@ -1,0 +1,345 @@
+{
+  "name": "engineering.nexus",
+  "edition": "Australia",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
+  "discipline": {
+    "id": "water",
+    "name": "Water & environment",
+    "includes": "Rainfall, floods, rivers, groundwater, oceans and climate reanalysis."
+  },
+  "count": 11,
+  "sources": [
+    {
+      "id": "bom-design-rainfall",
+      "name": "Design Rainfall Data System (2016 IFDs)",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.bom.gov.au/water/designRainfalls/revised-ifd/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Intensity-frequency-duration design rainfall for any point in Australia, including rare sub-daily events. It replaced the ARR87 and interim 2013 values.",
+      "discipline": "water",
+      "subjects": [
+        "rainfall"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "Tables and charts; CSV templates for many points",
+      "licence": "Bureau of Meteorology copyright and conditions of use",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "arr-data-hub",
+      "name": "ARR Data Hub",
+      "custodian": "Australian Rainfall and Runoff (Geoscience Australia)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://data.arr-software.org/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Design flood inputs from Australian Rainfall and Runoff for a point or a catchment, chosen by coordinates or an uploaded shapefile, GeoJSON or KML.",
+      "discipline": "water",
+      "subjects": [
+        "rainfall",
+        "flood"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australia, with state-specific data for NSW, Victoria and Queensland",
+      "formats": "TXT, JSON and PDF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "bom-climate-data-online",
+      "name": "Climate Data Online",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.bom.gov.au/climate/data/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Historical daily and monthly rainfall, temperature and solar exposure for Bureau weather stations, as tables, graphs and data files.",
+      "discipline": "water",
+      "subjects": [
+        "rainfall",
+        "temperature",
+        "solar"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Bureau stations across Australia",
+      "formats": "Tables, graphs, CSV",
+      "licence": "CC BY 4.0 unless otherwise noted",
+      "terms": "open",
+      "status": null,
+      "note": "The Bureau charges for some data requests beyond the free site."
+    },
+    {
+      "id": "silo",
+      "name": "SILO climate data",
+      "custodian": "Queensland Government (Department of the Environment)",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.longpaddock.qld.gov.au/silo/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Daily climate data for all of Australia from 1889 to the present, with gaps infilled, as station points or national grids.",
+      "discipline": "water",
+      "subjects": [
+        "rainfall",
+        "temperature",
+        "solar"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, 1889 to now",
+      "formats": "Model-ready text, NetCDF grids",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "afrip",
+      "name": "Australian Flood Risk Information Portal",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://afrip.ga.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Flood studies and flood mapping from councils and states across Australia, now reached through the Digital Atlas of Australia.",
+      "discipline": "water",
+      "subjects": [
+        "flood"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Flood studies held by Australian governments",
+      "formats": "Map layers and study reports",
+      "licence": "Set per flood study",
+      "terms": "free",
+      "status": null,
+      "note": "The portal's address now redirects into the Digital Atlas of Australia."
+    },
+    {
+      "id": "aodn-portal",
+      "name": "AODN Portal",
+      "custodian": "Integrated Marine Observing System (IMOS)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://portal.aodn.org.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Open Australian marine and climate science data, including waves, currents, sea level and temperature from IMOS and partners.",
+      "discipline": "water",
+      "subjects": [
+        "waves",
+        "currents"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian oceans and coasts",
+      "formats": "NetCDF, CSV",
+      "licence": "Mostly CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "climate-change-in-australia",
+      "name": "Climate Change in Australia",
+      "custodian": "CSIRO, Bureau of Meteorology and the Australian Climate Service",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "loads",
+      "url": "https://www.climatechangeinaustralia.gov.au/en/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Climate projections for Australia, with the Climate Futures Tool, a map explorer and downloadable datasets for design under future climates.",
+      "discipline": "water",
+      "subjects": [
+        "temperature",
+        "rainfall",
+        "climate projections"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "NetCDF, CSV, map tools",
+      "licence": "CSIRO terms; data licences listed per dataset",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "arr-guideline",
+      "name": "Australian Rainfall and Runoff",
+      "custodian": "Geoscience Australia (for the Commonwealth)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://arr.ga.gov.au/",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The national guideline, data and software suite for estimating design floods in Australia. ARR 2019 is the current edition.",
+      "discipline": "water",
+      "subjects": [
+        "flood",
+        "rainfall"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Design flood estimation in Australia",
+      "formats": "Web book, PDF, software",
+      "licence": "Commonwealth copyright",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "anuga",
+      "name": "ANUGA",
+      "custodian": "ANUGA community (Geoscience Australia and ANU)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "tools",
+      "url": "https://github.com/anuga-community/anuga_core",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Open software that solves the shallow water equations to model floods, dam breaks and tsunami inundation.",
+      "discipline": "water",
+      "subjects": [
+        "flood",
+        "tsunami"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "",
+      "formats": "Python package with C and Cython extensions",
+      "licence": "See the repository's LICENSE file",
+      "terms": "free",
+      "status": null,
+      "note": "The repository lists no tagged releases."
+    },
+    {
+      "id": "bom-water-storage",
+      "name": "Water Storage dashboard",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.bom.gov.au/water/dashboards/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Levels and volumes of Australia's public water storages, from major dams to town supplies, with a full extract download.",
+      "discipline": "water",
+      "subjects": [
+        "dams"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Public water storages across Australia",
+      "formats": "Web dashboard, CSV extract",
+      "licence": "Bureau of Meteorology copyright",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "bom-water-data-online",
+      "name": "Water Data Online",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "http://www.bom.gov.au/waterdata/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Streamflow, water level and storage data collected by agencies across Australia under the Water Regulations.",
+      "discipline": "water",
+      "subjects": [
+        "rivers"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Monitoring sites across Australia",
+      "formats": "CSV and charts",
+      "licence": "CC BY (Creative Commons Attribution Australia)",
+      "terms": "open",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    }
+  ]
+}

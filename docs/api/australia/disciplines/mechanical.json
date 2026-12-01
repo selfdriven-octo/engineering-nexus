@@ -1,0 +1,43 @@
+{
+  "name": "engineering.nexus",
+  "edition": "Australia",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
+  "discipline": {
+    "id": "mechanical",
+    "name": "Mechanical & manufacturing",
+    "includes": "Machines, fluids, CAD, additive manufacturing and consumer products."
+  },
+  "count": 1,
+  "sources": [
+    {
+      "id": "product-safety-recalls",
+      "name": "Product Safety Australia recalls",
+      "custodian": "Australian Competition and Consumer Commission",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.productsafety.gov.au/recalls",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Consumer product recalls in Australia, searchable by topic and date, with RSS and email alerts.",
+      "discipline": "mechanical",
+      "subjects": [
+        "recalls",
+        "consumer products"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Consumer products sold in Australia",
+      "formats": "Web search, RSS",
+      "licence": "ACCC copyright",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

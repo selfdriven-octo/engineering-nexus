@@ -1,0 +1,101 @@
+{
+  "name": "engineering.nexus",
+  "edition": "Australia",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
+  "discipline": {
+    "id": "electrical",
+    "name": "Electrical & electronic",
+    "includes": "Components, circuits, hardware designs and product certification."
+  },
+  "count": 3,
+  "sources": [
+    {
+      "id": "eess-database",
+      "name": "EESS national database",
+      "custodian": "Electrical Regulatory Authorities Council (EESS)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.eess.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Registered electrical equipment, its certificates and the responsible suppliers under the Electrical Equipment Safety System, searchable by anyone.",
+      "discipline": "electrical",
+      "subjects": [
+        "electrical equipment",
+        "certification"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "In-scope electrical equipment sold in Australia",
+      "formats": "Web search",
+      "licence": "EESS user terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "energy-rating",
+      "name": "Energy Rating product registrations",
+      "custodian": "Department of Climate Change, Energy, the Environment and Water (GEMS Regulator)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "parts",
+      "url": "https://www.energyrating.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Appliances and equipment registered under the Greenhouse and Energy Minimum Standards, with their energy ratings, compared through the Energy Rating site and app.",
+      "discipline": "electrical",
+      "subjects": [
+        "electrical equipment",
+        "energy efficiency"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Products regulated under GEMS",
+      "formats": "Web comparison and app",
+      "licence": "Commonwealth copyright",
+      "terms": "free",
+      "status": null,
+      "note": "The registration database page could not be reached on the day; this is a reading of the Energy Rating home page."
+    },
+    {
+      "id": "aemo-incident-reports",
+      "name": "Power system operating incident reports",
+      "custodian": "Australian Energy Market Operator",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/nem-events-and-reports/power-system-operating-incident-reports",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A report on every reviewable operating incident in the NEM: what happened, whether plant and services responded adequately, and whether restoring security was handled well.",
+      "discipline": "electrical",
+      "subjects": [
+        "incidents",
+        "power systems"
+      ],
+      "updates": "After each incident",
+      "cadence": "irregular",
+      "covers": "National Electricity Market",
+      "formats": "PDF reports",
+      "licence": "AEMO copyright permissions",
+      "terms": "free",
+      "status": null,
+      "note": "Older reports are archived in AEMO's Support Hub."
+    }
+  ]
+}

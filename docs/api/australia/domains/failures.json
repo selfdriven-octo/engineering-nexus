@@ -1,0 +1,192 @@
+{
+  "name": "engineering.nexus",
+  "edition": "Australia",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
+  "domain": {
+    "id": "failures",
+    "title": "Failures & safety",
+    "question": "What went wrong, and why"
+  },
+  "count": 6,
+  "sources": [
+    {
+      "id": "product-safety-recalls",
+      "name": "Product Safety Australia recalls",
+      "custodian": "Australian Competition and Consumer Commission",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.productsafety.gov.au/recalls",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Consumer product recalls in Australia, searchable by topic and date, with RSS and email alerts.",
+      "discipline": "mechanical",
+      "subjects": [
+        "recalls",
+        "consumer products"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Consumer products sold in Australia",
+      "formats": "Web search, RSS",
+      "licence": "ACCC copyright",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "aemo-incident-reports",
+      "name": "Power system operating incident reports",
+      "custodian": "Australian Energy Market Operator",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/nem-events-and-reports/power-system-operating-incident-reports",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A report on every reviewable operating incident in the NEM: what happened, whether plant and services responded adequately, and whether restoring security was handled well.",
+      "discipline": "electrical",
+      "subjects": [
+        "incidents",
+        "power systems"
+      ],
+      "updates": "After each incident",
+      "cadence": "irregular",
+      "covers": "National Electricity Market",
+      "formats": "PDF reports",
+      "licence": "AEMO copyright permissions",
+      "terms": "free",
+      "status": null,
+      "note": "Older reports are archived in AEMO's Support Hub."
+    },
+    {
+      "id": "cross-aus",
+      "name": "CROSS-AUS safety reports",
+      "custodian": "CROSS-AUS (with the Institution of Structural Engineers)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.cross-safety.org/aus",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Confidential reports of structural and fire safety concerns from professionals in Australia and New Zealand, published anonymously with expert comment.",
+      "discipline": "civil",
+      "subjects": [
+        "structural safety",
+        "fire safety"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Australia and New Zealand",
+      "formats": "Web reports and newsletters",
+      "licence": "CROSS terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "atsb-investigations",
+      "name": "ATSB investigations",
+      "custodian": "Australian Transport Safety Bureau",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://www.atsb.gov.au/investigations",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Investigations of aviation, marine and rail occurrences in Australia, with findings and safety actions.",
+      "discipline": "transport",
+      "subjects": [
+        "accidents",
+        "aviation",
+        "rail"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Web reports and PDF",
+      "licence": "ATSB copyright terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ardd",
+      "name": "Australian Road Deaths Database",
+      "custodian": "Bureau of Infrastructure and Transport Research Economics",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://data.gov.au/data/dataset/australian-road-deaths-database",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Every road crash death in Australia since 1989, with crash, vehicle and person details, compiled from state police reports.",
+      "discipline": "transport",
+      "subjects": [
+        "accidents",
+        "roads"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, from 1989",
+      "formats": "CSV, PDF",
+      "licence": "CC BY 3.0 Australia",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "swa-data",
+      "name": "Safe Work Australia data website",
+      "custodian": "Safe Work Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "failures",
+      "url": "https://data.safeworkaustralia.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Work-related fatalities, serious claims and prosecutions, with interactive data: 222 work-related fatalities in 2025 and 147,200 serious claims in 2024-25 (preliminary).",
+      "discipline": "cross",
+      "subjects": [
+        "workplace safety",
+        "accidents"
+      ],
+      "updates": "Yearly, with monthly fatality updates",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Interactive data and downloadable tables",
+      "licence": "Safe Work Australia copyright, mostly CC BY 4.0",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

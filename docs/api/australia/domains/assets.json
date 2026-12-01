@@ -1,0 +1,435 @@
+{
+  "name": "engineering.nexus",
+  "edition": "Australia",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
+  "domain": {
+    "id": "assets",
+    "title": "Assets & networks",
+    "question": "What has already been built"
+  },
+  "count": 14,
+  "sources": [
+    {
+      "id": "infrastructure-priority-list",
+      "name": "Infrastructure Priority List",
+      "custodian": "Infrastructure Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.infrastructureaustralia.gov.au/infrastructure-priority-list",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Infrastructure Australia's independent list of the nationally significant projects and proposals to consider funding over the next decade. The 2026 edition is current.",
+      "discipline": "civil",
+      "subjects": [
+        "infrastructure projects"
+      ],
+      "updates": "Yearly",
+      "cadence": "annual",
+      "covers": "Nationally significant infrastructure",
+      "formats": "Web and PDF",
+      "licence": "Commonwealth copyright",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nsw-minview",
+      "name": "MinView",
+      "custodian": "NSW Department of Primary Industries and Regional Development",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://minview.geoscience.nsw.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A free map for viewing, searching and downloading NSW geoscience data, with titles and cadastral reference layers.",
+      "discipline": "geo",
+      "subjects": [
+        "geology",
+        "boreholes"
+      ],
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "New South Wales",
+      "formats": "Map viewer with downloads",
+      "licence": "NSW government terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "aemo-nemweb",
+      "name": "NEMWeb",
+      "custodian": "Australian Energy Market Operator",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.nemweb.com.au/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "Market and dispatch data files for Australia's National Electricity Market, from five-minute prices to generator output, in the MMS Data Model.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems"
+      ],
+      "updates": "Every five minutes for current reports",
+      "cadence": "monthly-or-faster",
+      "covers": "National Electricity Market",
+      "formats": "Zipped CSV",
+      "licence": "AEMO copyright permissions",
+      "terms": "free",
+      "status": null,
+      "note": "The site refused automated readers on the day."
+    },
+    {
+      "id": "aemo-generation-information",
+      "name": "NEM Generation Information",
+      "custodian": "Australian Energy Market Operator",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/nem-forecasting-and-planning/forecasting-and-planning-data/generation-information",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Existing, withdrawn, committed and proposed generation and storage in the NEM by region, with expected closure years.",
+      "discipline": "energy",
+      "subjects": [
+        "power plants"
+      ],
+      "updates": "Every three months, or as needed",
+      "cadence": "quarterly",
+      "covers": "National Electricity Market",
+      "formats": "Excel",
+      "licence": "AEMO copyright permissions",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "open-electricity",
+      "name": "Open Electricity",
+      "custodian": "Open Electricity (formerly OpenNEM)",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://explore.openelectricity.org.au/",
+      "access": [
+        "Search",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "An open platform for National Electricity Market data: generation by fuel, prices, emissions and facilities, republished from AEMO.",
+      "discipline": "energy",
+      "subjects": [
+        "power systems",
+        "power plants"
+      ],
+      "updates": "Every five minutes",
+      "cadence": "monthly-or-faster",
+      "covers": "NEM and Western Australia's WEM",
+      "formats": "Web charts, CSV, JSON API",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page names no operator or licence. It grew out of the OpenNEM project."
+    },
+    {
+      "id": "cer-power-stations",
+      "name": "Large-scale renewable energy data",
+      "custodian": "Clean Energy Regulator",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://cer.gov.au/markets/reports-and-data/large-scale-renewable-energy-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Accredited, committed and probable renewable power stations, with capacity and certificates created. Current to 31 October 2026 when checked.",
+      "discipline": "energy",
+      "subjects": [
+        "power plants"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian renewable power stations",
+      "formats": "XLSX, CSV",
+      "licence": "CER copyright policy",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "apvi-solar-map",
+      "name": "APVI Solar Map",
+      "custodian": "Australian PV Institute",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://pv-map.apvi.org.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Live national PV output against demand, and installed rooftop PV capacity by postcode and local government area since 2007.",
+      "discipline": "energy",
+      "subjects": [
+        "solar"
+      ],
+      "updates": "Live",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian PV installations",
+      "formats": "Web maps and charts",
+      "licence": "Cite the APVI Solar Map",
+      "terms": "free",
+      "status": null,
+      "note": "The page offers no download and states no formal licence."
+    },
+    {
+      "id": "bom-water-storage",
+      "name": "Water Storage dashboard",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.bom.gov.au/water/dashboards/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Levels and volumes of Australia's public water storages, from major dams to town supplies, with a full extract download.",
+      "discipline": "water",
+      "subjects": [
+        "dams"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Public water storages across Australia",
+      "formats": "Web dashboard, CSV extract",
+      "licence": "Bureau of Meteorology copyright",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "bom-water-data-online",
+      "name": "Water Data Online",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "http://www.bom.gov.au/waterdata/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Streamflow, water level and storage data collected by agencies across Australia under the Water Regulations.",
+      "discipline": "water",
+      "subjects": [
+        "rivers"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Monitoring sites across Australia",
+      "formats": "CSV and charts",
+      "licence": "CC BY (Creative Commons Attribution Australia)",
+      "terms": "open",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "tfnsw-open-data",
+      "name": "TfNSW Open Data Hub",
+      "custodian": "Transport for NSW",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://opendata.transport.nsw.gov.au/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "GTFS",
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Open transport data and APIs for NSW: timetables and real-time positions, traffic volumes, road and rail assets and more.",
+      "discipline": "transport",
+      "subjects": [
+        "transport networks"
+      ],
+      "updates": "Continuous; real time for many feeds",
+      "cadence": "monthly-or-faster",
+      "covers": "New South Wales",
+      "formats": "GTFS, JSON, CSV",
+      "licence": "Mostly CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "38.9 billion API hits and 19,074 registered applications when checked."
+    },
+    {
+      "id": "airservices-ais",
+      "name": "Aeronautical Information Service publications",
+      "custodian": "Airservices Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.airservicesaustralia.com/aip/aip.asp",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The AIP book, ERSA airport data, departure and approach procedures, supplements and charts for Australian airspace.",
+      "discipline": "transport",
+      "subjects": [
+        "airports",
+        "transport networks"
+      ],
+      "updates": "Each AIRAC cycle",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian airspace and aerodromes",
+      "formats": "PDF",
+      "licence": "Personal, non-commercial viewing only; no redistribution or caching",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": null
+    },
+    {
+      "id": "digital-atlas",
+      "name": "Digital Atlas of Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "australia",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://digital.atlas.gov.au/",
+      "access": [
+        "Search",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "ArcGIS REST",
+        "OGC"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A national geospatial platform that brings together trusted government data, including infrastructure, energy, transport and hazard layers.",
+      "discipline": "cross",
+      "subjects": [
+        "power systems",
+        "transport networks",
+        "flood"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Map layers and feature services",
+      "licence": "Set per layer, mostly CC BY 4.0",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher's page is a script-only application; this description is a reading of its other pages."
+    },
+    {
+      "id": "vic-datashare",
+      "name": "DataShare",
+      "custodian": "Victorian Department of Energy, Environment and Climate Action",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://datashare.maps.vic.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Victorian government spatial data: Vicmap foundation layers, planning schemes, water, bushfire extents, climate and more.",
+      "discipline": "cross",
+      "subjects": [
+        "terrain",
+        "flood",
+        "transport networks"
+      ],
+      "updates": "Continuous",
+      "cadence": "irregular",
+      "covers": "Victoria",
+      "formats": "Shapefile, GeoPackage, map services",
+      "licence": "Mostly CC BY 4.0; see each dataset",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "openstreetmap",
+      "name": "OpenStreetMap",
+      "custodian": "OpenStreetMap Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "assets",
+      "url": "https://www.openstreetmap.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "OSM API",
+        "PBF"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The open, volunteer-built map of the world, including power lines, substations, pipelines, roads, railways and buildings.",
+      "discipline": "cross",
+      "subjects": [
+        "power systems",
+        "transport networks",
+        "buildings"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "The world",
+      "formats": "OSM XML, PBF; minutely diffs",
+      "licence": "ODbL 1.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    }
+  ]
+}
